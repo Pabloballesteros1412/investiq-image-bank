@@ -14,9 +14,12 @@ Banco de imágenes de InvestIQ
 - Índice: https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/index.json
 - Antes de elegir fotos para un carrusel, lee el índice y sus reglas ("rules"). Busca la empresa por ticker o
   nombre, el tema por alias (por ejemplo "fed", "inflation", "gold", "ai") o el sector, y abre el archivo de
-  esa ficha (su "file"): hasta 10 fotos por empresa, 30 por empresa famosa y 50 por tema o sector
+  esa ficha (su "file"): hasta 10 fotos por empresa, 30 por empresa famosa y 100 por tema o sector
   ("target" dice cuántas debería tener).
 - Elige por lo que muestra cada foto ("shows"); mira "preview" si necesitas verla antes de elegir.
+- Varía las fotos: temas como la Fed, la inflación o la IA salen en muchos carruseles, así que no cojas
+  siempre las primeras de la ficha. Entre las que encajan con la diapositiva, elige al azar (con código, si
+  puedes ejecutarlo) y no repitas una foto que ya usó otro carrusel de esta conversación o proyecto.
 - Recorta "url" a la diapositiva: 4:5 (1200×1500) o 1:1 (1200×1200), centrada en "focus" [x, y]
   (en HTML: object-fit: cover; object-position: x% y%).
 - Usa solo fotos del banco, nunca imágenes de otras webs.

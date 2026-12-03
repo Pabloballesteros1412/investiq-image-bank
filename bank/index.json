@@ -2,17 +2,18 @@
  "about": "InvestIQ image bank for carousels: freely licensed photos of S&P 500 and well-known US-listed companies (Wikimedia Commons, only the best, checked by eye), market topics and GICS sectors (Unsplash, Pexels and Wikimedia Commons).",
  "rules": [
   "Use only the photos listed in this bank for InvestIQ carousels; never other images from the web.",
-  "Each subject (company, topic or sector) has a file at its 'file' address with its photos: up to 10 for a company, 30 for a well-known one, 50 for a topic or sector ('target'). For each photo: 'url' is the photo on Wikimedia Commons (about 1280-1920 px wide), 'preview' a 500 px version to look at before choosing, 'shows' what it shows, 'focus' [x, y] the point to keep when cropping (0-1 from the left and from the top).",
+  "Each subject (company, topic or sector) has a file at its 'file' address with its photos: up to 10 for a company, 30 for a well-known one, 100 for a topic or sector ('target'). For each photo: 'url' is the photo on Wikimedia Commons (about 1280-1920 px wide), 'preview' a 500 px version to look at before choosing, 'shows' what it shows, 'focus' [x, y] the point to keep when cropping (0-1 from the left and from the top).",
   "Crop the photo to the slide yourself: 4:5 (1200x1500) or 1:1 (1200x1200), centred on 'focus'. In HTML: object-fit: cover; object-position: x% y% (x and y times 100).",
   "Credit every photo you use with its exact 'credit' line: small text on the slide, or a final credits slide. Photos from Unsplash, Pexels, Flickr, NASA, Pixabay, the Library of Congress and WordPress Photos ('provider') also give 'author_url': link the photographer there when the carousel has links (a post caption, a web page).",
   "Crop only. Never edit, retouch or redraw what a photo shows, and never generate a lookalike of it.",
   "Photos of real people ('person': true) show who they are; never imply that person endorses InvestIQ. Roles (CEO, chair...) come from Wikidata or the catalog and can be out of date: check before naming one.",
   "A company with fewer photos than its 'target' has 'fill_from': a GICS sector whose photos are generic. Use them only as illustration, never presented as that company's own premises, products or people.",
   "Photos with 'plain': true are the company's own but ordinary (a facade with no name, grey light): they come after its other photos. Prefer the others, and for a cover slide its sector's photos, before a plain one.",
-  "Photos with 'low_res': true (Flickr through Openverse) are only 1024 px on their long side and look soft full-bleed: never use one as a cover; use it smaller (half a slide, an inset or a grid) rather than stretched over a whole slide."
+  "Photos with 'low_res': true (Flickr through Openverse) are only 1024 px on their long side and look soft full-bleed: never use one as a cover; use it smaller (half a slide, an inset or a grid) rather than stretched over a whole slide.",
+  "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do not reuse a photo that an earlier carousel in this conversation or project already used."
  ],
- "updated": "2026-11-22",
- "photos": 7038,
+ "updated": "2026-12-03",
+ "photos": 7093,
  "subjects": [
   {
    "id": "MMM",
@@ -4967,7 +4968,7 @@
     "MSCI"
    ],
    "aliases": [],
-   "photos": 7,
+   "photos": 6,
    "target": 10,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/MSCI.json",
    "sector": "sector-financials",
@@ -6281,7 +6282,7 @@
     "SLB"
    ],
    "aliases": [],
-   "photos": 9,
+   "photos": 8,
    "target": 10,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/SLB.json",
    "sector": "sector-energy",
@@ -7925,7 +7926,7 @@
     "information technology"
    ],
    "photos": 49,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-tech.json"
   },
   {
@@ -7937,7 +7938,7 @@
     "health care"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-health.json"
   },
   {
@@ -7949,7 +7950,7 @@
     "financials"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-financials.json"
   },
   {
@@ -7961,7 +7962,7 @@
     "consumer discretionary"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-consumer-discretionary.json"
   },
   {
@@ -7973,7 +7974,7 @@
     "communication services"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-communication.json"
   },
   {
@@ -7985,7 +7986,7 @@
     "industrials"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-industrials.json"
   },
   {
@@ -7997,7 +7998,7 @@
     "consumer staples"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-staples.json"
   },
   {
@@ -8009,7 +8010,7 @@
     "energy"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-energy.json"
   },
   {
@@ -8021,7 +8022,7 @@
     "utilities"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-utilities.json"
   },
   {
@@ -8033,7 +8034,7 @@
     "real estate"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-real-estate.json"
   },
   {
@@ -8045,7 +8046,7 @@
     "materials"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-materials.json"
   },
   {
@@ -8060,8 +8061,8 @@
     "rate cut",
     "rate hike"
    ],
-   "photos": 50,
-   "target": 50,
+   "photos": 68,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/fed.json"
   },
   {
@@ -8075,8 +8076,8 @@
     "prices",
     "cost of living"
    ],
-   "photos": 50,
-   "target": 50,
+   "photos": 70,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/inflation.json"
   },
   {
@@ -8090,8 +8091,8 @@
     "downturn",
     "gdp"
    ],
-   "photos": 50,
-   "target": 50,
+   "photos": 69,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/recession.json"
   },
   {
@@ -8107,7 +8108,7 @@
     "labor"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/jobs.json"
   },
   {
@@ -8124,7 +8125,7 @@
     "record high"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/bull-market.json"
   },
   {
@@ -8141,7 +8142,7 @@
     "panic"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/crash.json"
   },
   {
@@ -8157,7 +8158,7 @@
     "chatbot"
    ],
    "photos": 49,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/ai.json"
   },
   {
@@ -8174,7 +8175,7 @@
     "capex"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/datacenters.json"
   },
   {
@@ -8189,7 +8190,7 @@
     "export controls"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/chips.json"
   },
   {
@@ -8205,7 +8206,7 @@
     "btc"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/crypto.json"
   },
   {
@@ -8219,7 +8220,7 @@
     "bullion"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/gold.json"
   },
   {
@@ -8235,7 +8236,7 @@
     "wti"
    ],
    "photos": 49,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/oil.json"
   },
   {
@@ -8251,7 +8252,7 @@
     "customs"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/tariffs.json"
   },
   {
@@ -8266,7 +8267,7 @@
     "beijing"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/china.json"
   },
   {
@@ -8283,7 +8284,7 @@
     "eurusd"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/dollar.json"
   },
   {
@@ -8300,7 +8301,7 @@
     "10-year"
    ],
    "photos": 49,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/bonds.json"
   },
   {
@@ -8316,7 +8317,7 @@
     "homebuilders"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/housing.json"
   },
   {
@@ -8332,7 +8333,7 @@
     "eps"
    ],
    "photos": 49,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/earnings.json"
   },
   {
@@ -8347,7 +8348,7 @@
     "going public"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/ipo.json"
   },
   {
@@ -8362,7 +8363,7 @@
     "batteries"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/ev.json"
   },
   {
@@ -8377,7 +8378,7 @@
     "nuclear power"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/nuclear.json"
   },
   {
@@ -8394,7 +8395,7 @@
     "nato"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/defense.json"
   },
   {
@@ -8410,7 +8411,7 @@
     "holiday season"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/consumer.json"
   },
   {
@@ -8426,7 +8427,7 @@
     "credit"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/banks.json"
   },
   {
@@ -8444,7 +8445,7 @@
     "401k"
    ],
    "photos": 49,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/investing.json"
   },
   {
@@ -8459,7 +8460,7 @@
     "rockets"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/space.json"
   },
   {
@@ -8476,7 +8477,7 @@
     "zepbound"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/glp1.json"
   },
   {
@@ -8493,7 +8494,7 @@
     "shutdown"
    ],
    "photos": 49,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/politics.json"
   },
   {
@@ -8511,7 +8512,7 @@
     "stoxx"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/europe.json"
   },
   {
@@ -8524,7 +8525,7 @@
     "quantum computer"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/quantum.json"
   },
   {
@@ -8539,7 +8540,7 @@
     "humanoid"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/robotics.json"
   },
   {
@@ -8554,7 +8555,7 @@
     "security"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/cybersecurity.json"
   },
   {
@@ -8570,7 +8571,7 @@
     "rupee"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/india.json"
   },
   {
@@ -8586,7 +8587,7 @@
     "bank of japan"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/japan.json"
   },
   {
@@ -8603,7 +8604,7 @@
     "commodities"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/metals.json"
   },
   {
@@ -8619,7 +8620,7 @@
     "cruises"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/travel.json"
   },
   {
@@ -8635,7 +8636,7 @@
     "watches"
    ],
    "photos": 50,
-   "target": 50,
+   "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/luxury.json"
   }
  ]
