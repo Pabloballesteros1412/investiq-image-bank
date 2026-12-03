@@ -103642,7 +103642,7 @@
    }
   ],
   "checked": "2026-11-06",
-  "target": 30
+  "target": 60
  },
  "NVR": {
   "name": "NVR, Inc.",
@@ -151986,6 +151986,136 @@
   "sector": "sector-tech",
   "photos": [],
   "checked": "2026-11-19"
+ },
+ "ANTHROPIC": {
+  "name": "Anthropic",
+  "kind": "company",
+  "tickers": [],
+  "aliases": [],
+  "target": 10,
+  "sector": "sector-tech",
+  "photos": [
+   {
+    "shot": "leader",
+    "shows": "Dario Amodei, Anthropic CEO (per Wikidata)",
+    "file": "File:Dario Amodei at TechCrunch Disrupt 2023 02 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg/500px-Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg",
+    "size": [
+     1280,
+     1599
+    ],
+    "focus": [
+     0.5,
+     0.33
+    ],
+    "credit": "TechCrunch, CC BY 2.0, via Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_kind": "by",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "author": "TechCrunch",
+    "year": 2023,
+    "how": "Wikidata CEO",
+    "person": true
+   },
+   {
+    "shot": "hand",
+    "shows": "Dario Amodei, Anthropic CEO, in 2023",
+    "file": "File:Dario Amodei in 2023.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dario_Amodei_in_2023.jpg/1280px-Dario_Amodei_in_2023.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dario_Amodei_in_2023.jpg/500px-Dario_Amodei_in_2023.jpg",
+    "size": [
+     1280,
+     2048
+    ],
+    "focus": [
+     0.5,
+     0.33
+    ],
+    "credit": "UK Prime Minister, CC BY 2.0, via Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_kind": "by",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "author": "UK Prime Minister",
+    "year": 2023,
+    "how": "hand-picked",
+    "person": true
+   },
+   {
+    "shot": "c2",
+    "shows": "Secretary of State Peter Kyle visits Anthropic in San Francisco",
+    "file": "File:Secretary of State Peter Kyle visits Anthropic in San Francisco. (54098999333).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/1920px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/500px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+    "size": [
+     1920,
+     1281
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Department for Science, Innovation and Technology, CC BY 2.0, via Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "licence_kind": "by",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "author": "Department for Science, Innovation and Technology",
+    "year": 2024,
+    "how": "Commons category",
+    "category": "Anthropic Headquarters, San Francisco"
+   },
+   {
+    "shot": "c3",
+    "shows": "500 Howard Street, San Francisco, leased by Anthropic since 2023 (here in January 2020, when it held Slack's offices)",
+    "file": "File:Slack offices, Howard Street, San Francisco (viewed from the south-west, January 2020).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/1920px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/500px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
+    "size": [
+     1920,
+     1978
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "HaeB, CC BY-SA 4.0, via Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_kind": "by-sa",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "HaeB",
+    "year": 2020,
+    "how": "Commons category",
+    "category": "Anthropic Headquarters, San Francisco"
+   },
+   {
+    "shot": "s4",
+    "shows": "Jack Clark, co-founder of Anthropic, giving a talk on AI at the Schwarzman Centre in Oxford",
+    "file": "File:Jack Clark, co-founder of Anthropic, giving a talk on AI at the Schwarzman Centre in Oxford.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jack_Clark,_co-founder_of_Anthropic,_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Jack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg/1920px-Jack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Jack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg/500px-Jack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg",
+    "size": [
+     1920,
+     1383
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Mvolz, CC0, via Wikimedia Commons",
+    "licence": "CC0",
+    "licence_kind": "cc0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Mvolz",
+    "year": 2026,
+    "how": "Commons search"
+   }
+  ],
+  "checked": "2026-12-03"
  },
  "sector-tech": {
   "name": "Technology sector",

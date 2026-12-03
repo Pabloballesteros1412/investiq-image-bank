@@ -1,5 +1,5 @@
 """Offline tests of the image bank (no network): python -m unittest discover -p "test_*.py" """
-import json, re, tempfile, unittest
+import json, re, tempfile, unittest, urllib.parse
 from pathlib import Path
 
 import image_bank as B
@@ -772,6 +772,21 @@ class StockKeys(unittest.TestCase):
         self.assertEqual((c["big"], c["h"]), ("https://pd.w.org/a.jpg", 2400))
         self.assertIsNone(stock.WordPress.candidate(rec(1600, 1000)))                 # too small
         self.assertEqual(B.photo(c, "s", "x", "catalog", (0.5, 0.5))["credit"], "Photo by Ana on WordPress.org Photos, CC0")
+
+    def test_loc_and_wordpress_read_deeper_pages_with_page_one_unchanged(self):
+        asked = []
+        orig = stock.fetch, stock._throttle
+        stock.fetch, stock._throttle = (lambda url, headers, **k: asked.append(url) or ([] if "wordpress" in url else {})), (lambda *a: None)
+        try:
+            for st, key in ((stock.LoC(), "sp"), (stock.WordPress(), "page")):
+                self.assertTrue(st.paged)
+                asked.clear()
+                st.search("oil well"), st.search("oil well", 3)
+                q1, q3 = (urllib.parse.parse_qs(urllib.parse.urlsplit(u).query) for u in asked)
+                self.assertNotIn(key, q1)                                      # page 1: the cached address
+                self.assertEqual((q3[key], q3.get("q", q3.get("search"))), (["3"], ["oil well"]))
+        finally:
+            stock.fetch, stock._throttle = orig
 
     def test_nasa_only_for_space_and_public_domain(self):
         n = stock.Nasa()

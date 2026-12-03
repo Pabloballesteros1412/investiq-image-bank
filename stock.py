@@ -345,9 +345,11 @@ class LoC:
     def __init__(self, log=print, low_res=False):
         self.log, self.headers, self.low_res = log, {}, low_res
 
-    def search(self, q):
+    paged = True  # deeper pages of a search that already gave good photos (page 1's address is unchanged)
+
+    def search(self, q, page=1):
         url = self.API + "?" + urllib.parse.urlencode({"q": q, "fa": f"contributor:{self.CONTRIBUTOR}", "fo": "json",
-                                                       "c": PER_PAGE})
+                                                       "c": PER_PAGE, **({"sp": page} if page > 1 else {})})
         _throttle(url, 1.5)
         d = fetch(url, self.headers, log=self.log)
         out = (self.candidate(r) for r in d.get("results", []))
@@ -407,8 +409,11 @@ class WordPress:
     def __init__(self, log=print):
         self.log, self.headers = log, {}
 
-    def search(self, q):
-        url = self.API + "?" + urllib.parse.urlencode({"search": q, "per_page": PER_PAGE, "_embed": 1})
+    paged = True  # deeper pages of a search that already gave good photos (page 1's address is unchanged)
+
+    def search(self, q, page=1):
+        url = self.API + "?" + urllib.parse.urlencode({"search": q, "per_page": PER_PAGE, "_embed": 1,
+                                                       **({"page": page} if page > 1 else {})})
         _throttle(url, 1.0)
         d = fetch(url, self.headers, log=self.log)
         return [c for c in (self.candidate(r) for r in (d if isinstance(d, list) else [])) if c]

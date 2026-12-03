@@ -7918,6 +7918,18 @@
    "fill_from": "sector-tech"
   },
   {
+   "id": "ANTHROPIC",
+   "kind": "company",
+   "name": "Anthropic",
+   "tickers": [],
+   "aliases": [],
+   "photos": 0,
+   "target": 10,
+   "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/ANTHROPIC.json",
+   "sector": "sector-tech",
+   "fill_from": "sector-tech"
+  },
+  {
    "id": "sector-tech",
    "kind": "sector",
    "name": "Technology sector",
