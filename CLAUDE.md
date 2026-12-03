@@ -508,6 +508,13 @@ Decisions (Pablo, 4 Nov 2026):
   1,012 such shots: page 2 for all is ~1,000 searches, ~20 hours in demo mode, so the most used topics go first
   (investing, fed, inflation, recession, earnings, ai...). New rule (index `rules` and `CAROUSEL_CHAT.md`): vary the
   photos, choose at random among those that fit, never default to the first ones of a file.
+  First piece (`--pages 2`, fed, inflation, recession; Unsplash's hourly window runs from its first search, so a
+  piece that starts at the limit waits up to an hour): each reached 100 picks; graded by eye: Unsplash 48 of 103
+  grade 3 (dollar bills, coins, gas pumps and price boards, eggs and bread, butcher counters, pawn shops, eviction
+  notices, store-closing signs, empty malls and warehouses), Commons 5 of 45 (word matches as ever: cathedral domes
+  and Greek columns for the Fed, a curlew for inflation, a 1929 car for recession). Euro notes for the Fed and
+  homeless people as the subject are graded 1. Also graded 3 old company stock picks left ungraded (MSCI's was the
+  old World Trade Center: 1). Bank (3 Dec): 7,093 photos; topics 1,901 (fed 68, inflation 70, recession 69), sectors 549.
 
 ## Videos (18 Nov 2026, new)
 - Pablo: "vamos a empezar a meter videos tambien en el banco". He chose **both orientations** (vertical for Reels/
