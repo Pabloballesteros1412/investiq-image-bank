@@ -6281,6 +6281,11 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Black and blue bluetooth earbuds: Photo by TheRegisti on Unsplash. [qt9_OfTaaeY](https://unsplash.com/photos/black-and-blue-bluetooth-earbuds-qt9_OfTaaeY?utm_source=investiq_image_bank&utm_medium=referral)
 - Black flat screen computer monitor beside black and gray remote control: Photo by Linus Mimietz on Unsplash. [01hQvBUC7rI](https://unsplash.com/photos/black-flat-screen-computer-monitor-beside-black-and-gray-remote-control-01hQvBUC7rI?utm_source=investiq_image_bank&utm_medium=referral)
 - Black cordless computer mouse on black surface: Photo by Pascal M. on Unsplash. [4PchFKrUw84](https://unsplash.com/photos/black-cordless-computer-mouse-on-black-surface-4PchFKrUw84?utm_source=investiq_image_bank&utm_medium=referral)
+- Young woman with laptop holding a hot coffee closeup: Shixart1985, CC BY 2.0, via Wikimedia Commons. [Young woman with laptop holding a hot coffee closeup.jpg](https://commons.wikimedia.org/wiki/File:Young_woman_with_laptop_holding_a_hot_coffee_closeup.jpg)
+- Silicon Valley, facing southward towards Downtown San Jose, 2014: Coolcaesar, CC BY-SA 3.0, via Wikimedia Commons. [Silicon Valley, facing southward towards Downtown San Jose, 2014.jpg](https://commons.wikimedia.org/wiki/File:Silicon_Valley,_facing_southward_towards_Downtown_San_Jose,_2014.jpg)
+- Skeleton programming code: Monky2020, CC BY-SA 4.0, via Wikimedia Commons. [Skeleton programming code.jpg](https://commons.wikimedia.org/wiki/File:Skeleton_programming_code.jpg)
+- Mechanical Keyboard: SolarMainframe, CC BY-SA 4.0, via Wikimedia Commons. [Mechanical Keyboard.jpg](https://commons.wikimedia.org/wiki/File:Mechanical_Keyboard.jpg)
+- Open Compute Server Front: Robert.Harker, CC BY-SA 3.0, via Wikimedia Commons. [Open Compute Server Front.jpg](https://commons.wikimedia.org/wiki/File:Open_Compute_Server_Front.jpg)
 
 ## Health care sector (sector-health)
 
@@ -6387,6 +6392,10 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Bank of Lithuania, Eastern Facade, Kaunas, Lithuania, 1924 - 1927: Ke an, CC BY-SA 4.0, via Wikimedia Commons. [Bank of Lithuania, Eastern Facade, Kaunas, Lithuania, 1924 - 1927.jpg](https://commons.wikimedia.org/wiki/File:Bank_of_Lithuania,_Eastern_Facade,_Kaunas,_Lithuania,_1924_-_1927.jpg)
 - A large building with a lot of glass doors: Photo by Declan Sun on Unsplash. [qHKmtr6X1tc](https://unsplash.com/photos/a-large-building-with-a-lot-of-glass-doors-qHKmtr6X1tc?utm_source=investiq_image_bank&utm_medium=referral)
 - New York Stock Exchange August 2017 04: Arild Vågen, CC BY-SA 4.0, via Wikimedia Commons. [New York Stock Exchange August 2017 04.jpg](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg)
+- Canary Wharf from Limehouse London June 2016 HDR: King of Hearts, CC BY-SA 4.0, via Wikimedia Commons. [Canary Wharf from Limehouse London June 2016 HDR.jpg](https://commons.wikimedia.org/wiki/File:Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg)
+- 5223 Shanghai JinMao SWFC: Architect (Jin Mao Tower): Adrian Smith Architect(SWFC): Kohn Pedersen Fox Photographer: Jakub Hałun, CC BY-SA 3.0, via Wikimedia Commons. [20090426 5223 Shanghai JinMao SWFC.jpg](https://commons.wikimedia.org/wiki/File:20090426_5223_Shanghai_JinMao_SWFC.jpg)
+- City of London skyline from London City Hall - Oct 2008: Diliff, CC BY-SA 3.0, via Wikimedia Commons. [City of London skyline from London City Hall - Oct 2008.jpg](https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg)
+- Cabot Square, Canary Wharf - June 2008: Diliff, CC BY-SA 3.0, via Wikimedia Commons. [Cabot Square, Canary Wharf - June 2008.jpg](https://commons.wikimedia.org/wiki/File:Cabot_Square,_Canary_Wharf_-_June_2008.jpg)
 
 ## Consumer discretionary sector (sector-consumer-discretionary)
 
@@ -6652,6 +6661,7 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Irving Oil Refinery - Saint John, NB: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons. [Irving Oil Refinery - Saint John, NB.jpg](https://commons.wikimedia.org/wiki/File:Irving_Oil_Refinery_-_Saint_John,_NB.jpg)
 - Oil Well Derrick - Kettleman North Dome 4-30-11 B1: Armona, CC BY-SA 3.0, via Wikimedia Commons. [Oil Well Derrick - Kettleman North Dome 4-30-11 B1.jpg](https://commons.wikimedia.org/wiki/File:Oil_Well_Derrick_-_Kettleman_North_Dome_4-30-11_B1.jpg)
 - Oil pipeline pumping station, northeast Colorado: Greg Goebel from Loveland CO, USA, CC BY-SA 2.0, via Wikimedia Commons. [Oil pipeline pumping station, northeast Colorado.jpg](https://commons.wikimedia.org/wiki/File:Oil_pipeline_pumping_station,_northeast_Colorado.jpg)
+- Fawley refinery at sunset - geograph.org.uk: Steve Daniels, CC BY-SA 2.0, via Wikimedia Commons. [Fawley refinery at sunset - geograph.org.uk - 5055650.jpg](https://commons.wikimedia.org/wiki/File:Fawley_refinery_at_sunset_-_geograph.org.uk_-_5055650.jpg)
 
 ## Utilities sector (sector-utilities)
 

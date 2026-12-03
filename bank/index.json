@@ -13,7 +13,7 @@
   "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do not reuse a photo that an earlier carousel in this conversation or project already used."
  ],
  "updated": "2026-12-03",
- "photos": 7224,
+ "photos": 7234,
  "subjects": [
   {
    "id": "MMM",
@@ -7937,7 +7937,7 @@
    "aliases": [
     "information technology"
    ],
-   "photos": 49,
+   "photos": 54,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-tech.json"
   },
@@ -7961,7 +7961,7 @@
    "aliases": [
     "financials"
    ],
-   "photos": 50,
+   "photos": 54,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-financials.json"
   },
@@ -8021,7 +8021,7 @@
    "aliases": [
     "energy"
    ],
-   "photos": 50,
+   "photos": 51,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-energy.json"
   },
