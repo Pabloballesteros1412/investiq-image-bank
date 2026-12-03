@@ -9,6 +9,26 @@
  "target": 60,
  "photos": [
   {
+   "shows": "Jen-Hsun Huang, CEO of NVIDIA, carrying the torch for Moore’s Law",
+   "url": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_b.jpg",
+   "preview": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_z.jpg",
+   "size": [
+    796,
+    1024
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by jurvetson on Flickr, CC BY 2.0",
+   "licence": "CC BY 2.0",
+   "author_url": "https://www.flickr.com/photos/44124348109@N01",
+   "low_res": true,
+   "provider": "flickr",
+   "source": "https://www.flickr.com/photos/44124348109@N01/30796823531",
+   "plain": true
+  },
+  {
    "shows": "Nvidia sign",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Nvidia_sign.jpg/1920px-Nvidia_sign.jpg",
    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Nvidia_sign.jpg/500px-Nvidia_sign.jpg",
@@ -61,42 +81,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Nvidia_Ra%27anana_office.jpg"
   },
   {
-   "shows": "A close up of a graphics card on a table",
-   "url": "https://images.unsplash.com/photo-1555618565-9f2b0323a10d?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
-   "preview": "https://images.unsplash.com/photo-1555618565-9f2b0323a10d?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
-   "size": [
-    2250,
-    1500
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Photo by Christian Wiediger on Unsplash",
-   "licence": "Unsplash License",
-   "author_url": "https://unsplash.com/@christianw?utm_source=investiq_image_bank&utm_medium=referral",
-   "provider": "unsplash",
-   "source": "https://unsplash.com/photos/a-close-up-of-a-graphics-card-on-a-table-TErYPw4o1KM?utm_source=investiq_image_bank&utm_medium=referral"
-  },
-  {
-   "shows": "Nvidia building exterior with blue glass windows",
-   "url": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-   "preview": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
-   "size": [
-    1200,
-    1600
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Photo by Abhishek Kumar on Unsplash",
-   "licence": "Unsplash License",
-   "author_url": "https://unsplash.com/@abhishek1124?utm_source=investiq_image_bank&utm_medium=referral",
-   "provider": "unsplash",
-   "source": "https://unsplash.com/photos/nvidia-building-exterior-with-blue-glass-windows-gn2envzmfbg?utm_source=investiq_image_bank&utm_medium=referral"
-  },
-  {
    "shows": "Nvidia@5nm@AdaLovelace@AD102@GeForce RTX 4090@S TW 2324A1 U2F028.MOW AD102-301-A1",
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Nvidia%405nm%40AdaLovelace%40AD102%40GeForce_RTX_4090%40S_TW_2324A1_U2F028.MOW_AD102-301-A1_DSC05020-DSC05082.jpg/1920px-Nvidia%405nm%40AdaLovelace%40AD102%40GeForce_RTX_4090%40S_TW_2324A1_U2F028.MOW_AD102-301-A1_DSC05020-DSC05082.jpg",
    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Nvidia%405nm%40AdaLovelace%40AD102%40GeForce_RTX_4090%40S_TW_2324A1_U2F028.MOW_AD102-301-A1_DSC05020-DSC05082.jpg/500px-Nvidia%405nm%40AdaLovelace%40AD102%40GeForce_RTX_4090%40S_TW_2324A1_U2F028.MOW_AD102-301-A1_DSC05020-DSC05082.jpg",
@@ -146,26 +130,6 @@
    "licence": "CC BY-SA 4.0",
    "provider": "commons",
    "source": "https://commons.wikimedia.org/wiki/File:Nvidia_Sign_at_Taipei,_Neihu_District,_Taiwan_Nov_09,_2024_03-04-00_PM.jpeg"
-  },
-  {
-   "shows": "Jen-Hsun Huang, CEO of NVIDIA, carrying the torch for Moore’s Law",
-   "url": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_b.jpg",
-   "preview": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_z.jpg",
-   "size": [
-    796,
-    1024
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Photo by jurvetson on Flickr, CC BY 2.0",
-   "licence": "CC BY 2.0",
-   "author_url": "https://www.flickr.com/photos/44124348109@N01",
-   "low_res": true,
-   "provider": "flickr",
-   "source": "https://www.flickr.com/photos/44124348109@N01/30796823531",
-   "plain": true
   },
   {
    "shows": "2788-2888 San Tomas Expressway",
@@ -455,6 +419,330 @@
    "licence": "CC BY-SA 4.0",
    "provider": "commons",
    "source": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg"
+  },
+  {
+   "shows": "A close up of a graphics card on a table",
+   "url": "https://images.unsplash.com/photo-1555618565-9f2b0323a10d?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1555618565-9f2b0323a10d?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Christian Wiediger on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@christianw?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/a-close-up-of-a-graphics-card-on-a-table-TErYPw4o1KM?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "Nvidia building exterior with blue glass windows",
+   "url": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    1200,
+    1600
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Abhishek Kumar on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@abhishek1124?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/nvidia-building-exterior-with-blue-glass-windows-gn2envzmfbg?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "Roller coaster descends from a cloudy sky",
+   "url": "https://images.unsplash.com/photo-1753044049550-6a4529267a36?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTZ8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1753044049550-6a4529267a36?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTZ8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Anakin on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@hampter?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/roller-coaster-descends-from-a-cloudy-sky-KpHCUY2Yyr8?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "Msi geforce rtx graphics card",
+   "url": "https://images.unsplash.com/photo-1601153211050-ae2e1fa428d7?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTh8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1601153211050-ae2e1fa428d7?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTh8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Javier Esteban on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@javiestebaan?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/msi-geforce-rtx-graphics-card-mIUJZi8a828?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "A close up of the geforce rxtx logo on the side of a",
+   "url": "https://images.unsplash.com/photo-1706017280453-8acfe70fc32f?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1706017280453-8acfe70fc32f?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2400,
+    1350
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by GAMERCOMP.RU on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@gamercomp?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/a-close-up-of-the-geforce-rxtx-logo-on-the-side-of-a-pIdTL025dnw?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "A close up of a computer processor on a table",
+   "url": "https://images.unsplash.com/photo-1706954867029-3798018ae194?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mjd8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=2000&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1706954867029-3798018ae194?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mjd8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2000,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Xavier Foucrier on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@xavierfoucrier?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/a-close-up-of-a-computer-processor-on-a-table-6T_Yvxw2z9Q?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "White computer components with aorus geforce rtx graphics card",
+   "url": "https://images.unsplash.com/photo-1769773724549-38e234f3018a?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzR8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1769773724549-38e234f3018a?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzR8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Đào Hiếu on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@hieu101193?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/white-computer-components-with-aorus-geforce-rtx-graphics-card-oGfS--fUPOU?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "Nvidia logo on a green background with abstract spheres",
+   "url": "https://images.unsplash.com/photo-1781444486347-d9b2ac0688d5?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fE52aWRpYSUyMEpldHNvbnxlbnwxfHx8fDE3OTYzMjQ2ODh8MA&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1781444486347-d9b2ac0688d5?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fE52aWRpYSUyMEpldHNvbnxlbnwxfHx8fDE3OTYzMjQ2ODh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2400,
+    1350
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Brecht Corbeel on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@brechtcorbeel?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/nvidia-logo-on-a-green-background-with-abstract-spheres-6TTK8af09gA?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "People riding a roller coaster on a sunny day",
+   "url": "https://images.unsplash.com/photo-1757438979126-c4c9cde1fa0e?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzV8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1757438979126-c4c9cde1fa0e?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzV8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Anakin on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@hampter?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/people-riding-a-roller-coaster-on-a-sunny-day-zBJyuj5cPtA?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "Black and silver round device",
+   "url": "https://images.unsplash.com/photo-1591405351990-4726e331f141?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1591405351990-4726e331f141?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Nana Dua on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@nanadua96?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/black-and-silver-round-device-aVeKubCF-48?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "A computer cooling fan with AMD and GEFORCE GTX logos on a black surface",
+   "url": "https://images.unsplash.com/photo-1789464279700-61e3f261f131?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzZ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1789464279700-61e3f261f131?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzZ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    1200,
+    1600
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Anna Evans on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@anevans?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/computer-fan-with-amd-and-geforce-gtx-PlO2SHt57nQ?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "A geforce rtx graphics card box is shown",
+   "url": "https://images.unsplash.com/photo-1742459059965-75ed0d835088?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzd8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1742459059965-75ed0d835088?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzd8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Đào Hiếu on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@hieu101193?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/a-geforce-rtx-graphics-card-box-is-shown--lkMtsoG_bw?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "A close up of a computer case with a fan",
+   "url": "https://images.unsplash.com/photo-1723015297241-b1cbf891315e?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDd8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=2265&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1723015297241-b1cbf891315e?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDd8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2265,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by GAMERCOMP.RU on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@gamercomp?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/a-close-up-of-a-computer-case-with-a-fan-cl3LQoBGxP4?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "A large black box sitting on top of a carpeted floor",
+   "url": "https://images.unsplash.com/photo-1706954281090-c650503a3cc6?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDF8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1706954281090-c650503a3cc6?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDF8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    1200,
+    1600
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Xavier Foucrier on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@xavierfoucrier?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/a-large-black-box-sitting-on-top-of-a-carpeted-floor-QieU62Mmxv8?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "Nvidia logo and name on a green abstract background",
+   "url": "https://images.unsplash.com/photo-1781324174853-c32f22c398be?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA&ixlib=rb-4.1.0&w=2223&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1781324174853-c32f22c398be?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2223,
+    1501
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Brecht Corbeel on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@brechtcorbeel?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/nvidia-logo-and-name-on-a-green-abstract-background-5nElvwT2LhQ?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "A high-performance graphics card with three fans",
+   "url": "https://images.unsplash.com/photo-1770932588917-42c0ecd3f210?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDJ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1770932588917-42c0ecd3f210?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDJ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2400,
+    1351
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Back2Gaming on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@back2gaming?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/a-high-performance-graphics-card-with-three-fans-bXSC9GGir_A?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "Two nvidia titan x graphics cards side by side",
+   "url": "https://images.unsplash.com/photo-1771046831228-54766bba552b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzl8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1771046831228-54766bba552b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzl8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Back2Gaming on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@back2gaming?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/two-nvidia-titan-x-graphics-cards-side-by-side-hyiNFISCPm8?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "Nvidia geforce rtx graphics card with gold accents",
+   "url": "https://images.unsplash.com/photo-1760998761449-3ee19cdc45bf?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NTF8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1760998761449-3ee19cdc45bf?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NTF8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2400,
+    1409
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Gavin Phillips on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@gavinspavin?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/nvidia-geforce-rtx-graphics-card-with-gold-accents-mEQUQqVk-MU?utm_source=investiq_image_bank&utm_medium=referral"
   },
   {
    "shows": "Size comparison between RTX 3090 and RTX 4090",
@@ -778,300 +1066,6 @@
    "licence": "CC BY 2.0",
    "provider": "commons",
    "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_booth_-_SIGGRAPH_Asia_2009.jpg",
-   "plain": true
-  },
-  {
-   "shows": "Nvidia@16nm@Pascal@GP100@Tesla_P100@T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1___DSC07695-DSC07695",
-   "url": "https://live.staticflickr.com/65535/52192811029_5900db541a_b.jpg",
-   "preview": "https://live.staticflickr.com/65535/52192811029_5900db541a_z.jpg",
-   "size": [
-    1024,
-    683
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Photo by FritzchensFritz on Flickr, CC0",
-   "licence": "CC0",
-   "author_url": "https://www.flickr.com/photos/130561288@N04",
-   "low_res": true,
-   "provider": "flickr",
-   "source": "https://www.flickr.com/photos/130561288@N04/52192811029",
-   "plain": true
-  },
-  {
-   "shows": "Nvidia@16nm@Pascal@GP100@Tesla_P100@T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1___DSC06340-DSC06432",
-   "url": "https://live.staticflickr.com/65535/51785515291_f7b82d19a3_b.jpg",
-   "preview": "https://live.staticflickr.com/65535/51785515291_f7b82d19a3_z.jpg",
-   "size": [
-    1024,
-    576
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Photo by FritzchensFritz on Flickr, CC0",
-   "licence": "CC0",
-   "author_url": "https://www.flickr.com/photos/130561288@N04",
-   "low_res": true,
-   "provider": "flickr",
-   "source": "https://www.flickr.com/photos/130561288@N04/51785515291",
-   "plain": true
-  },
-  {
-   "shows": "Computer Store in Akihabara",
-   "url": "https://live.staticflickr.com/65535/51878908796_5725d1055d_b.jpg",
-   "preview": "https://live.staticflickr.com/65535/51878908796_5725d1055d_z.jpg",
-   "size": [
-    1024,
-    683
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Photo by Dick Thomas Johnson on Flickr, CC BY 2.0",
-   "licence": "CC BY 2.0",
-   "author_url": "https://www.flickr.com/photos/31029865@N06",
-   "low_res": true,
-   "provider": "flickr",
-   "source": "https://www.flickr.com/photos/31029865@N06/51878908796",
-   "plain": true
-  },
-  {
-   "shows": "Nvidia: Nvidia",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/BBP1.jpg/1920px-BBP1.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/BBP1.jpg/500px-BBP1.jpg",
-   "size": [
-    1920,
-    1424
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Luokj, CC BY-SA 3.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 3.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:BBP1.jpg",
-   "plain": true
-  },
-  {
-   "shows": "CES 2012 - NVIDIA",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/CES_2012_-_NVIDIA_%286791587078%29.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/CES_2012_-_NVIDIA_%286791587078%29.jpg/500px-CES_2012_-_NVIDIA_%286791587078%29.jpg",
-   "size": [
-    1600,
-    1200
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:CES_2012_-_NVIDIA_(6791587078).jpg",
-   "plain": true
-  },
-  {
-   "shows": "GeForce GTX 980 Ti ad truck 851-R5 and YouBike",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/GeForce_GTX_980_Ti_ad_truck_851-R5_and_YouBike_20150604.jpg/1920px-GeForce_GTX_980_Ti_ad_truck_851-R5_and_YouBike_20150604.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/GeForce_GTX_980_Ti_ad_truck_851-R5_and_YouBike_20150604.jpg/500px-GeForce_GTX_980_Ti_ad_truck_851-R5_and_YouBike_20150604.jpg",
-   "size": [
-    1920,
-    1280
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "NVIDIA Taiwan, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:GeForce_GTX_980_Ti_ad_truck_851-R5_and_YouBike_20150604.jpg",
-   "plain": true
-  },
-  {
-   "shows": "NVIDIA in Neihu Technology Park left-front",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/NVIDIA_in_Neihu_Technology_Park_left-front.jpg/1280px-NVIDIA_in_Neihu_Technology_Park_left-front.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/NVIDIA_in_Neihu_Technology_Park_left-front.jpg/500px-NVIDIA_in_Neihu_Technology_Park_left-front.jpg",
-   "size": [
-    1280,
-    1707
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Solomon203, CC BY-SA 3.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 3.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_in_Neihu_Technology_Park_left-front.jpg",
-   "plain": true
-  },
-  {
-   "shows": "Nvidia headquarters on San Tomas Expressway in Santa Clara . Photographed on April 19, 2008 by user Coolcaesar.",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Nvidiaheadquarters.jpg/1920px-Nvidiaheadquarters.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Nvidiaheadquarters.jpg/500px-Nvidiaheadquarters.jpg",
-   "size": [
-    1920,
-    1440
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Coolcaesar at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 3.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Nvidiaheadquarters.jpg",
-   "plain": true
-  },
-  {
-   "shows": "San Tomas Expressway at Nvidia",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/San_Tomas_Expressway_at_Nvidia.jpg/1920px-San_Tomas_Expressway_at_Nvidia.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/San_Tomas_Expressway_at_Nvidia.jpg/500px-San_Tomas_Expressway_at_Nvidia.jpg",
-   "size": [
-    1920,
-    714
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Dicklyon, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:San_Tomas_Expressway_at_Nvidia.jpg",
-   "plain": true
-  },
-  {
-   "shows": "KXRORS S300 SFF PC with GeForce RTX 5070 Founders Edition next to NVIDIA DGX Spark 2026 dllu",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/KXRORS_S300_SFF_PC_with_GeForce_RTX_5070_Founders_Edition_next_to_NVIDIA_DGX_Spark_2026_dllu.jpg/1920px-KXRORS_S300_SFF_PC_with_GeForce_RTX_5070_Founders_Edition_next_to_NVIDIA_DGX_Spark_2026_dllu.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/KXRORS_S300_SFF_PC_with_GeForce_RTX_5070_Founders_Edition_next_to_NVIDIA_DGX_Spark_2026_dllu.jpg/500px-KXRORS_S300_SFF_PC_with_GeForce_RTX_5070_Founders_Edition_next_to_NVIDIA_DGX_Spark_2026_dllu.jpg",
-   "size": [
-    1920,
-    1193
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Daniel Lu ( User:dllu ), CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:KXRORS_S300_SFF_PC_with_GeForce_RTX_5070_Founders_Edition_next_to_NVIDIA_DGX_Spark_2026_dllu.jpg",
-   "plain": true
-  },
-  {
-   "shows": "Nvidia DGX front view dllu",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nvidia_DGX_front_view_dllu.jpg/1920px-Nvidia_DGX_front_view_dllu.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nvidia_DGX_front_view_dllu.jpg/500px-Nvidia_DGX_front_view_dllu.jpg",
-   "size": [
-    1920,
-    1080
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Daniel Lu ( User:dllu ), CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX_front_view_dllu.jpg",
-   "plain": true
-  },
-  {
-   "shows": "Nvidia DGX Spark rear ports dllu",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Nvidia_DGX_Spark_rear_ports_dllu.jpg/1920px-Nvidia_DGX_Spark_rear_ports_dllu.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Nvidia_DGX_Spark_rear_ports_dllu.jpg/500px-Nvidia_DGX_Spark_rear_ports_dllu.jpg",
-   "size": [
-    1920,
-    1080
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Daniel Lu ( User:dllu ), CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX_Spark_rear_ports_dllu.jpg",
-   "plain": true
-  },
-  {
-   "shows": "Nvidia: Nvidia video cards",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/GPUopen.JPG/1920px-GPUopen.JPG",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/GPUopen.JPG/500px-GPUopen.JPG",
-   "size": [
-    1920,
-    1440
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "BiomedNMR, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:GPUopen.JPG",
-   "plain": true
-  },
-  {
-   "shows": "SXSW 2019 - SXSW Gaming",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/SXSW_2019_-_SXSW_Gaming_%2840471644693%29.jpg/1920px-SXSW_2019_-_SXSW_Gaming_%2840471644693%29.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/SXSW_2019_-_SXSW_Gaming_%2840471644693%29.jpg/500px-SXSW_2019_-_SXSW_Gaming_%2840471644693%29.jpg",
-   "size": [
-    1920,
-    1276
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Paul Hudson from United Kingdom, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:SXSW_2019_-_SXSW_Gaming_(40471644693).jpg",
-   "plain": true
-  },
-  {
-   "shows": "GPU die covered in liquid metal",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/GPU_die_covered_in_liquid_metal.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/GPU_die_covered_in_liquid_metal.jpg/500px-GPU_die_covered_in_liquid_metal.jpg",
-   "size": [
-    1600,
-    1200
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Phiarc, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:GPU_die_covered_in_liquid_metal.jpg",
-   "plain": true
-  },
-  {
-   "shows": "NVidia GeForce 6600GT AGP with GPU",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg/1920px-NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg",
-   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg/500px-NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg",
-   "size": [
-    1920,
-    1280
-   ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "credit": "Henry Mühlpfordt, CC BY-SA 3.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 3.0",
-   "provider": "commons",
-   "source": "https://commons.wikimedia.org/wiki/File:NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg",
    "plain": true
   }
  ]

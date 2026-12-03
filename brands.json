@@ -3,8 +3,8 @@
  "brands": {
   "AAPL": ["iPhone", "MacBook", "Apple Store", "Apple Watch", "AirPods", "iPad", "iMac", "Apple Park"],
   "MSFT": ["Microsoft", "Xbox", "Microsoft Surface"],
-  "NVDA": ["Nvidia", "GeForce", "GeForce RTX", "Nvidia RTX", "Nvidia GPU", "Nvidia graphics card", "Nvidia Jetson", "Nvidia DGX", "Nvidia headquarters", "Nvidia Shield", "Nvidia GTC", "Nvidia chip"],
-  "ANTHROPIC": ["Anthropic", "Claude AI", "Claude app", "Anthropic Claude", "Claude chatbot"],
+  "NVDA": ["Nvidia", "GeForce", "GeForce RTX", "Nvidia RTX", "Nvidia GPU", "Nvidia graphics card", "Nvidia Jetson", "Nvidia DGX", "Nvidia headquarters", "Nvidia Shield", "Nvidia GTC", "Nvidia chip", "RTX 4090", "RTX 3080", "RTX 3090", "RTX 5090", "GTX 1080", "Nvidia H100"],
+  "ANTHROPIC": ["Anthropic", "Claude AI", "Claude app", "Anthropic Claude", "Claude chatbot", "Claude Code", "Claude Sonnet", "Claude Opus", "Anthropic AI"],
   "AVGO": ["Broadcom", "Broadcom chip", "VMware", "VMware headquarters", "Broadcom headquarters", "VMware campus"],
   "PLTR": ["Palantir", "Palantir Technologies", "Palantir office", "Palantir headquarters"],
   "AMZN": ["Amazon box", "Amazon package", "Amazon Prime", "Amazon delivery", "Amazon Echo", "Kindle", "Amazon Go", "Amazon logo"],

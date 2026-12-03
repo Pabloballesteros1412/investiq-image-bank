@@ -782,18 +782,25 @@ class StockKeys(unittest.TestCase):
         self.assertIsNone(stock.WordPress.candidate(rec(1600, 1000)))                 # too small
         self.assertEqual(B.photo(c, "s", "x", "catalog", (0.5, 0.5))["credit"], "Photo by Ana on WordPress.org Photos, CC0")
 
-    def test_loc_and_wordpress_read_deeper_pages_with_page_one_unchanged(self):
-        asked = []
+    def test_paged_sources_read_deeper_pages_but_never_past_the_last(self):
+        asked, answer = [], {}
         orig = stock.fetch, stock._throttle
-        stock.fetch, stock._throttle = (lambda url, headers, **k: asked.append(url) or ([] if "wordpress" in url else {})), (lambda *a: None)
+        stock.fetch, stock._throttle = (lambda url, headers, **k: asked.append(url) or answer["a"]), (lambda *a: None)
         try:
-            for st, key in ((stock.LoC(), "sp"), (stock.WordPress(), "page")):
+            for st, key, more, last in ((stock.LoC(), "sp", {"pagination": {"total": 5}}, {"pagination": {"total": 2}}),
+                                        (stock.WordPress(), "page", [{}] * stock.PER_PAGE, []),
+                                        (stock.Unsplash(log=lambda *_: None), "page", {"total_pages": 5}, {"total_pages": 1})):
                 self.assertTrue(st.paged)
                 asked.clear()
+                answer["a"] = more
                 st.search("oil well"), st.search("oil well", 3)
                 q1, q3 = (urllib.parse.parse_qs(urllib.parse.urlsplit(u).query) for u in asked)
                 self.assertNotIn(key, q1)                                      # page 1: the cached address
-                self.assertEqual((q3[key], q3.get("q", q3.get("search"))), (["3"], ["oil well"]))
+                self.assertEqual((q3[key], q3.get("q", q3.get("search", q3.get("query")))), (["3"], ["oil well"]))
+                asked.clear()
+                answer["a"] = last
+                self.assertEqual((st.search("oil rig"), st.search("oil rig", 3)), ([], []))
+                self.assertEqual(len(asked), 1)                                # page 3 is past the last: not asked
         finally:
             stock.fetch, stock._throttle = orig
 

@@ -101665,8 +101665,36 @@
    "NVDA"
   ],
   "aliases": [],
+  "target": 60,
   "sector": "sector-tech",
   "photos": [
+   {
+    "shot": "hand",
+    "shows": "Jen-Hsun Huang, CEO of NVIDIA, carrying the torch for Moore’s Law",
+    "file": "flickr:30796823531",
+    "page": "https://www.flickr.com/photos/44124348109@N01/30796823531",
+    "url": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_b.jpg",
+    "preview": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_z.jpg",
+    "size": [
+     796,
+     1024
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by jurvetson on Flickr, CC BY 2.0",
+    "licence": "CC BY 2.0",
+    "licence_kind": "by",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "author": "jurvetson",
+    "year": null,
+    "how": "hand-picked",
+    "provider": "flickr",
+    "author_url": "https://www.flickr.com/photos/44124348109@N01",
+    "via": "openverse",
+    "low_res": true
+   },
    {
     "shot": "hq",
     "shows": "Nvidia sign",
@@ -101741,162 +101769,6 @@
     "how": "Commons search"
    },
    {
-    "shot": "b1",
-    "shows": "A close up of a computer with a purple light",
-    "file": "unsplash:nUDEzNpPUlA",
-    "page": "https://unsplash.com/photos/a-close-up-of-a-computer-with-a-purple-light-nUDEzNpPUlA?utm_source=investiq_image_bank&utm_medium=referral",
-    "url": "https://images.unsplash.com/photo-1560252771-4f4a8dcea42f?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MXx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
-    "preview": "https://images.unsplash.com/photo-1560252771-4f4a8dcea42f?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MXx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
-    "size": [
-     2250,
-     1500
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "credit": "Photo by Fredrick Tendong on Unsplash",
-    "licence": "Unsplash License",
-    "licence_kind": "unsplash",
-    "licence_url": "https://unsplash.com/license",
-    "author": "Fredrick Tendong",
-    "year": 2019,
-    "how": "unsplash search: GeForce",
-    "provider": "unsplash",
-    "author_url": "https://unsplash.com/@frdx?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/nUDEzNpPUlA/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MXx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA"
-   },
-   {
-    "shot": "b2",
-    "shows": "A close up of a graphics card on a table",
-    "file": "unsplash:TErYPw4o1KM",
-    "page": "https://unsplash.com/photos/a-close-up-of-a-graphics-card-on-a-table-TErYPw4o1KM?utm_source=investiq_image_bank&utm_medium=referral",
-    "url": "https://images.unsplash.com/photo-1555618565-9f2b0323a10d?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
-    "preview": "https://images.unsplash.com/photo-1555618565-9f2b0323a10d?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
-    "size": [
-     2250,
-     1500
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "credit": "Photo by Christian Wiediger on Unsplash",
-    "licence": "Unsplash License",
-    "licence_kind": "unsplash",
-    "licence_url": "https://unsplash.com/license",
-    "author": "Christian Wiediger",
-    "year": 2019,
-    "how": "unsplash search: Nvidia",
-    "provider": "unsplash",
-    "author_url": "https://unsplash.com/@christianw?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/TErYPw4o1KM/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww"
-   },
-   {
-    "shot": "b3",
-    "shows": "Selective focus photography of GEFORCE RTX graphics card",
-    "file": "unsplash:3GUW88tRmv8",
-    "page": "https://unsplash.com/photos/selective-focus-photography-of-geforce-rtx-graphics-card-3GUW88tRmv8?utm_source=investiq_image_bank&utm_medium=referral",
-    "url": "https://images.unsplash.com/photo-1555618254-84e2cf498b01?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8OHx8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=2251&q=80&fm=jpg&fit=max",
-    "preview": "https://images.unsplash.com/photo-1555618254-84e2cf498b01?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8OHx8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
-    "size": [
-     2251,
-     1501
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "credit": "Photo by Christian Wiediger on Unsplash",
-    "licence": "Unsplash License",
-    "licence_kind": "unsplash",
-    "licence_url": "https://unsplash.com/license",
-    "author": "Christian Wiediger",
-    "year": 2019,
-    "how": "unsplash search: Nvidia",
-    "provider": "unsplash",
-    "author_url": "https://unsplash.com/@christianw?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/3GUW88tRmv8/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8OHx8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww"
-   },
-   {
-    "shot": "b4",
-    "shows": "People are screaming with joy on a rollercoaster",
-    "file": "unsplash:Veh8oqV0MmM",
-    "page": "https://unsplash.com/photos/people-are-screaming-with-joy-on-a-rollercoaster-Veh8oqV0MmM?utm_source=investiq_image_bank&utm_medium=referral",
-    "url": "https://images.unsplash.com/photo-1749157968435-0337a6424415?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Nnx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA&ixlib=rb-4.1.0&w=2000&q=80&fm=jpg&fit=max",
-    "preview": "https://images.unsplash.com/photo-1749157968435-0337a6424415?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Nnx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
-    "size": [
-     2000,
-     1500
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "credit": "Photo by Anakin on Unsplash",
-    "licence": "Unsplash License",
-    "licence_kind": "unsplash",
-    "licence_url": "https://unsplash.com/license",
-    "author": "Anakin",
-    "year": 2025,
-    "how": "unsplash search: GeForce",
-    "provider": "unsplash",
-    "author_url": "https://unsplash.com/@hampter?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/Veh8oqV0MmM/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Nnx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA"
-   },
-   {
-    "shot": "b5",
-    "shows": "People enjoy a thrilling ride on a roller coaster",
-    "file": "unsplash:lZDo0vuvgIg",
-    "page": "https://unsplash.com/photos/people-enjoy-a-thrilling-ride-on-a-roller-coaster-lZDo0vuvgIg?utm_source=investiq_image_bank&utm_medium=referral",
-    "url": "https://images.unsplash.com/photo-1749157844490-c533b3021284?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8OHx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "preview": "https://images.unsplash.com/photo-1749157844490-c533b3021284?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8OHx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
-    "size": [
-     1200,
-     1800
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "credit": "Photo by Anakin on Unsplash",
-    "licence": "Unsplash License",
-    "licence_kind": "unsplash",
-    "licence_url": "https://unsplash.com/license",
-    "author": "Anakin",
-    "year": 2025,
-    "how": "unsplash search: GeForce",
-    "provider": "unsplash",
-    "author_url": "https://unsplash.com/@hampter?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/lZDo0vuvgIg/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8OHx8R2VGb3JjZXxlbnwxfHx8fDE3OTM5NzgwNzl8MA"
-   },
-   {
-    "shot": "b6",
-    "shows": "Nvidia building exterior with blue glass windows",
-    "file": "unsplash:gn2envzmfbg",
-    "page": "https://unsplash.com/photos/nvidia-building-exterior-with-blue-glass-windows-gn2envzmfbg?utm_source=investiq_image_bank&utm_medium=referral",
-    "url": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "preview": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
-    "size": [
-     1200,
-     1600
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "credit": "Photo by Abhishek Kumar on Unsplash",
-    "licence": "Unsplash License",
-    "licence_kind": "unsplash",
-    "licence_url": "https://unsplash.com/license",
-    "author": "Abhishek Kumar",
-    "year": 2025,
-    "how": "unsplash search: Nvidia",
-    "provider": "unsplash",
-    "author_url": "https://unsplash.com/@abhishek1124?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/gn2envzmfbg/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA"
-   },
-   {
     "shot": "hand",
     "shows": "Nvidia@5nm@AdaLovelace@AD102@GeForce RTX 4090@S TW 2324A1 U2F028.MOW AD102-301-A1",
     "file": "File:Nvidia@5nm@AdaLovelace@AD102@GeForce RTX 4090@S TW 2324A1 U2F028.MOW AD102-301-A1 DSC05020-DSC05082.jpg",
@@ -101964,33 +101836,6 @@
     "author": "Thingreenline4546",
     "year": 2024,
     "how": "hand-picked"
-   },
-   {
-    "shot": "hand",
-    "shows": "Jen-Hsun Huang, CEO of NVIDIA, carrying the torch for Moore’s Law",
-    "file": "flickr:30796823531",
-    "page": "https://www.flickr.com/photos/44124348109@N01/30796823531",
-    "url": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_b.jpg",
-    "preview": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_z.jpg",
-    "size": [
-     796,
-     1024
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "credit": "Photo by jurvetson on Flickr, CC BY 2.0",
-    "licence": "CC BY 2.0",
-    "licence_kind": "by",
-    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-    "author": "jurvetson",
-    "year": null,
-    "how": "hand-picked",
-    "provider": "flickr",
-    "author_url": "https://www.flickr.com/photos/44124348109@N01",
-    "via": "openverse",
-    "low_res": true
    },
    {
     "shot": "hand",
@@ -102384,12 +102229,38 @@
     "how": "hand-picked"
    },
    {
-    "shot": "b7",
-    "shows": "Black and silver round device",
-    "file": "unsplash:ts17B8i4Mog",
-    "page": "https://unsplash.com/photos/black-and-silver-round-device-ts17B8i4Mog?utm_source=investiq_image_bank&utm_medium=referral",
-    "url": "https://images.unsplash.com/photo-1621164071312-67bb68821b3f?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTF8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "preview": "https://images.unsplash.com/photo-1621164071312-67bb68821b3f?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTF8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "shot": "b1",
+    "shows": "A close up of a graphics card on a table",
+    "file": "unsplash:TErYPw4o1KM",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-graphics-card-on-a-table-TErYPw4o1KM?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1555618565-9f2b0323a10d?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1555618565-9f2b0323a10d?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Christian Wiediger on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Christian Wiediger",
+    "year": 2019,
+    "how": "unsplash search: Nvidia",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@christianw?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/TErYPw4o1KM/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8TnZpZGlhfGVufDF8fHx8MTc5Mzk3ODA3OHww"
+   },
+   {
+    "shot": "b2",
+    "shows": "Nvidia building exterior with blue glass windows",
+    "file": "unsplash:gn2envzmfbg",
+    "page": "https://unsplash.com/photos/nvidia-building-exterior-with-blue-glass-windows-gn2envzmfbg?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
     "size": [
      1200,
      1600
@@ -102398,16 +102269,432 @@
      0.5,
      0.5
     ],
-    "credit": "Photo by Bruno Yamazaky on Unsplash",
+    "credit": "Photo by Abhishek Kumar on Unsplash",
     "licence": "Unsplash License",
     "licence_kind": "unsplash",
     "licence_url": "https://unsplash.com/license",
-    "author": "Bruno Yamazaky",
-    "year": 2021,
+    "author": "Abhishek Kumar",
+    "year": 2025,
     "how": "unsplash search: Nvidia",
     "provider": "unsplash",
-    "author_url": "https://unsplash.com/@mryamazukino?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/ts17B8i4Mog/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTF8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA"
+    "author_url": "https://unsplash.com/@abhishek1124?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/gn2envzmfbg/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTN8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA"
+   },
+   {
+    "shot": "b3",
+    "shows": "Roller coaster descends from a cloudy sky",
+    "file": "unsplash:KpHCUY2Yyr8",
+    "page": "https://unsplash.com/photos/roller-coaster-descends-from-a-cloudy-sky-KpHCUY2Yyr8?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1753044049550-6a4529267a36?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTZ8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1753044049550-6a4529267a36?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTZ8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Anakin on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Anakin",
+    "year": 2025,
+    "how": "unsplash search: GeForce",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@hampter?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/KpHCUY2Yyr8/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTZ8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA"
+   },
+   {
+    "shot": "b4",
+    "shows": "Msi geforce rtx graphics card",
+    "file": "unsplash:mIUJZi8a828",
+    "page": "https://unsplash.com/photos/msi-geforce-rtx-graphics-card-mIUJZi8a828?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1601153211050-ae2e1fa428d7?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTh8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1601153211050-ae2e1fa428d7?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTh8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Javier Esteban on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Javier Esteban",
+    "year": 2020,
+    "how": "unsplash search: GeForce",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@javiestebaan?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/mIUJZi8a828/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTh8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA"
+   },
+   {
+    "shot": "b5",
+    "shows": "A close up of the geforce rxtx logo on the side of a",
+    "file": "unsplash:pIdTL025dnw",
+    "page": "https://unsplash.com/photos/a-close-up-of-the-geforce-rxtx-logo-on-the-side-of-a-pIdTL025dnw?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1706017280453-8acfe70fc32f?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1706017280453-8acfe70fc32f?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2400,
+     1350
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by GAMERCOMP.RU on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "GAMERCOMP.RU",
+    "year": 2024,
+    "how": "unsplash search: GeForce",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@gamercomp?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/pIdTL025dnw/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fEdlRm9yY2V8ZW58MXx8fHwxNzkzOTc4MDc5fDA"
+   },
+   {
+    "shot": "b6",
+    "shows": "A close up of a computer processor on a table",
+    "file": "unsplash:6T_Yvxw2z9Q",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-computer-processor-on-a-table-6T_Yvxw2z9Q?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1706954867029-3798018ae194?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mjd8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=2000&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1706954867029-3798018ae194?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mjd8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2000,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Xavier Foucrier on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Xavier Foucrier",
+    "year": 2024,
+    "how": "unsplash search: Nvidia",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@xavierfoucrier?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/6T_Yvxw2z9Q/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mjd8fE52aWRpYXxlbnwxfHx8fDE3OTM5NzgwNzh8MA"
+   },
+   {
+    "shot": "b7",
+    "shows": "White computer components with aorus geforce rtx graphics card",
+    "file": "unsplash:oGfS--fUPOU",
+    "page": "https://unsplash.com/photos/white-computer-components-with-aorus-geforce-rtx-graphics-card-oGfS--fUPOU?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1769773724549-38e234f3018a?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzR8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1769773724549-38e234f3018a?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzR8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Đào Hiếu on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Đào Hiếu",
+    "year": 2026,
+    "how": "unsplash search: GeForce",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@hieu101193?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/oGfS--fUPOU/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzR8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA"
+   },
+   {
+    "shot": "b8",
+    "shows": "Nvidia logo on a green background with abstract spheres",
+    "file": "unsplash:6TTK8af09gA",
+    "page": "https://unsplash.com/photos/nvidia-logo-on-a-green-background-with-abstract-spheres-6TTK8af09gA?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1781444486347-d9b2ac0688d5?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fE52aWRpYSUyMEpldHNvbnxlbnwxfHx8fDE3OTYzMjQ2ODh8MA&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1781444486347-d9b2ac0688d5?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fE52aWRpYSUyMEpldHNvbnxlbnwxfHx8fDE3OTYzMjQ2ODh8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2400,
+     1350
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Brecht Corbeel on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Brecht Corbeel",
+    "year": 2026,
+    "how": "unsplash search: Nvidia Jetson",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@brechtcorbeel?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/6TTK8af09gA/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fE52aWRpYSUyMEpldHNvbnxlbnwxfHx8fDE3OTYzMjQ2ODh8MA"
+   },
+   {
+    "shot": "b9",
+    "shows": "People riding a roller coaster on a sunny day",
+    "file": "unsplash:zBJyuj5cPtA",
+    "page": "https://unsplash.com/photos/people-riding-a-roller-coaster-on-a-sunny-day-zBJyuj5cPtA?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1757438979126-c4c9cde1fa0e?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzV8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1757438979126-c4c9cde1fa0e?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzV8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Anakin on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Anakin",
+    "year": 2025,
+    "how": "unsplash search: GeForce",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@hampter?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/zBJyuj5cPtA/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzV8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA"
+   },
+   {
+    "shot": "b10",
+    "shows": "Black and silver round device",
+    "file": "unsplash:aVeKubCF-48",
+    "page": "https://unsplash.com/photos/black-and-silver-round-device-aVeKubCF-48?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1591405351990-4726e331f141?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1591405351990-4726e331f141?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Nana Dua on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Nana Dua",
+    "year": 2020,
+    "how": "unsplash search: Nvidia",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@nanadua96?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/aVeKubCF-48/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA"
+   },
+   {
+    "shot": "b11",
+    "shows": "A computer cooling fan with AMD and GEFORCE GTX logos on a black surface",
+    "file": "unsplash:PlO2SHt57nQ",
+    "page": "https://unsplash.com/photos/computer-fan-with-amd-and-geforce-gtx-PlO2SHt57nQ?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1789464279700-61e3f261f131?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzZ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1789464279700-61e3f261f131?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzZ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     1200,
+     1600
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Anna Evans on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Anna Evans",
+    "year": 2026,
+    "how": "unsplash search: GeForce",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@anevans?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/PlO2SHt57nQ/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzZ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA"
+   },
+   {
+    "shot": "b12",
+    "shows": "A geforce rtx graphics card box is shown",
+    "file": "unsplash:-lkMtsoG_bw",
+    "page": "https://unsplash.com/photos/a-geforce-rtx-graphics-card-box-is-shown--lkMtsoG_bw?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1742459059965-75ed0d835088?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzd8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1742459059965-75ed0d835088?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzd8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Đào Hiếu on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Đào Hiếu",
+    "year": 2025,
+    "how": "unsplash search: Nvidia RTX",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@hieu101193?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/-lkMtsoG_bw/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzd8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA"
+   },
+   {
+    "shot": "b13",
+    "shows": "A close up of a computer case with a fan",
+    "file": "unsplash:cl3LQoBGxP4",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-computer-case-with-a-fan-cl3LQoBGxP4?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1723015297241-b1cbf891315e?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDd8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=2265&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1723015297241-b1cbf891315e?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDd8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2265,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by GAMERCOMP.RU on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "GAMERCOMP.RU",
+    "year": 2024,
+    "how": "unsplash search: Nvidia",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@gamercomp?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/cl3LQoBGxP4/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDd8fE52aWRpYXxlbnwxfHx8fDE3OTYzMjQzNTF8MA"
+   },
+   {
+    "shot": "b14",
+    "shows": "A large black box sitting on top of a carpeted floor",
+    "file": "unsplash:QieU62Mmxv8",
+    "page": "https://unsplash.com/photos/a-large-black-box-sitting-on-top-of-a-carpeted-floor-QieU62Mmxv8?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1706954281090-c650503a3cc6?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDF8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1706954281090-c650503a3cc6?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDF8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     1200,
+     1600
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Xavier Foucrier on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Xavier Foucrier",
+    "year": 2024,
+    "how": "unsplash search: Nvidia RTX",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@xavierfoucrier?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/QieU62Mmxv8/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDF8fE52aWRpYSUyMFJUWHxlbnwxfHx8fDE3OTYzMjQ1NjB8MA"
+   },
+   {
+    "shot": "b15",
+    "shows": "Nvidia logo and name on a green abstract background",
+    "file": "unsplash:5nElvwT2LhQ",
+    "page": "https://unsplash.com/photos/nvidia-logo-and-name-on-a-green-abstract-background-5nElvwT2LhQ?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1781324174853-c32f22c398be?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA&ixlib=rb-4.1.0&w=2223&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1781324174853-c32f22c398be?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2223,
+     1501
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Brecht Corbeel on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Brecht Corbeel",
+    "year": 2026,
+    "how": "unsplash search: Nvidia graphics card",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@brechtcorbeel?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/5nElvwT2LhQ/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA"
+   },
+   {
+    "shot": "b16",
+    "shows": "A high-performance graphics card with three fans",
+    "file": "unsplash:bXSC9GGir_A",
+    "page": "https://unsplash.com/photos/a-high-performance-graphics-card-with-three-fans-bXSC9GGir_A?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1770932588917-42c0ecd3f210?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDJ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1770932588917-42c0ecd3f210?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDJ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2400,
+     1351
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Back2Gaming on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Back2Gaming",
+    "year": 2026,
+    "how": "unsplash search: GeForce",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@back2gaming?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/bXSC9GGir_A/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDJ8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA"
+   },
+   {
+    "shot": "b17",
+    "shows": "Two nvidia titan x graphics cards side by side",
+    "file": "unsplash:hyiNFISCPm8",
+    "page": "https://unsplash.com/photos/two-nvidia-titan-x-graphics-cards-side-by-side-hyiNFISCPm8?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1771046831228-54766bba552b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzl8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1771046831228-54766bba552b?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzl8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Back2Gaming on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Back2Gaming",
+    "year": 2026,
+    "how": "unsplash search: Nvidia graphics card",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@back2gaming?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/hyiNFISCPm8/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzl8fE52aWRpYSUyMGdyYXBoaWNzJTIwY2FyZHxlbnwxfHx8fDE3OTYzMjQ2Njl8MA"
+   },
+   {
+    "shot": "b18",
+    "shows": "Nvidia geforce rtx graphics card with gold accents",
+    "file": "unsplash:mEQUQqVk-MU",
+    "page": "https://unsplash.com/photos/nvidia-geforce-rtx-graphics-card-with-gold-accents-mEQUQqVk-MU?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1760998761449-3ee19cdc45bf?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NTF8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1760998761449-3ee19cdc45bf?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NTF8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2400,
+     1409
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Gavin Phillips on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Gavin Phillips",
+    "year": 2025,
+    "how": "unsplash search: GeForce",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@gavinspavin?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/mEQUQqVk-MU/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NTF8fEdlRm9yY2V8ZW58MXx8fHwxNzk2MzI0Mzc3fDA"
    },
    {
     "shot": "geforce",
@@ -103641,8 +103928,7 @@
     "how": "hand-picked"
    }
   ],
-  "checked": "2026-11-06",
-  "target": 60
+  "checked": "2026-12-03"
  },
  "NVR": {
   "name": "NVR, Inc.",
@@ -152044,28 +152330,160 @@
     "person": true
    },
    {
-    "shot": "c2",
-    "shows": "Secretary of State Peter Kyle visits Anthropic in San Francisco",
-    "file": "File:Secretary of State Peter Kyle visits Anthropic in San Francisco. (54098999333).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/1920px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
-    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/500px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+    "shot": "b1",
+    "shows": "Anthropic text with purple glass structure on a white platform",
+    "file": "unsplash:WTxDzvTp6k0",
+    "page": "https://unsplash.com/photos/anthropic-text-with-purple-glass-structure-on-a-white-platform-WTxDzvTp6k0?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1781643803111-9a782debfbf8?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Nnx8QW50aHJvcGljfGVufDF8fHx8MTc5NjMyNDM1MXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1781643803111-9a782debfbf8?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Nnx8QW50aHJvcGljfGVufDF8fHx8MTc5NjMyNDM1MXww&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
     "size": [
-     1920,
-     1281
+     1200,
+     1778
     ],
     "focus": [
      0.5,
      0.5
     ],
-    "credit": "Department for Science, Innovation and Technology, CC BY 2.0, via Wikimedia Commons",
-    "licence": "CC BY 2.0",
-    "licence_kind": "by",
-    "licence_url": "https://creativecommons.org/licenses/by/2.0",
-    "author": "Department for Science, Innovation and Technology",
-    "year": 2024,
-    "how": "Commons category",
-    "category": "Anthropic Headquarters, San Francisco"
+    "credit": "Photo by Brecht Corbeel on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Brecht Corbeel",
+    "year": 2026,
+    "how": "unsplash search: Anthropic",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@brechtcorbeel?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/WTxDzvTp6k0/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Nnx8QW50aHJvcGljfGVufDF8fHx8MTc5NjMyNDM1MXww"
+   },
+   {
+    "shot": "b2",
+    "shows": "A person reads restaurant recommendations on their phone",
+    "file": "unsplash:_c9iPLn7emA",
+    "page": "https://unsplash.com/photos/a-person-reads-restaurant-recommendations-on-their-phone-_c9iPLn7emA?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1746286721753-fde48e5d1314?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NHx8Q2xhdWRlJTIwQUl8ZW58MXx8fHwxNzk2MzI0Mzc0fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1746286721753-fde48e5d1314?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NHx8Q2xhdWRlJTIwQUl8ZW58MXx8fHwxNzk2MzI0Mzc0fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Aerps.com on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Aerps.com",
+    "year": 2025,
+    "how": "unsplash search: Claude AI",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@almoya?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/_c9iPLn7emA/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NHx8Q2xhdWRlJTIwQUl8ZW58MXx8fHwxNzk2MzI0Mzc0fDA"
+   },
+   {
+    "shot": "b3",
+    "shows": "Someone is reading a list of tampa restaurants",
+    "file": "unsplash:s-1JFSUqg6A",
+    "page": "https://unsplash.com/photos/someone-is-reading-a-list-of-tampa-restaurants-s-1JFSUqg6A?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1746286721439-2b13cd164a95?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8Q2xhdWRlJTIwQUl8ZW58MXx8fHwxNzk2MzI0Mzc0fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1746286721439-2b13cd164a95?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8Q2xhdWRlJTIwQUl8ZW58MXx8fHwxNzk2MzI0Mzc0fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Aerps.com on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Aerps.com",
+    "year": 2025,
+    "how": "unsplash search: Claude AI",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@almoya?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/s-1JFSUqg6A/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8Q2xhdWRlJTIwQUl8ZW58MXx8fHwxNzk2MzI0Mzc0fDA"
+   },
+   {
+    "shot": "b4",
+    "shows": "The word anthropic within a purple circle and abstract shapes",
+    "file": "unsplash:4Y3wuQ-8YDI",
+    "page": "https://unsplash.com/photos/the-word-anthropic-within-a-purple-circle-and-abstract-shapes-4Y3wuQ-8YDI?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1781643452955-95201a9923f1?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8QW50aHJvcGljfGVufDF8fHx8MTc5NjMyNDM1MXww&ixlib=rb-4.1.0&w=2400&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1781643452955-95201a9923f1?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8QW50aHJvcGljfGVufDF8fHx8MTc5NjMyNDM1MXww&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2400,
+     1350
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Brecht Corbeel on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Brecht Corbeel",
+    "year": 2026,
+    "how": "unsplash search: Anthropic",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@brechtcorbeel?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/4Y3wuQ-8YDI/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8QW50aHJvcGljfGVufDF8fHx8MTc5NjMyNDM1MXww"
+   },
+   {
+    "shot": "b5",
+    "shows": "A laptop displaying openai 4.0 chatbot interface",
+    "file": "unsplash:YmSiFKOecCU",
+    "page": "https://unsplash.com/photos/a-laptop-displaying-openai-40-chatbot-interface-YmSiFKOecCU?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1784073829327-76999d522e45?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTZ8fEFudGhyb3BpY3xlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1784073829327-76999d522e45?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTZ8fEFudGhyb3BpY3xlbnwxfHx8fDE3OTYzMjQzNTF8MA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Brett Wharton on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Brett Wharton",
+    "year": 2026,
+    "how": "unsplash search: Anthropic",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@brettwharton?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/YmSiFKOecCU/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTZ8fEFudGhyb3BpY3xlbnwxfHx8fDE3OTYzMjQzNTF8MA"
+   },
+   {
+    "shot": "b6",
+    "shows": "A laptop screen displays \"claude fable 5 is currently unavailable.\"",
+    "file": "unsplash:edYkPPwG-pw",
+    "page": "https://unsplash.com/photos/a-laptop-screen-displays-claude-fable-5-is-currently-unavailable-edYkPPwG-pw?utm_source=investiq_image_bank&utm_medium=referral",
+    "url": "https://images.unsplash.com/photo-1782876088384-f8d303ac7da1?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mjd8fENsYXVkZSUyMEFJfGVufDF8fHx8MTc5NjMyNDM3NHww&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+    "preview": "https://images.unsplash.com/photo-1782876088384-f8d303ac7da1?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mjd8fENsYXVkZSUyMEFJfGVufDF8fHx8MTc5NjMyNDM3NHww&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+    "size": [
+     2250,
+     1500
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo by Brett Wharton on Unsplash",
+    "licence": "Unsplash License",
+    "licence_kind": "unsplash",
+    "licence_url": "https://unsplash.com/license",
+    "author": "Brett Wharton",
+    "year": 2026,
+    "how": "unsplash search: Claude AI",
+    "provider": "unsplash",
+    "author_url": "https://unsplash.com/@brettwharton?utm_source=investiq_image_bank&utm_medium=referral",
+    "track": "https://api.unsplash.com/photos/edYkPPwG-pw/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mjd8fENsYXVkZSUyMEFJfGVufDF8fHx8MTc5NjMyNDM3NHww"
    },
    {
     "shot": "c3",
@@ -152090,29 +152508,6 @@
     "year": 2020,
     "how": "Commons category",
     "category": "Anthropic Headquarters, San Francisco"
-   },
-   {
-    "shot": "s4",
-    "shows": "Jack Clark, co-founder of Anthropic, giving a talk on AI at the Schwarzman Centre in Oxford",
-    "file": "File:Jack Clark, co-founder of Anthropic, giving a talk on AI at the Schwarzman Centre in Oxford.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Jack_Clark,_co-founder_of_Anthropic,_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Jack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg/1920px-Jack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg",
-    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Jack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg/500px-Jack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg",
-    "size": [
-     1920,
-     1383
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "credit": "Mvolz, CC0, via Wikimedia Commons",
-    "licence": "CC0",
-    "licence_kind": "cc0",
-    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "author": "Mvolz",
-    "year": 2026,
-    "how": "Commons search"
    }
   ],
   "checked": "2026-12-03"
@@ -173056,8 +173451,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@theblowup?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/otzTypiXX5o/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDB8fGNsb3NlZCUyMHNob3B8ZW58MXx8fHwxNzk2Mjk5MzMwfDA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/otzTypiXX5o/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDB8fGNsb3NlZCUyMHNob3B8ZW58MXx8fHwxNzk2Mjk5MzMwfDA"
    },
    {
     "shot": "abandoned",
@@ -173106,8 +173500,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@ndcphoto?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/IrRY2uebB4s/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzF8fGVtcHR5JTIwY2hhaXJzfGVufDF8fHx8MTc5NjMwMjkzOHww",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/IrRY2uebB4s/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzF8fGVtcHR5JTIwY2hhaXJzfGVufDF8fHx8MTc5NjMwMjkzOHww"
    },
    {
     "shot": "office-box",
@@ -173133,8 +173526,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@cam_ballard?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/SGHmIMCUmcE/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NTR8fG9mZmljZSUyMGJveHxlbnwxfHx8fDE3OTYzMDI5NDB8MA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/SGHmIMCUmcE/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NTR8fG9mZmljZSUyMGJveHxlbnwxfHx8fDE3OTYzMDI5NDB8MA"
    },
    {
     "shot": "rusty-factory",
@@ -173160,8 +173552,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@jakubzerdzicki?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/TKJffuIcZu4/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MjR8fHJ1c3R5JTIwZmFjdG9yeXxlbnwxfHx8fDE3OTUwMDQ0NjR8MA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/TKJffuIcZu4/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MjR8fHJ1c3R5JTIwZmFjdG9yeXxlbnwxfHx8fDE3OTUwMDQ0NjR8MA"
    },
    {
     "shot": "store-closing",
@@ -173187,8 +173578,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@timmossholder?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/jBK5235avoE/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MjB8fHN0b3JlJTIwY2xvc2luZ3xlbnwxfHx8fDE3OTQ4Mzg0MTZ8MA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/jBK5235avoE/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MjB8fHN0b3JlJTIwY2xvc2luZ3xlbnwxfHx8fDE3OTQ4Mzg0MTZ8MA"
    },
    {
     "shot": "pawn-shop",
@@ -173214,8 +173604,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@acton_crawford?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/6ksGE-3b8r8/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mnx8cGF3biUyMHNob3B8ZW58MXx8fHwxNzk1MDA0NTA0fDA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/6ksGE-3b8r8/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mnx8cGF3biUyMHNob3B8ZW58MXx8fHwxNzk1MDA0NTA0fDA"
    },
    {
     "shot": "fog-city",
@@ -173264,8 +173653,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@footprintsdotjpeg?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/q58p3oxqY0Q/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTd8fHRocmlmdCUyMHN0b3JlfGVufDF8fHx8MTc5NTAwNDUyMHww",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/q58p3oxqY0Q/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTd8fHRocmlmdCUyMHN0b3JlfGVufDF8fHx8MTc5NTAwNDUyMHww"
    },
    {
     "shot": "shuttered",
@@ -173314,8 +173702,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@eniko?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/FueRaNunlUc/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8OHx8Z2hvc3QlMjB0b3dufGVufDF8fHx8MTc5NDgzODc4NHww",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/FueRaNunlUc/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8OHx8Z2hvc3QlMjB0b3dufGVufDF8fHx8MTc5NDgzODc4NHww"
    },
    {
     "shot": "storm-clouds",
@@ -173410,8 +173797,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@joonas1233?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/QgJPg11tF-o/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MjF8fGNsb3NlZCUyMGZhY3Rvcnl8ZW58MXx8fHwxNzk0ODM4OTIxfDA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/QgJPg11tF-o/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MjF8fGNsb3NlZCUyMGZhY3Rvcnl8ZW58MXx8fHwxNzk0ODM4OTIxfDA"
    },
    {
     "shot": "empty-warehouse",
@@ -173437,8 +173823,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@craftsmanconcrete_official?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/NADTQRbS0s4/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTF8fGVtcHR5JTIwd2FyZWhvdXNlfGVufDF8fHx8MTc5NDgzODk0NXww",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/NADTQRbS0s4/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTF8fGVtcHR5JTIwd2FyZWhvdXNlfGVufDF8fHx8MTc5NDgzODk0NXww"
    },
    {
     "shot": "rusty",
@@ -173487,8 +173872,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@frederikloewer?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/LHVSfQ1AgsU/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8YWJhbmRvbmVkJTIwaG91c2V8ZW58MXx8fHwxNzk0ODM4OTk2fDA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/LHVSfQ1AgsU/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8N3x8YWJhbmRvbmVkJTIwaG91c2V8ZW58MXx8fHwxNzk0ODM4OTk2fDA"
    },
    {
     "shot": "empty-parking-garage",
@@ -173514,8 +173898,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@raauw?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/5Rthn232WVw/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fGVtcHR5JTIwcGFya2luZyUyMGdhcmFnZXxlbnwxfHx8fDE3OTQ4MzkwODB8MA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/5Rthn232WVw/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MTl8fGVtcHR5JTIwcGFya2luZyUyMGdhcmFnZXxlbnwxfHx8fDE3OTQ4MzkwODB8MA"
    },
    {
     "shot": "empty-mall",
@@ -173541,8 +173924,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@jahan_photobox?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/aBp7s6RoSog/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDJ8fGVtcHR5JTIwbWFsbHxlbnwxfHx8fDE3OTYyOTkyODV8MA",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/aBp7s6RoSog/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDJ8fGVtcHR5JTIwbWFsbHxlbnwxfHx8fDE3OTYyOTkyODV8MA"
    },
    {
     "shot": "closed-store",
@@ -173568,8 +173950,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@5fr0ggy5?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/Ti-VSlNoEkA/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fGNsb3NlZCUyMHN0b3JlfGVufDF8fHx8MTc5NjI5OTI4OHww",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/Ti-VSlNoEkA/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8Mzh8fGNsb3NlZCUyMHN0b3JlfGVufDF8fHx8MTc5NjI5OTI4OHww"
    },
    {
     "shot": "empty-office",
@@ -173595,8 +173976,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@fertroulik?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/lIipHR8mi3o/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDh8fGVtcHR5JTIwb2ZmaWNlfGVufDF8fHx8MTc5NjI5OTI5OHww",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/lIipHR8mi3o/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NDh8fGVtcHR5JTIwb2ZmaWNlfGVufDF8fHx8MTc5NjI5OTI5OHww"
    },
    {
     "shot": "empty-street",
@@ -173622,8 +174002,7 @@
     "how": "catalog",
     "provider": "unsplash",
     "author_url": "https://unsplash.com/@brandialxndra?utm_source=investiq_image_bank&utm_medium=referral",
-    "track": "https://api.unsplash.com/photos/Jkm7KSiOZUY/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzF8fGVtcHR5JTIwc3RyZWV0fGVufDF8fHx8MTc5NjI5OTMwMHww",
-    "track_pending": true
+    "track": "https://api.unsplash.com/photos/Jkm7KSiOZUY/download?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8MzF8fGVtcHR5JTIwc3RyZWV0fGVufDF8fHx8MTc5NjI5OTMwMHww"
    },
    {
     "shot": "sale-sign",
