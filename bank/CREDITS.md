@@ -4216,15 +4216,43 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 
 ## Nvidia (NVDA)
 
+- Jen-Hsun Huang, CEO of NVIDIA, carrying the torch for Moore’s Law: Photo by jurvetson on Flickr, CC BY 2.0. [30796823531](https://www.flickr.com/photos/44124348109@N01/30796823531)
 - Nvidia sign: Will Buckner, CC BY 2.0, via Wikimedia Commons. [Nvidia sign.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg)
 - Jensen huang stanford 008: Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons. [Jensen huang stanford 2026-04-30 008.jpg](https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008.jpg)
 - Nvidia Ra'anana office: Amir Shtanger, CC BY-SA 3.0, via Wikimedia Commons. [Nvidia Ra'anana office.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_Ra%27anana_office.jpg)
-- A close up of a graphics card on a table: Photo by Christian Wiediger on Unsplash. [TErYPw4o1KM](https://unsplash.com/photos/a-close-up-of-a-graphics-card-on-a-table-TErYPw4o1KM?utm_source=investiq_image_bank&utm_medium=referral)
-- Nvidia building exterior with blue glass windows: Photo by Abhishek Kumar on Unsplash. [gn2envzmfbg](https://unsplash.com/photos/nvidia-building-exterior-with-blue-glass-windows-gn2envzmfbg?utm_source=investiq_image_bank&utm_medium=referral)
 - Nvidia@5nm@AdaLovelace@AD102@GeForce RTX 4090@S TW 2324A1 U2F028.MOW AD102-301-A1: Fritzchens Fritz, CC0, via Wikimedia Commons. [Nvidia@5nm@AdaLovelace@AD102@GeForce RTX 4090@S TW 2324A1 U2F028.MOW AD102-301-A1 DSC05020-DSC05082.jpg](https://commons.wikimedia.org/wiki/File:Nvidia@5nm@AdaLovelace@AD102@GeForce_RTX_4090@S_TW_2324A1_U2F028.MOW_AD102-301-A1_DSC05020-DSC05082.jpg)
 - Nvidia beer sheva office: Michael Sharvit (מיכאל שרביט), CC BY-SA 4.0, via Wikimedia Commons. [Nvidia beer sheva office.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_beer_sheva_office.jpg)
 - Nvidia Sign at Taipei, Neihu District, Taiwan Nov 09, 2024 03-04-00 PM: Thingreenline4546, CC BY-SA 4.0, via Wikimedia Commons. [Nvidia Sign at Taipei, Neihu District, Taiwan Nov 09, 2024 03-04-00 PM.jpeg](https://commons.wikimedia.org/wiki/File:Nvidia_Sign_at_Taipei,_Neihu_District,_Taiwan_Nov_09,_2024_03-04-00_PM.jpeg)
-- Jen-Hsun Huang, CEO of NVIDIA, carrying the torch for Moore’s Law: Photo by jurvetson on Flickr, CC BY 2.0. [30796823531](https://www.flickr.com/photos/44124348109@N01/30796823531)
+- 2788-2888 San Tomas Expressway: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons. [2788-2888 San Tomas Expressway.jpg](https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expressway.jpg)
+- Nvidia Melanox: דוד שי, CC BY-SA 4.0, via Wikimedia Commons. [Nvidia Melanox.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_Melanox.jpg)
+- Nvdia Endeavor Grand Opening atrium and cocoon Prostak Gensler: Daniel J. Prostak Crocodiletiger~commonswiki used courtesy of Jessie Shao, CC BY-SA 4.0, via Wikimedia Commons. [Nvdia Endeavor Grand Opening atrium and cocoon Prostak Gensler.jpg](https://commons.wikimedia.org/wiki/File:Nvdia_Endeavor_Grand_Opening_atrium_and_cocoon_Prostak_Gensler.jpg)
+- Nvdia Endeavor Grand Signage wall Prostak: Daniel J. Prostak; Crocodiletiger~commonswiki Crocodiletiger~commonswiki used courtesy of Daniel Prostak, CC BY-SA 4.0, via Wikimedia Commons. [Nvdia Endeavor Grand Signage wall Prostak.jpg](https://commons.wikimedia.org/wiki/File:Nvdia_Endeavor_Grand_Signage_wall_Prostak.jpg)
+- NVIDIA Jetson Nano Developer Kit: Thomas Amberg, CC BY-SA 2.0, via Wikimedia Commons. [NVIDIA Jetson Nano Developer Kit (40790261993).jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_Jetson_Nano_Developer_Kit_(40790261993).jpg)
+- Nvidia DGX Spark oblique view dllu: Daniel Lu ( User:dllu ), CC BY-SA 4.0, via Wikimedia Commons. [Nvidia DGX Spark oblique view dllu.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_DGX_Spark_oblique_view_dllu.jpg)
+- Nvidia GP102-895-A1 Pascal from a P40: Tim Sheerman-Chase, CC BY 4.0, via Wikimedia Commons. [Nvidia GP102-895-A1 Pascal from a P40.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_GP102-895-A1_Pascal_from_a_P40.jpg)
+- NVIDIA GPU reflow: Binary Koala, CC BY-SA 2.0, via Wikimedia Commons. [NVIDIA GPU reflow.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_GPU_reflow.jpg)
+- NVIDIA SHIELD TV 2017 with controller and power cable: Premeditated, CC BY-SA 4.0, via Wikimedia Commons. [NVIDIA SHIELD TV 2017 with controller and power cable.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_SHIELD_TV_2017_with_controller_and_power_cable.jpg)
+- Nvidia Shield: Guilland, CC BY-SA 4.0, via Wikimedia Commons. [Nvidia Shield.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_Shield.jpg)
+- NVIDIA GeForce GTX280vsGTX285 G200vsG200b(Tesla) Stack- - ZS-PMax: Fritzchens Fritz from Berlin, CC0, via Wikimedia Commons. [NVIDIA GeForce GTX280vsGTX285 G200vsG200b(Tesla) Stack-DSC03797-DSC03848 - ZS-PMax (23417514373).jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_GeForce_GTX280vsGTX285_G200vsG200b(Tesla)_Stack-DSC03797-DSC03848_-_ZS-PMax_(23417514373).jpg)
+- GTX1070(GP104) vs GTX1060(GP106): Fritzchens Fritz from Berlin, CC0, via Wikimedia Commons. [GTX1070(GP104) vs GTX1060(GP106) (36230799276).jpg](https://commons.wikimedia.org/wiki/File:GTX1070(GP104)_vs_GTX1060(GP106)_(36230799276).jpg)
+- Nvidia geforce ti 4600 gpu 23-03: Henry Mühlpfordt, CC BY-SA 3.0, via Wikimedia Commons. [Nvidia geforce ti 4600 gpu 2007-11-27 23-03.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_geforce_ti_4600_gpu_2007-11-27_23-03.jpg)
+- Stacked Turing Chips TU104 TU106 TU116: Fritzchens Fritz from Berlin, CC0, via Wikimedia Commons. [Stacked Turing Chips TU104 TU106 TU116 DSC08577-DSC08577 (50891015413).jpg](https://commons.wikimedia.org/wiki/File:Stacked_Turing_Chips_TU104_TU106_TU116_DSC08577-DSC08577_(50891015413).jpg)
+- Nvidia GM200 GeForce GTX 980 Ti die shot: Flickr - Fritzchens Fritz, CC0, via Wikimedia Commons. [Nvidia GM200 GeForce GTX 980 Ti die shot.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg)
+- G92 NVIDIA GPU: cpradi, CC BY 2.0, via Wikimedia Commons. [G92 NVIDIA GPU.jpg](https://commons.wikimedia.org/wiki/File:G92_NVIDIA_GPU.jpg)
+- Nvidia DGX-B200-HGX: Pokiiri, CC BY-SA 4.0, via Wikimedia Commons. [Nvidia DGX-B200-HGX.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg)
+- A close up of a graphics card on a table: Photo by Christian Wiediger on Unsplash. [TErYPw4o1KM](https://unsplash.com/photos/a-close-up-of-a-graphics-card-on-a-table-TErYPw4o1KM?utm_source=investiq_image_bank&utm_medium=referral)
+- Nvidia building exterior with blue glass windows: Photo by Abhishek Kumar on Unsplash. [gn2envzmfbg](https://unsplash.com/photos/nvidia-building-exterior-with-blue-glass-windows-gn2envzmfbg?utm_source=investiq_image_bank&utm_medium=referral)
+- Msi geforce rtx graphics card: Photo by Javier Esteban on Unsplash. [mIUJZi8a828](https://unsplash.com/photos/msi-geforce-rtx-graphics-card-mIUJZi8a828?utm_source=investiq_image_bank&utm_medium=referral)
+- A close up of the geforce rxtx logo on the side of a: Photo by GAMERCOMP.RU on Unsplash. [pIdTL025dnw](https://unsplash.com/photos/a-close-up-of-the-geforce-rxtx-logo-on-the-side-of-a-pIdTL025dnw?utm_source=investiq_image_bank&utm_medium=referral)
+- A close up of a computer processor on a table: Photo by Xavier Foucrier on Unsplash. [6T_Yvxw2z9Q](https://unsplash.com/photos/a-close-up-of-a-computer-processor-on-a-table-6T_Yvxw2z9Q?utm_source=investiq_image_bank&utm_medium=referral)
+- A close up of a computer case with a fan: Photo by GAMERCOMP.RU on Unsplash. [cl3LQoBGxP4](https://unsplash.com/photos/a-close-up-of-a-computer-case-with-a-fan-cl3LQoBGxP4?utm_source=investiq_image_bank&utm_medium=referral)
+- Two nvidia titan x graphics cards side by side: Photo by Back2Gaming on Unsplash. [hyiNFISCPm8](https://unsplash.com/photos/two-nvidia-titan-x-graphics-cards-side-by-side-hyiNFISCPm8?utm_source=investiq_image_bank&utm_medium=referral)
+- Nvidia geforce rtx graphics card with gold accents: Photo by Gavin Phillips on Unsplash. [mEQUQqVk-MU](https://unsplash.com/photos/nvidia-geforce-rtx-graphics-card-with-gold-accents-mEQUQqVk-MU?utm_source=investiq_image_bank&utm_medium=referral)
+- RTX 3090 Founders Edition: Adam Kapetanakis, CC BY-SA 4.0, via Wikimedia Commons. [RTX 3090 Founders Edition.jpg](https://commons.wikimedia.org/wiki/File:RTX_3090_Founders_Edition.jpg)
+- Nvidia@8nm@Ampere@GA102@GeForce RTX 3090@S TW 2032A1 SNNB9W.000 GA102-300-A1: Fritzchens Fritz from Berlin, CC0, via Wikimedia Commons. [Nvidia@8nm@Ampere@GA102@GeForce RTX 3090@S TW 2032A1 SNNB9W.000 GA102-300-A1 DSC06025-DSC06107 (50740715646).jpg](https://commons.wikimedia.org/wiki/File:Nvidia@8nm@Ampere@GA102@GeForce_RTX_3090@S_TW_2032A1_SNNB9W.000_GA102-300-A1_DSC06025-DSC06107_(50740715646).jpg)
+- Nvidia DGX GB200: Pokiiri, CC BY-SA 4.0, via Wikimedia Commons. [Nvidia DGX GB200.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_DGX_GB200.jpg)
+- Nvidia: Nvidia Tesla: Raysonho @ Open Grid Scheduler / Grid Engine, CC0, via Wikimedia Commons. [NvidiaTesla2075.JPG](https://commons.wikimedia.org/wiki/File:NvidiaTesla2075.JPG)
+- Nvidia@5nm@AdaLovelace@AD102@GeForce_RTX_4090@S_TW_2324A1_U2F028.MOW_AD102-301-A1___DSCx6@IR: Photo by FritzchensFritz on Flickr, CC0. [53156939446](https://www.flickr.com/photos/130561288@N04/53156939446)
 - Size comparison between RTX 3090 and RTX 4090: Benlisquare, CC BY-SA 4.0, via Wikimedia Commons. [Size comparison between RTX 3090 and RTX 4090.jpg](https://commons.wikimedia.org/wiki/File:Size_comparison_between_RTX_3090_and_RTX_4090.jpg)
 - Nvidia Jetson Orin NX on a motherboard Computex 2025: 4300streetcar, CC BY 4.0, via Wikimedia Commons. [Nvidia Jetson Orin NX on a motherboard Computex 2025.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_Jetson_Orin_NX_on_a_motherboard_Computex_2025.jpg)
 - NVIDIA Headquarters: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons. [NVIDIA Headquarters.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg)
@@ -4246,6 +4274,8 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Nvidia@16nm@Pascal@GP100@Tesla_P100@T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1___DSC07695-DSC07695: Photo by FritzchensFritz on Flickr, CC0. [52192811029](https://www.flickr.com/photos/130561288@N04/52192811029)
 - Nvidia@16nm@Pascal@GP100@Tesla_P100@T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1___DSC06340-DSC06432: Photo by FritzchensFritz on Flickr, CC0. [51785515291](https://www.flickr.com/photos/130561288@N04/51785515291)
 - Computer Store in Akihabara: Photo by Dick Thomas Johnson on Flickr, CC BY 2.0. [51878908796](https://www.flickr.com/photos/31029865@N06/51878908796)
+- Nvidia: Nvidia: Luokj, CC BY-SA 3.0, via Wikimedia Commons. [BBP1.jpg](https://commons.wikimedia.org/wiki/File:BBP1.jpg)
+- CES 2012 - NVIDIA: The Conmunity - Pop Culture Geek from Los Angeles, CA, USA, CC BY 2.0, via Wikimedia Commons. [CES 2012 - NVIDIA (6791587078).jpg](https://commons.wikimedia.org/wiki/File:CES_2012_-_NVIDIA_(6791587078).jpg)
 
 ## NXP Semiconductors (NXPI)
 
@@ -6193,6 +6223,13 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Zoom headquarters on Almaden Boulevard in San Jose, California. Photographed on June 21, 2020 by user Coolcaesar.: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons. [Zoomheadquarters.jpg](https://commons.wikimedia.org/wiki/File:Zoomheadquarters.jpg)
 - VFRÖ - Zoom Meeting 3/2020: Photo by radiofabrik on Flickr, CC BY 2.0. [49693224797](https://www.flickr.com/photos/31964246@N04/49693224797)
 
+## Anthropic (ANTHROPIC)
+
+- Dario Amodei, Anthropic CEO (per Wikidata): TechCrunch, CC BY 2.0, via Wikimedia Commons. [Dario Amodei at TechCrunch Disrupt 2023 02 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg)
+- Dario Amodei, Anthropic CEO, in 2023: UK Prime Minister, CC BY 2.0, via Wikimedia Commons. [Dario Amodei in 2023.jpg](https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023.jpg)
+- A person reads restaurant recommendations on their phone: Photo by Aerps.com on Unsplash. [_c9iPLn7emA](https://unsplash.com/photos/a-person-reads-restaurant-recommendations-on-their-phone-_c9iPLn7emA?utm_source=investiq_image_bank&utm_medium=referral)
+- 500 Howard Street, San Francisco, leased by Anthropic since 2023 (here in January 2020, when it held Slack's offices): HaeB, CC BY-SA 4.0, via Wikimedia Commons. [Slack offices, Howard Street, San Francisco (viewed from the south-west, January 2020).jpg](https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg)
+
 ## Technology sector (sector-tech)
 
 - A rack of servers in a server room: Photo by Kevin Ache on Unsplash. [2JJ3wBHu4_0](https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=investiq_image_bank&utm_medium=referral)
@@ -6244,6 +6281,11 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Black and blue bluetooth earbuds: Photo by TheRegisti on Unsplash. [qt9_OfTaaeY](https://unsplash.com/photos/black-and-blue-bluetooth-earbuds-qt9_OfTaaeY?utm_source=investiq_image_bank&utm_medium=referral)
 - Black flat screen computer monitor beside black and gray remote control: Photo by Linus Mimietz on Unsplash. [01hQvBUC7rI](https://unsplash.com/photos/black-flat-screen-computer-monitor-beside-black-and-gray-remote-control-01hQvBUC7rI?utm_source=investiq_image_bank&utm_medium=referral)
 - Black cordless computer mouse on black surface: Photo by Pascal M. on Unsplash. [4PchFKrUw84](https://unsplash.com/photos/black-cordless-computer-mouse-on-black-surface-4PchFKrUw84?utm_source=investiq_image_bank&utm_medium=referral)
+- Young woman with laptop holding a hot coffee closeup: Shixart1985, CC BY 2.0, via Wikimedia Commons. [Young woman with laptop holding a hot coffee closeup.jpg](https://commons.wikimedia.org/wiki/File:Young_woman_with_laptop_holding_a_hot_coffee_closeup.jpg)
+- Silicon Valley, facing southward towards Downtown San Jose, 2014: Coolcaesar, CC BY-SA 3.0, via Wikimedia Commons. [Silicon Valley, facing southward towards Downtown San Jose, 2014.jpg](https://commons.wikimedia.org/wiki/File:Silicon_Valley,_facing_southward_towards_Downtown_San_Jose,_2014.jpg)
+- Skeleton programming code: Monky2020, CC BY-SA 4.0, via Wikimedia Commons. [Skeleton programming code.jpg](https://commons.wikimedia.org/wiki/File:Skeleton_programming_code.jpg)
+- Mechanical Keyboard: SolarMainframe, CC BY-SA 4.0, via Wikimedia Commons. [Mechanical Keyboard.jpg](https://commons.wikimedia.org/wiki/File:Mechanical_Keyboard.jpg)
+- Open Compute Server Front: Robert.Harker, CC BY-SA 3.0, via Wikimedia Commons. [Open Compute Server Front.jpg](https://commons.wikimedia.org/wiki/File:Open_Compute_Server_Front.jpg)
 
 ## Health care sector (sector-health)
 
@@ -6350,6 +6392,10 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Bank of Lithuania, Eastern Facade, Kaunas, Lithuania, 1924 - 1927: Ke an, CC BY-SA 4.0, via Wikimedia Commons. [Bank of Lithuania, Eastern Facade, Kaunas, Lithuania, 1924 - 1927.jpg](https://commons.wikimedia.org/wiki/File:Bank_of_Lithuania,_Eastern_Facade,_Kaunas,_Lithuania,_1924_-_1927.jpg)
 - A large building with a lot of glass doors: Photo by Declan Sun on Unsplash. [qHKmtr6X1tc](https://unsplash.com/photos/a-large-building-with-a-lot-of-glass-doors-qHKmtr6X1tc?utm_source=investiq_image_bank&utm_medium=referral)
 - New York Stock Exchange August 2017 04: Arild Vågen, CC BY-SA 4.0, via Wikimedia Commons. [New York Stock Exchange August 2017 04.jpg](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg)
+- Canary Wharf from Limehouse London June 2016 HDR: King of Hearts, CC BY-SA 4.0, via Wikimedia Commons. [Canary Wharf from Limehouse London June 2016 HDR.jpg](https://commons.wikimedia.org/wiki/File:Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg)
+- 5223 Shanghai JinMao SWFC: Architect (Jin Mao Tower): Adrian Smith Architect(SWFC): Kohn Pedersen Fox Photographer: Jakub Hałun, CC BY-SA 3.0, via Wikimedia Commons. [20090426 5223 Shanghai JinMao SWFC.jpg](https://commons.wikimedia.org/wiki/File:20090426_5223_Shanghai_JinMao_SWFC.jpg)
+- City of London skyline from London City Hall - Oct 2008: Diliff, CC BY-SA 3.0, via Wikimedia Commons. [City of London skyline from London City Hall - Oct 2008.jpg](https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg)
+- Cabot Square, Canary Wharf - June 2008: Diliff, CC BY-SA 3.0, via Wikimedia Commons. [Cabot Square, Canary Wharf - June 2008.jpg](https://commons.wikimedia.org/wiki/File:Cabot_Square,_Canary_Wharf_-_June_2008.jpg)
 
 ## Consumer discretionary sector (sector-consumer-discretionary)
 
@@ -6615,6 +6661,7 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Irving Oil Refinery - Saint John, NB: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons. [Irving Oil Refinery - Saint John, NB.jpg](https://commons.wikimedia.org/wiki/File:Irving_Oil_Refinery_-_Saint_John,_NB.jpg)
 - Oil Well Derrick - Kettleman North Dome 4-30-11 B1: Armona, CC BY-SA 3.0, via Wikimedia Commons. [Oil Well Derrick - Kettleman North Dome 4-30-11 B1.jpg](https://commons.wikimedia.org/wiki/File:Oil_Well_Derrick_-_Kettleman_North_Dome_4-30-11_B1.jpg)
 - Oil pipeline pumping station, northeast Colorado: Greg Goebel from Loveland CO, USA, CC BY-SA 2.0, via Wikimedia Commons. [Oil pipeline pumping station, northeast Colorado.jpg](https://commons.wikimedia.org/wiki/File:Oil_pipeline_pumping_station,_northeast_Colorado.jpg)
+- Fawley refinery at sunset - geograph.org.uk: Steve Daniels, CC BY-SA 2.0, via Wikimedia Commons. [Fawley refinery at sunset - geograph.org.uk - 5055650.jpg](https://commons.wikimedia.org/wiki/File:Fawley_refinery_at_sunset_-_geograph.org.uk_-_5055650.jpg)
 
 ## Utilities sector (sector-utilities)
 
@@ -6845,6 +6892,17 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Trees near body of water during daytime: Photo by Andy Feliciotti on Unsplash. [6dlG3Te05kQ](https://unsplash.com/photos/trees-near-body-of-water-during-daytime-6dlG3Te05kQ?utm_source=investiq_image_bank&utm_medium=referral)
 - 1 U.S. dollar banknote: Photo by Aidan Bartos on Unsplash. [v9rZ3Yz6fSg](https://unsplash.com/photos/1-us-dollar-banknote-v9rZ3Yz6fSg?utm_source=investiq_image_bank&utm_medium=referral)
 - A grand neoclassical building with tall columns: Photo by Sebastian Schuster on Unsplash. [t0bJlqg3jeU](https://unsplash.com/photos/a-grand-neoclassical-building-with-tall-columns-t0bJlqg3jeU?utm_source=investiq_image_bank&utm_medium=referral)
+- dollar bill macro: Anturaju Daniel from Romania, CC BY 2.0, via Wikimedia Commons. [Macro 016 (8549875367).jpg](https://commons.wikimedia.org/wiki/File:Macro_016_(8549875367).jpg)
+- One dollar bill by the wall (Unsplash): NeONBRAND neonbrand, CC0, via Wikimedia Commons. [One dollar bill by the wall (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:One_dollar_bill_by_the_wall_(Unsplash).jpg)
+- A stack of money sitting on top of a table: Photo by Marek Studzinski on Unsplash. [hwl5DUbd020](https://unsplash.com/photos/a-stack-of-money-sitting-on-top-of-a-table-hwl5DUbd020?utm_source=investiq_image_bank&utm_medium=referral)
+- A row of tall stone columns lining a paved walkway in soft light: Photo by Maik Winnecke on Unsplash. [dQqKVv8upK0](https://unsplash.com/photos/stone-columns-lining-paved-walkway-dQqKVv8upK0?utm_source=investiq_image_bank&utm_medium=referral)
+- A neoclassical building with columns and tall windows under a bright blue sky: Photo by Adrien Olichon on Unsplash. [UCLbXjKC4NU](https://unsplash.com/photos/neoclassical-building-under-blue-sky-UCLbXjKC4NU?utm_source=investiq_image_bank&utm_medium=referral)
+- A stack of twenty dollar bills sitting on top of a table: Photo by Blogging Guide on Unsplash. [WlG-I3OTxm8](https://unsplash.com/photos/a-stack-of-twenty-dollar-bills-sitting-on-top-of-a-table-WlG-I3OTxm8?utm_source=investiq_image_bank&utm_medium=referral)
+- Hands holding money and using calculator on phone: Photo by Jakub Żerdzicki on Unsplash. [9JxJ3QdsA-I](https://unsplash.com/photos/hands-holding-money-and-using-calculator-on-phone-9JxJ3QdsA-I?utm_source=investiq_image_bank&utm_medium=referral)
+- Magnifying glass over folded us dollar bills: Photo by Sasun Bughdaryan on Unsplash. [JQCN7nOEsd4](https://unsplash.com/photos/magnifying-glass-over-folded-us-dollar-bills-JQCN7nOEsd4?utm_source=investiq_image_bank&utm_medium=referral)
+- A hundred dollar bill folded into a piece of paper: Photo by Arphy on Unsplash. [47zgON1ApGU](https://unsplash.com/photos/a-hundred-dollar-bill-folded-into-a-piece-of-paper-47zgON1ApGU?utm_source=investiq_image_bank&utm_medium=referral)
+- A neoclassical building with tall columns under a bright blue sky: Photo by Adrien Olichon on Unsplash. [rzlLNsN5MFU](https://unsplash.com/photos/neoclassical-building-with-tall-columns-rzlLNsN5MFU?utm_source=investiq_image_bank&utm_medium=referral)
+- Row of stone columns casting shadows on a sunny day: Photo by Pix Tresa on Unsplash. [LvvIma6We8U](https://unsplash.com/photos/row-of-stone-columns-casting-shadows-on-a-sunny-day-LvvIma6We8U?utm_source=investiq_image_bank&utm_medium=referral)
 
 ## Inflation & cost of living (inflation)
 
@@ -7043,6 +7101,13 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Help Wanted - Nebraska: Bradley Weber, CC BY 2.0, via Wikimedia Commons. [Help Wanted - Nebraska (44113871694).jpg](https://commons.wikimedia.org/wiki/File:Help_Wanted_-_Nebraska_(44113871694).jpg)
 - Two rectangular green and red tool cases on white surface: Photo by Susan Holt Simpson on Unsplash. [2nSdQEd-Exc](https://unsplash.com/photos/two-rectangular-green-and-red-tool-cases-on-white-surface-2nSdQEd-Exc?utm_source=investiq_image_bank&utm_medium=referral)
 - A plumber repairs plumbing in a bathroom: Photo by bhagya laxmi on Unsplash. [jaP5ClBdIyU](https://unsplash.com/photos/a-plumber-repairs-plumbing-in-a-bathroom-jaP5ClBdIyU?utm_source=investiq_image_bank&utm_medium=referral)
+- Lab technician looking through the microscope: Shixart1985, CC BY 2.0, via Wikimedia Commons. [Lab technician looking through the microscope.jpg](https://commons.wikimedia.org/wiki/File:Lab_technician_looking_through_the_microscope.jpg)
+- TR Forklift Operator: U.S. Navy photo by Seaman Apprentice Aaron Haro Gonzalez, public domain, via Wikimedia Commons. [TR Forklift Operator (8326767).jpg](https://commons.wikimedia.org/wiki/File:TR_Forklift_Operator_(8326767).jpg)
+- A seamstress at work: Rwebogora, CC BY-SA 4.0, via Wikimedia Commons. [A seamstress at work.jpg](https://commons.wikimedia.org/wiki/File:A_seamstress_at_work.jpg)
+- Hairdresser at work: Rwebogora, CC BY-SA 4.0, via Wikimedia Commons. [Hairdresser at work.jpg](https://commons.wikimedia.org/wiki/File:Hairdresser_at_work.jpg)
+- Dentist in Mexico attending a child: Miguel Angel Omaña Rojas, CC BY 4.0, via Wikimedia Commons. [Dentist in Mexico attending a child.jpg](https://commons.wikimedia.org/wiki/File:Dentist_in_Mexico_attending_a_child.jpg)
+- A very large call centre in Lakeland , FL: Petiatil ( talk ) on Wikipedia-en ., public domain, via Wikimedia Commons. [Callcentre.jpg](https://commons.wikimedia.org/wiki/File:Callcentre.jpg)
+- "Now Hiring" Sign: Photo by DiscoA340 Logo design by Chatham County Government, CC0, via Wikimedia Commons. ["Now Hiring" Sign.jpg](https://commons.wikimedia.org/wiki/File:%22Now_Hiring%22_Sign.jpg)
 
 ## Wall Street & stock market rallies (bull-market)
 
@@ -7096,6 +7161,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Bull silhouette on a hill against a vibrant orange sunset: Photo by Daryan Shamkhali on Unsplash. [cye6So5v_Y0](https://unsplash.com/photos/bull-silhouette-on-a-hill-against-a-vibrant-orange-sunset-cye6So5v_Y0?utm_source=investiq_image_bank&utm_medium=referral)
 - A close-up of a grey and white bull with a yellow ear tag: Photo by Volodymyr Lymariev on Unsplash. [3t-SEZF0fVo](https://unsplash.com/photos/bull-with-yellow-ear-tag-3t-SEZF0fVo?utm_source=investiq_image_bank&utm_medium=referral)
 - A statue of two bulls in front of a building: Photo by Cheung Yin on Unsplash. [2Cg8bSQarDg](https://unsplash.com/photos/a-statue-of-two-bulls-in-front-of-a-building-2Cg8bSQarDg?utm_source=investiq_image_bank&utm_medium=referral)
+- Walking in the Financial District: Ferfive, CC BY 4.0, via Wikimedia Commons. [Walking in the Financial District (10).jpg](https://commons.wikimedia.org/wiki/File:Walking_in_the_Financial_District_(10).jpg)
+- Walking in Wall Street: Ferfive, CC BY 4.0, via Wikimedia Commons. [Walking in Wall Street (8).jpg](https://commons.wikimedia.org/wiki/File:Walking_in_Wall_Street_(8).jpg)
+- Manhattan from Weehawken, NJ: Dmitry Avdeev, CC BY-SA 3.0, via Wikimedia Commons. [Manhattan from Weehawken, NJ.jpg](https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg)
 
 ## Market crash & volatility (crash)
 
@@ -7149,6 +7217,16 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Clouds during golden hour: Photo by Tom Barrett on Unsplash. [hgGplX3PFBg](https://unsplash.com/photos/clouds-during-golden-hour-hgGplX3PFBg?utm_source=investiq_image_bank&utm_medium=referral)
 - A close up of a game of dominos on a table: Photo by Denise Jans on Unsplash. [F2v6_828cfg](https://unsplash.com/photos/a-close-up-of-a-game-of-dominos-on-a-table-F2v6_828cfg?utm_source=investiq_image_bank&utm_medium=referral)
 - A house of cards balanced precariously on a dark surface: Photo by Merrilee Schultz on Unsplash. [Ad9MY4DWCNg](https://unsplash.com/photos/a-house-of-cards-balanced-precariously-on-a-dark-surface-Ad9MY4DWCNg?utm_source=investiq_image_bank&utm_medium=referral)
+- Tavurvur volcano edit: Taro Taylor edit by Richard Bartz, CC BY 2.0, via Wikimedia Commons. [Tavurvur volcano edit.jpg](https://commons.wikimedia.org/wiki/File:Tavurvur_volcano_edit.jpg)
+- Domino (game) with game pieces: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons. [Domino -- 2021 -- 6766.jpg](https://commons.wikimedia.org/wiki/File:Domino_--_2021_--_6766.jpg)
+- Evolution of a Tornado: JasonWeingart, CC BY-SA 4.0, via Wikimedia Commons. [Evolution of a Tornado.jpg](https://commons.wikimedia.org/wiki/File:Evolution_of_a_Tornado.jpg)
+- Coup de foudre et bateaux amarrées aux cotes de la Galite: Atef Ouni, CC BY-SA 4.0, via Wikimedia Commons. [Coup de foudre et bateaux amarrées aux cotes de la Galite.jpg](https://commons.wikimedia.org/wiki/File:Coup_de_foudre_et_bateaux_amarr%C3%A9es_aux_cotes_de_la_Galite.jpg)
+- Shipwreck Point Reyes, Inverness: Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons. [Shipwreck Point Reyes, Inverness.jpg](https://commons.wikimedia.org/wiki/File:Shipwreck_Point_Reyes,_Inverness.jpg)
+- Cyclone Catarina from the ISS on March 26 2004: Astronaut photograph ISS008-E-19646 was taken March 7, 2004, with a Kodak DCS760 digital camera equipped with an 50-mm lens, and is provided by the Earth Observations Laboratory, Johnson Space Center., public domain, via Wikimedia Commons. [Cyclone Catarina from the ISS on March 26 2004.JPG](https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG)
+- Cloud to ground lightning bangalore: Ezhuttukari, CC BY-SA 3.0, via Wikimedia Commons. [Cloud to ground lightning bangalore.jpg](https://commons.wikimedia.org/wiki/File:Cloud_to_ground_lightning_bangalore.jpg)
+- Kamchatka Brown Bear near Dvuhyurtochnoe on: Robert F. Tobler, CC BY-SA 4.0, via Wikimedia Commons. [Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg](https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg)
+- F5 tornado Elie Manitoba 2007: Justin Hobson ( Justin1569 at English Wikipedia ), CC BY-SA 3.0, via Wikimedia Commons. [F5 tornado Elie Manitoba 2007.jpg](https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg)
+- Wreck of Cabo de Santa Maria, 2010 December - 4: Ximonic (Simo Räsänen), CC BY-SA 4.0, via Wikimedia Commons. [Wreck of Cabo de Santa Maria, 2010 December - 4.jpg](https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December_-_4.jpg)
 
 ## Artificial intelligence boom (ai)
 
@@ -7201,6 +7279,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Autonomous vehicle driving on a city street: Photo by Victor Svistunov on Unsplash. [WHVn6Qid6Hs](https://unsplash.com/photos/autonomous-vehicle-driving-on-a-city-street-WHVn6Qid6Hs?utm_source=investiq_image_bank&utm_medium=referral)
 - Programming code: Martin Vorel, CC BY-SA 4.0, via Wikimedia Commons. [Programming code.jpg](https://commons.wikimedia.org/wiki/File:Programming_code.jpg)
 - Tesla-NVIDIA GPU cluster: ChrisDag, CC BY 2.0, via Wikimedia Commons. [Tesla-NVIDIA GPU cluster (3706444821).jpg](https://commons.wikimedia.org/wiki/File:Tesla-NVIDIA_GPU_cluster_(3706444821).jpg)
+- TRD NV Las Vegas Robo Bartender: Grueslayer, CC BY-SA 4.0, via Wikimedia Commons. [TRD NV Las Vegas Robo Bartender.jpg](https://commons.wikimedia.org/wiki/File:TRD_NV_Las_Vegas_Robo_Bartender.jpg)
+- Service robot in Japanese restaurant: Saggittarius A, CC BY-SA 4.0, via Wikimedia Commons. [Service robot in Japanese restaurant.jpg](https://commons.wikimedia.org/wiki/File:Service_robot_in_Japanese_restaurant.jpg)
+- Autonomous compact tractors in a Texas vineyard, Nov 2012: ASIrobots, CC BY-SA 3.0, via Wikimedia Commons. [Autonomous compact tractors in a Texas vineyard, Nov 2012.jpg](https://commons.wikimedia.org/wiki/File:Autonomous_compact_tractors_in_a_Texas_vineyard,_Nov_2012.jpg)
 
 ## AI data centers & power demand (datacenters)
 
@@ -7307,6 +7388,8 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Lithography machine at INESC MN: Misn02, CC BY-SA 4.0, via Wikimedia Commons. [Lithography machine at INESC MN.jpg](https://commons.wikimedia.org/wiki/File:Lithography_machine_at_INESC_MN.jpg)
 - 2N6282: NPN silicon Darlington power transistor; 60V; 20A; 160W; hFE min: 750; TO-3 packaging; Manufacturer: Motorola: Mister rf, CC BY-SA 4.0, via Wikimedia Commons. [2N6282 die.jpg](https://commons.wikimedia.org/wiki/File:2N6282_die.jpg)
 - IMac A1173 Motherboard Closeup: Oligopolism, CC0, via Wikimedia Commons. [IMac A1173 Motherboard Closeup.jpg](https://commons.wikimedia.org/wiki/File:IMac_A1173_Motherboard_Closeup.jpg)
+- SN7481AN 16 bit read/write memory Manufactured by Texas Instruments, 1979.: Mister rf, CC BY-SA 4.0, via Wikimedia Commons. [SN7481.jpg](https://commons.wikimedia.org/wiki/File:SN7481.jpg)
+- Canon 350D Logic Board 1: Perituss, CC0, via Wikimedia Commons. [Canon 350D Logic Board 1.jpg](https://commons.wikimedia.org/wiki/File:Canon_350D_Logic_Board_1.jpg)
 
 ## Bitcoin & crypto (crypto)
 
@@ -7360,6 +7443,10 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Ethereum Crypto Sustainability: Edwin.images, CC BY-SA 4.0, via Wikimedia Commons. [Ethereum Crypto Sustainability.jpg](https://commons.wikimedia.org/wiki/File:Ethereum_Crypto_Sustainability.jpg)
 - Bitcoin "challenge coin": Isokivi, CC BY-SA 3.0, via Wikimedia Commons. [Bitcoin "challenge coin".jpg](https://commons.wikimedia.org/wiki/File:Bitcoin_%22challenge_coin%22.jpg)
 - Woman holding a Bitcoin physical coin with blurry background: Shixart1985, CC BY 2.0, via Wikimedia Commons. [Woman holding a Bitcoin physical coin with blurry background.jpg](https://commons.wikimedia.org/wiki/File:Woman_holding_a_Bitcoin_physical_coin_with_blurry_background.jpg)
+- 25 BTC Gold Casascius coin 2011 by Gage Skidmore: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons. [25 BTC Gold Casascius coin 2011 by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:25_BTC_Gold_Casascius_coin_2011_by_Gage_Skidmore.jpg)
+- Silver once physical bitcoin 5000 francs CFA: Copyleft, CC BY 4.0, via Wikimedia Commons. [Silver once physical bitcoin 5000 francs CFA.png](https://commons.wikimedia.org/wiki/File:Silver_once_physical_bitcoin_5000_francs_CFA.png)
+- One bitcoin sitting atop bundles of US $100 notes: Flying Logos, CC BY-SA 4.0, via Wikimedia Commons. [One bitcoin sitting atop bundles of US $100 notes.png](https://commons.wikimedia.org/wiki/File:One_bitcoin_sitting_atop_bundles_of_US_$100_notes.png)
+- Close-up of a physical Ethereum coin: Ivan Radic, CC BY 2.0, via Wikimedia Commons. [Close-up of a physical Ethereum coin (51002904687).jpg](https://commons.wikimedia.org/wiki/File:Close-up_of_a_physical_Ethereum_coin_(51002904687).jpg)
 
 ## Gold (gold)
 
@@ -7413,6 +7500,8 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Stacks of gold coins with one coin on top: Photo by Jorge Campos on Unsplash. [VNhPJ85ccNo](https://unsplash.com/photos/stacks-of-gold-coins-with-one-coin-on-top-VNhPJ85ccNo?utm_source=investiq_image_bank&utm_medium=referral)
 - Gold floral pendant necklace on blue fabric: Photo by Zayed Ahmed Zadu on Unsplash. [AcfG37WxGnA](https://unsplash.com/photos/gold-floral-pendant-necklace-on-blue-fabric-AcfG37WxGnA?utm_source=investiq_image_bank&utm_medium=referral)
 - A pair of gold bracelets sitting on top of a wooden box: Photo by mansi shah on Unsplash. [8angSQtYgKc](https://unsplash.com/photos/a-pair-of-gold-bracelets-sitting-on-top-of-a-wooden-box-8angSQtYgKc?utm_source=investiq_image_bank&utm_medium=referral)
+- Branch Mint Sovereigns: Snd3054, CC0, via Wikimedia Commons. [Branch Mint Sovereigns.jpg](https://commons.wikimedia.org/wiki/File:Branch_Mint_Sovereigns.jpg)
+- Gold ingots in Ming: Shizhao, CC0, via Wikimedia Commons. [Gold ingots in Ming.JPG](https://commons.wikimedia.org/wiki/File:Gold_ingots_in_Ming.JPG)
 
 ## Oil & energy (oil)
 
@@ -7465,6 +7554,28 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - A gas station lit up at night time: Photo by Michal Hajtas on Unsplash. [j2Ao7oKJIRI](https://unsplash.com/photos/a-gas-station-lit-up-at-night-time-j2Ao7oKJIRI?utm_source=investiq_image_bank&utm_medium=referral)
 - A car is parked in between two rusty barrels: Photo by Cristian Macovei on Unsplash. [7KM7n7ipdVE](https://unsplash.com/photos/a-car-is-parked-in-between-two-rusty-barrels-7KM7n7ipdVE?utm_source=investiq_image_bank&utm_medium=referral)
 - Oil rig at sea during a dramatic sunset: Photo by Gustavo Sánchez on Unsplash. [9BOkOMB3Rug](https://unsplash.com/photos/oil-rig-at-sea-during-a-dramatic-sunset-9BOkOMB3Rug?utm_source=investiq_image_bank&utm_medium=referral)
+- STEGAL pipeline construction 2: Thuringius, CC0, via Wikimedia Commons. [STEGAL pipeline construction 2.jpg](https://commons.wikimedia.org/wiki/File:STEGAL_pipeline_construction_2.jpg)
+- Fuel depot and trains near Matsumoto station: Syced, CC0, via Wikimedia Commons. [Fuel depot and trains near Matsumoto station (31808).jpg](https://commons.wikimedia.org/wiki/File:Fuel_depot_and_trains_near_Matsumoto_station_(31808).jpg)
+- Pumping gas by hand: MarkBuckawicki, CC0, via Wikimedia Commons. [Pumping gas by hand.JPG](https://commons.wikimedia.org/wiki/File:Pumping_gas_by_hand.JPG)
+- LNG tanker seen from Sellin Südstrand 18: Leonhard Lenz, CC0, via Wikimedia Commons. [LNG tanker seen from Sellin Südstrand 2023-05-28 18.jpg](https://commons.wikimedia.org/wiki/File:LNG_tanker_seen_from_Sellin_S%C3%BCdstrand_2023-05-28_18.jpg)
+- An oil tanker, Cochin Oil Terminal: Rangan Datta Wiki, CC BY-SA 4.0, via Wikimedia Commons. [An oil tanker, Cochin Oil Terminal.jpg](https://commons.wikimedia.org/wiki/File:An_oil_tanker,_Cochin_Oil_Terminal.jpg)
+- Oil tanker ship: Photo by Dylan McLeod on Unsplash. [4zqvu9dyvSk](https://unsplash.com/photos/oil-tanker-ship-4zqvu9dyvSk?utm_source=investiq_image_bank&utm_medium=referral)
+- An oil pump sitting next to a body of water: Photo by Gerhard Crous on Unsplash. [fBKLYsF9Jzc](https://unsplash.com/photos/an-oil-pump-sitting-next-to-a-body-of-water-fBKLYsF9Jzc?utm_source=investiq_image_bank&utm_medium=referral)
+- The sun is setting over a large oil refinery: Photo by Vivek Vg on Unsplash. [_I5O6IOG51U](https://unsplash.com/photos/the-sun-is-setting-over-a-large-oil-refinery-_I5O6IOG51U?utm_source=investiq_image_bank&utm_medium=referral)
+- A gas station lit up at night with cars parked: Photo by Lance Chang on Unsplash. [UXzxKjU0TSA](https://unsplash.com/photos/a-gas-station-lit-up-at-night-with-cars-parked-UXzxKjU0TSA?utm_source=investiq_image_bank&utm_medium=referral)
+- A large industrial plant is lit up at night: Photo by Daesun Kim on Unsplash. [l0jeQOBbCAA](https://unsplash.com/photos/a-large-industrial-plant-is-lit-up-at-night-l0jeQOBbCAA?utm_source=investiq_image_bank&utm_medium=referral)
+- A large ship in the water: Photo by Bernardo Ferrari on Unsplash. [St-xt2e7AD0](https://unsplash.com/photos/a-large-ship-in-the-water-St-xt2e7AD0?utm_source=investiq_image_bank&utm_medium=referral)
+- An old rusty gas pump sitting on the side of a road: Photo by Krišjānis Kazaks on Unsplash. [f_W2X96qgcM](https://unsplash.com/photos/an-old-rusty-gas-pump-sitting-on-the-side-of-a-road-f_W2X96qgcM?utm_source=investiq_image_bank&utm_medium=referral)
+- A large boat floating on top of a body of water: Photo by Georg Eiermann on Unsplash. [IAw34pdzbLw](https://unsplash.com/photos/a-large-boat-floating-on-top-of-a-body-of-water-IAw34pdzbLw?utm_source=investiq_image_bank&utm_medium=referral)
+- A black and white photo of an oil pump: Photo by Jacob Padilla on Unsplash. [h37hkqwPMhU](https://unsplash.com/photos/a-black-and-white-photo-of-an-oil-pump-h37hkqwPMhU?utm_source=investiq_image_bank&utm_medium=referral)
+- An oil rig in the middle of the ocean: Photo by Erik Mclean on Unsplash. [PXVE2F_BYi8](https://unsplash.com/photos/an-oil-rig-in-the-middle-of-the-ocean-PXVE2F_BYi8?utm_source=investiq_image_bank&utm_medium=referral)
+- Man in white t-shirt standing beside red suv during daytime: Photo by Gene Gallin on Unsplash. [9RBbXL32Haw](https://unsplash.com/photos/man-in-white-t-shirt-standing-beside-red-suv-during-daytime-9RBbXL32Haw?utm_source=investiq_image_bank&utm_medium=referral)
+- Oil pump jack in a field with yellow flowers: Photo by Nils Huenerfuerst on Unsplash. [9tZfueqEsAo](https://unsplash.com/photos/oil-pump-jack-in-a-field-with-yellow-flowers-9tZfueqEsAo?utm_source=investiq_image_bank&utm_medium=referral)
+- Drilling rig operating at night with lights on: Photo by Jesse Barker on Unsplash. [NlylPQr8yq8](https://unsplash.com/photos/drilling-rig-operating-at-night-with-lights-on-NlylPQr8yq8?utm_source=investiq_image_bank&utm_medium=referral)
+- Tanker ship sailing towards mountains under cloudy sky: Photo by Oceanic Village on Unsplash. [ai_BjZxR_fE](https://unsplash.com/photos/tanker-ship-sailing-towards-mountains-under-cloudy-sky-ai_BjZxR_fE?utm_source=investiq_image_bank&utm_medium=referral)
+- A close-up of a gas pump nozzle at a station: Photo by Michael Pointner on Unsplash. [IxCySK9GzbI](https://unsplash.com/photos/a-close-up-of-a-gas-pump-nozzle-at-a-station-IxCySK9GzbI?utm_source=investiq_image_bank&utm_medium=referral)
+- An old oil pump sitting in the middle of the desert: Photo by Strange Happenings on Unsplash. [MhM49uAV4mE](https://unsplash.com/photos/an-old-oil-pump-sitting-in-the-middle-of-the-desert-MhM49uAV4mE?utm_source=investiq_image_bank&utm_medium=referral)
+- Offshore oil rig platform in the ocean: Photo by LEONARDO BENITEZ on Unsplash. [wUtrVs02uqA](https://unsplash.com/photos/offshore-oil-rig-platform-in-the-ocean-wUtrVs02uqA?utm_source=investiq_image_bank&utm_medium=referral)
 
 ## Tariffs & trade war (tariffs)
 
@@ -7518,6 +7629,19 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Large shipping cranes at a container terminal at night with lights reflecting on the water: Photo by Sondre Millstein on Unsplash. [cdm1L4MzCWQ](https://unsplash.com/photos/shipping-cranes-at-night-container-terminal-cdm1L4MzCWQ?utm_source=investiq_image_bank&utm_medium=referral)
 - White and blue metal crane under blue sky during daytime: Photo by fred crandon on Unsplash. [0JRcFvUbGAY](https://unsplash.com/photos/white-and-blue-metal-crane-under-blue-sky-during-daytime-0JRcFvUbGAY?utm_source=investiq_image_bank&utm_medium=referral)
 - A large amount of containers are stacked on top of each other: Photo by Fejuz on Unsplash. [q6j5mSRpi50](https://unsplash.com/photos/a-large-amount-of-containers-are-stacked-on-top-of-each-other-q6j5mSRpi50?utm_source=investiq_image_bank&utm_medium=referral)
+- Netherlands Customs Douane Schiphol Airport: Amin, CC BY-SA 4.0, via Wikimedia Commons. [Netherlands Customs Douane Schiphol Airport.jpg](https://commons.wikimedia.org/wiki/File:Netherlands_Customs_Douane_Schiphol_Airport.jpg)
+- Container loading with forklift at warehouse in Thailand: Goterrestrial, CC BY 4.0, via Wikimedia Commons. [Container loading with forklift at warehouse in Thailand.jpg](https://commons.wikimedia.org/wiki/File:Container_loading_with_forklift_at_warehouse_in_Thailand.jpg)
+- Warehouse filled with stacked pallets showcasing efficient space usage during daytime operations: Shixart1985, CC BY 2.0, via Wikimedia Commons. [Warehouse filled with stacked pallets showcasing efficient space usage during daytime operations.jpg](https://commons.wikimedia.org/wiki/File:Warehouse_filled_with_stacked_pallets_showcasing_efficient_space_usage_during_daytime_operations.jpg)
+- Container Terminal Tollerort, Vorhafen, Hamburg: Matti Blume, CC BY-SA 4.0, via Wikimedia Commons. [Container Terminal Tollerort, Vorhafen, Hamburg (P1080405).jpg](https://commons.wikimedia.org/wiki/File:Container_Terminal_Tollerort,_Vorhafen,_Hamburg_(P1080405).jpg)
+- Glycine max kz02: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, via Wikimedia Commons. [Glycine max kz02.jpg](https://commons.wikimedia.org/wiki/File:Glycine_max_kz02.jpg)
+- Field corn: Sensitivegut, CC0, via Wikimedia Commons. [Field corn.jpg](https://commons.wikimedia.org/wiki/File:Field_corn.jpg)
+- Bamberg Bahnhof Güterwägen mit Drahtrollen 0342: Ermell, CC BY-SA 4.0, via Wikimedia Commons. [Bamberg Bahnhof Güterwägen mit Drahtrollen 0342.jpg](https://commons.wikimedia.org/wiki/File:Bamberg_Bahnhof_G%C3%BCterw%C3%A4gen_mit_Drahtrollen_0342.jpg)
+- Aerial photograph of a cargo ship: Wilfredo Rodríguez (Wilfredor), CC BY-SA 3.0, via Wikimedia Commons. [Aerial photograph of a cargo ship.jpg](https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_a_cargo_ship.jpg)
+- Hamburg port by night 07: [[User:Ad Meskens| Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated. This image is not in the public domain. A statement such as "From Wikimedia Commons" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license. ]], CC BY-SA 4.0, via Wikimedia Commons. [Hamburg port by night 07.jpg](https://commons.wikimedia.org/wiki/File:Hamburg_port_by_night_07.jpg)
+- Ashdod Port Aerial View: Amos Meron, CC BY-SA 3.0, via Wikimedia Commons. [Ashdod Port Aerial View.jpg](https://commons.wikimedia.org/wiki/File:Ashdod_Port_Aerial_View.jpg)
+- Centerm at night as seen from Canada Place: Dllu, CC BY-SA 4.0, via Wikimedia Commons. [Centerm at night as seen from Canada Place.jpg](https://commons.wikimedia.org/wiki/File:Centerm_at_night_as_seen_from_Canada_Place.jpg)
+- CargoNet 185 Vindeln - Tvärålund: Kabelleger / David Gubler This photo was taken with Hasselblad L1D-20c, CC BY-SA 4.0, via Wikimedia Commons. [CargoNet 185 Vindeln - Tvärålund.jpg](https://commons.wikimedia.org/wiki/File:CargoNet_185_Vindeln_-_Tv%C3%A4r%C3%A5lund.jpg)
+- Cranes in the Port of Bremerhaven: Godot13, CC BY-SA 3.0, via Wikimedia Commons. [Cranes in the Port of Bremerhaven.jpg](https://commons.wikimedia.org/wiki/File:Cranes_in_the_Port_of_Bremerhaven.jpg)
 
 ## China economy (china)
 
@@ -7624,6 +7748,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - 2014 Tbilisi, Tablica elektroniczna z kursami walut: Marcin Konsek, CC BY-SA 4.0, via Wikimedia Commons. [2014 Tbilisi, Tablica elektroniczna z kursami walut.jpg](https://commons.wikimedia.org/wiki/File:2014_Tbilisi,_Tablica_elektroniczna_z_kursami_walut.jpg)
 - A pile of money sitting on top of a table: Photo by Gio Bartlett on Unsplash. [YRItNaB_HT8](https://unsplash.com/photos/a-pile-of-money-sitting-on-top-of-a-table-YRItNaB_HT8?utm_source=investiq_image_bank&utm_medium=referral)
 - Person holding a smartphone while counting cash near a window in a light space: Shixart1985, CC BY 2.0, via Wikimedia Commons. [Person holding a smartphone while counting cash near a window in a light space.jpg](https://commons.wikimedia.org/wiki/File:Person_holding_a_smartphone_while_counting_cash_near_a_window_in_a_light_space.jpg)
+- Twenty dollar bills: Merzperson at English Wikipedia, public domain, via Wikimedia Commons. [Twenty dollar bills.JPG](https://commons.wikimedia.org/wiki/File:Twenty_dollar_bills.JPG)
+- dollar stack: Dodsonhalloween, CC BY-SA 4.0, via Wikimedia Commons. [Stack of 2s.jpg](https://commons.wikimedia.org/wiki/File:Stack_of_2s.jpg)
+- 100 U.S. dollar note, 2006: Mao Piseth, CC BY-SA 3.0, via Wikimedia Commons. [100 U.S. dollar note, 2006.jpg](https://commons.wikimedia.org/wiki/File:100_U.S._dollar_note,_2006.jpg)
 
 ## Treasuries, bonds & national debt (bonds)
 
@@ -7676,6 +7803,8 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - 20 us dollar bill: Photo by Dan Dennis on Unsplash. [u9VFEhrmXSo](https://unsplash.com/photos/20-us-dollar-bill-u9VFEhrmXSo?utm_source=investiq_image_bank&utm_medium=referral)
 - Treasury Building: Erich Robert Joli Weber, CC BY-SA 3.0, via Wikimedia Commons. [Treasury Building (2).jpg](https://commons.wikimedia.org/wiki/File:Treasury_Building_(2).jpg)
 - A close up of a paper with numbers on it: Photo by Annie Spratt on Unsplash. [tuJ3tXSayco](https://unsplash.com/photos/a-close-up-of-a-paper-with-numbers-on-it-tuJ3tXSayco?utm_source=investiq_image_bank&utm_medium=referral)
+- Tourbières des Échets, Lyon, actions au porteur de 100 francs: Benoît Prieur, CC0, via Wikimedia Commons. [Tourbières des Échets, Lyon, actions au porteur de 100 francs (1918).jpg](https://commons.wikimedia.org/wiki/File:Tourbi%C3%A8res_des_%C3%89chets,_Lyon,_actions_au_porteur_de_100_francs_(1918).jpg)
+- A Series 1890 $1,000 Treasury Note depicting George Meade with the signatures of William Starke Rosecrans and James N. Huston . Meade was a Major General (1862–: National Museum of American History, public domain, via Wikimedia Commons. [US-$1000-TN-1890-Fr-379a.jpg](https://commons.wikimedia.org/wiki/File:US-$1000-TN-1890-Fr-379a.jpg)
 
 ## Housing market & mortgages (housing)
 
@@ -7729,6 +7858,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Cul-de-sac 1: Wikideas1, CC0, via Wikimedia Commons. [Cul-de-sac 1.jpg](https://commons.wikimedia.org/wiki/File:Cul-de-sac_1.jpg)
 - A building under construction with scaffolding around it: Photo by Sandy Millar on Unsplash. [u1KG_wZTnkg](https://unsplash.com/photos/a-building-under-construction-with-scaffolding-around-it-u1KG_wZTnkg?utm_source=investiq_image_bank&utm_medium=referral)
 - Black and white roof tiles: Photo by Greg Rosenke on Unsplash. [keFTK0YykFs](https://unsplash.com/photos/black-and-white-roof-tiles-keFTK0YykFs?utm_source=investiq_image_bank&utm_medium=referral)
+- Group-D housing under construction in Amaravati: iMahesh, CC BY-SA 4.0, via Wikimedia Commons. [Group-D housing under construction in Amaravati.jpg](https://commons.wikimedia.org/wiki/File:Group-D_housing_under_construction_in_Amaravati.jpg)
+- Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons. [Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg](https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg)
+- Colorful shophouses in Koon Seng Road, Singapore: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons. [Colorful shophouses in Koon Seng Road, Singapore.jpg](https://commons.wikimedia.org/wiki/File:Colorful_shophouses_in_Koon_Seng_Road,_Singapore.jpg)
 
 ## Earnings season (earnings)
 
@@ -7781,6 +7913,7 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Vintage cash register with nautical background: Photo by Pix Tresa on Unsplash. [aDxK3nTxtAc](https://unsplash.com/photos/vintage-cash-register-with-nautical-background-aDxK3nTxtAc?utm_source=investiq_image_bank&utm_medium=referral)
 - Los Angeles Stock Exchange Building: Los Angeles, CC BY-SA 3.0, via Wikimedia Commons. [Los Angeles Stock Exchange Building.jpg](https://commons.wikimedia.org/wiki/File:Los_Angeles_Stock_Exchange_Building.jpg)
 - Hands typing on a laptop with a spreadsheet on screen: Photo by Bluestonex on Unsplash. [iDqNlr1Y1_w](https://unsplash.com/photos/hands-typing-on-a-laptop-with-a-spreadsheet-on-screen-iDqNlr1Y1_w?utm_source=investiq_image_bank&utm_medium=referral)
+- Indices Financial Times: DonSpencer1, CC BY-SA 4.0, via Wikimedia Commons. [Indices Financial Times.jpg](https://commons.wikimedia.org/wiki/File:Indices_Financial_Times.jpg)
 
 ## IPOs (ipo)
 
@@ -8099,6 +8232,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Ornate wooden doors at the Bank of Montreal entrance with dark marble trim: Photo by Meri Vasilevski on Unsplash. [Npsh-YeWQco](https://unsplash.com/photos/bank-of-montreal-ornate-wooden-doors-Npsh-YeWQco?utm_source=investiq_image_bank&utm_medium=referral)
 - Modern skyscrapers rise against a blue sky: Photo by Andreas Maier on Unsplash. [lnHl2VwYGHs](https://unsplash.com/photos/modern-skyscrapers-rise-against-a-blue-sky-lnHl2VwYGHs?utm_source=investiq_image_bank&utm_medium=referral)
 - Deutsche Bank Taunusanlage: Thomas Wolf , www.foto-tw.de, CC BY-SA 3.0 de, via Wikimedia Commons. [Deutsche Bank Taunusanlage.jpg](https://commons.wikimedia.org/wiki/File:Deutsche_Bank_Taunusanlage.jpg)
+- Banking Hall, Guardian Building, Griswold Street, Detroit, MI: w_lemay, CC BY-SA 2.0, via Wikimedia Commons. [Banking Hall, Guardian Building, Griswold Street, Detroit, MI.jpg](https://commons.wikimedia.org/wiki/File:Banking_Hall,_Guardian_Building,_Griswold_Street,_Detroit,_MI.jpg)
+- Safe deposit key.agr: ArnoldReinhold, CC BY-SA 4.0, via Wikimedia Commons. [Safe deposit key.agr.jpg](https://commons.wikimedia.org/wiki/File:Safe_deposit_key.agr.jpg)
+- Frankfurt Deutsche Bank Skyscryper: T. Gozdziewicz, CC BY-SA 2.0, via Wikimedia Commons. [Frankfurt Deutsche Bank Skyscryper.jpg](https://commons.wikimedia.org/wiki/File:Frankfurt_Deutsche_Bank_Skyscryper.jpg)
 
 ## Investing basics, retirement & index funds (investing)
 
@@ -8151,6 +8287,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - A cell phone sitting on top of a table next to a laptop: Photo by PiggyBank on Unsplash. [CBbxr3JgCoo](https://unsplash.com/photos/a-cell-phone-sitting-on-top-of-a-table-next-to-a-laptop-CBbxr3JgCoo?utm_source=investiq_image_bank&utm_medium=referral)
 - A person holding a cell phone in front of a laptop: Photo by Jean-Luc Picard on Unsplash. [dU_itZ6CKXk](https://unsplash.com/photos/a-person-holding-a-cell-phone-in-front-of-a-laptop-dU_itZ6CKXk?utm_source=investiq_image_bank&utm_medium=referral)
 - Binoculars overlook the vast ocean: Photo by Stephen Harlan on Unsplash. [bKfuUy-g48Y](https://unsplash.com/photos/binoculars-overlook-the-vast-ocean-bKfuUy-g48Y?utm_source=investiq_image_bank&utm_medium=referral)
+- Eggs in basket 2020 G1: George Chernilevsky, CC BY-SA 4.0, via Wikimedia Commons. [Eggs in basket 2020 G1.jpg](https://commons.wikimedia.org/wiki/File:Eggs_in_basket_2020_G1.jpg)
+- Piggy-bank: stevepb, CC0, via Wikimedia Commons. [Piggy-bank-968302.jpg](https://commons.wikimedia.org/wiki/File:Piggy-bank-968302.jpg)
+- Stack of coins 0214( ): Dori, CC0, via Wikimedia Commons. [Stack of coins 0214(cropped).jpg](https://commons.wikimedia.org/wiki/File:Stack_of_coins_0214(cropped).jpg)
 
 ## Space economy (space)
 
@@ -8309,6 +8448,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Early voting sign at Madison Parish Courthouse: Ktkvtsh, CC BY 4.0, via Wikimedia Commons. [Early voting sign at Madison Parish Courthouse.jpg](https://commons.wikimedia.org/wiki/File:Early_voting_sign_at_Madison_Parish_Courthouse.jpg)
 - Silhouette of a flag on a pole during sunset: Photo by أخٌ‌في‌الله on Unsplash. [BH026KW6WYE](https://unsplash.com/photos/silhouette-of-a-flag-on-a-pole-during-sunset-BH026KW6WYE?utm_source=investiq_image_bank&utm_medium=referral)
 - Payment and Ballot Drop Box at Southbridge Massachusetts Town Hall: PeterCooperJr, CC0, via Wikimedia Commons. [Payment and Ballot Drop Box at Southbridge Massachusetts Town Hall.jpg](https://commons.wikimedia.org/wiki/File:Payment_and_Ballot_Drop_Box_at_Southbridge_Massachusetts_Town_Hall.jpg)
+- The presidential podium at the State Dining Room in the White House, Washington, D.C: Harrison Keely, CC BY 4.0, via Wikimedia Commons. [The presidential podium at the State Dining Room in the White House, Washington, D.C.jpg](https://commons.wikimedia.org/wiki/File:The_presidential_podium_at_the_State_Dining_Room_in_the_White_House,_Washington,_D.C.jpg)
+- Statue of Liberty, NY: William Warby, CC BY 2.0, via Wikimedia Commons. [Statue of Liberty, NY.jpg](https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY.jpg)
+- Liberty Island photo Don Ramey Logan: Don Ramey Logan, CC BY 4.0, via Wikimedia Commons. [Liberty Island photo Don Ramey Logan.jpg](https://commons.wikimedia.org/wiki/File:Liberty_Island_photo_Don_Ramey_Logan.jpg)
 
 ## Europe & the ECB (europe)
 
@@ -8415,6 +8557,13 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Superconductor ring and magnet in levitation: Julien Bobroff ( user:Jubobroff ), Frederic Bouquet ( user:Fbouquet ), LPS , Orsay, France, CC BY-SA 3.0, via Wikimedia Commons. [Superconductor ring and magnet in levitation.JPG](https://commons.wikimedia.org/wiki/File:Superconductor_ring_and_magnet_in_levitation.JPG)
 - Optical fiber in protective coating that transports a Laser beam - Laser Physics Lab - NTNU-NT: NTNU, Faculty of Natural Sciences and Technology, CC BY 2.0, via Wikimedia Commons. [Optical fiber in protective coating that transports a Laser beam - Laser Physics Lab - NTNU-NT.jpg](https://commons.wikimedia.org/wiki/File:Optical_fiber_in_protective_coating_that_transports_a_Laser_beam_-_Laser_Physics_Lab_-_NTNU-NT.jpg)
 - PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption: DanielPenfield, CC BY-SA 4.0, via Wikimedia Commons. [PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption.jpg](https://commons.wikimedia.org/wiki/File:PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption.jpg)
+- Inside the Cleanroom II: Niftyfiftycat, CC BY-SA 4.0, via Wikimedia Commons. [Inside the Cleanroom II.jpg](https://commons.wikimedia.org/wiki/File:Inside_the_Cleanroom_II.jpg)
+- OCI Main Optics Bench with Collimator Slit Assembly Installed (GSFC PACE ): NASA Goddard Space Flight Center / DESIREE STOVER/NASA, public domain, via Wikimedia Commons. [OCI Main Optics Bench with Collimator Slit Assembly Installed (GSFC 20210818 PACE 82790).jpg](https://commons.wikimedia.org/wiki/File:OCI_Main_Optics_Bench_with_Collimator_Slit_Assembly_Installed_(GSFC_20210818_PACE_82790).jpg)
+- Plasma globe 60th: Colin, CC BY-SA 3.0, via Wikimedia Commons. [Plasma globe 60th.jpg](https://commons.wikimedia.org/wiki/File:Plasma_globe_60th.jpg)
+- Engineering Labs - Cryogenics Test Laboratory (CTL) (KSC- -PH-JBS02 0013): NASA Kennedy Space Center / NASA/Ben Smegelsky, public domain, via Wikimedia Commons. [Engineering Labs - Cryogenics Test Laboratory (CTL) (KSC-20201021-PH-JBS02 0013).jpg](https://commons.wikimedia.org/wiki/File:Engineering_Labs_-_Cryogenics_Test_Laboratory_(CTL)_(KSC-20201021-PH-JBS02_0013).jpg)
+- A fiber-coupled laser diode module on a white background: Photo by HC Optical on Unsplash. [PZXnywjYCbQ](https://unsplash.com/photos/a-fiber-coupled-laser-diode-module-on-a-white-background-PZXnywjYCbQ?utm_source=investiq_image_bank&utm_medium=referral)
+- A red and white logo: Photo by Daniele Levis Pelusi on Unsplash. [PSuDPNknaEc](https://unsplash.com/photos/a-red-and-white-logo-PSuDPNknaEc?utm_source=investiq_image_bank&utm_medium=referral)
+- A person working on an electronic device with wires: Photo by Lightsaber Collection on Unsplash. [KEYknVPNM_Q](https://unsplash.com/photos/a-person-working-on-an-electronic-device-with-wires-KEYknVPNM_Q?utm_source=investiq_image_bank&utm_medium=referral)
 
 ## Robotics & automation (robotics)
 

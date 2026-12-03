@@ -213,6 +213,8 @@ def check_catalog(cat, extras=None):
         shots = s.get("shots", [])
         if kind in ("topic", "sector") and not TARGET <= len(shots) <= TOPIC_TARGET:
             out.append(f"{sid}: {len(shots)} shots ({TARGET} to {TOPIC_TARGET} expected)")
+        if kind == "company" and s.get("target") is not None and not FAMOUS_TARGET <= s["target"] <= TOPIC_TARGET:
+            out.append(f"{sid}: a company's target must be between {FAMOUS_TARGET} and {TOPIC_TARGET}")
         if kind == "company" and not 1 <= len(shots) <= FAMOUS_TARGET:
             out.append(f"{sid}: {len(shots)} shots (1 to {FAMOUS_TARGET})")
         seen = set()
@@ -598,11 +600,13 @@ def build_universe(cat=None, src=None, bank=BANK, extras=None, log=print):
     comps = list(merged.values())
     for s in cat["subjects"]:
         if s["kind"] == "company" and not ({s["id"], *s.get("tickers", [])} & have):
-            comps.append({"name": s["name"], "tickers": s.get("tickers") or [s["id"]], "sector": None, "wiki": None, "source": "catalog"})
+            # a private company (no ticker: Anthropic) gives "tickers": [], its GICS sector and its Wikipedia article
+            comps.append({"name": s["name"], "tickers": s["tickers"] if "tickers" in s else [s["id"]], "sector": s.get("sector"),
+                          "wiki": s.get("wiki"), "source": "catalog"})
     log(f"  {len(comps)} companies; finding their Wikidata records")
     qids = src.wikidata_ids([e["wiki"] for e in comps if e.get("wiki")])
     for e in comps:
-        e["wikidata"] = qids.get(e.get("wiki")) or src.search_entity(e["name"], e["tickers"][0])
+        e["wikidata"] = qids.get(e.get("wiki")) or (src.search_entity(e["name"], e["tickers"][0]) if e["tickers"] else None)
     ents = src.entities([e["wikidata"] for e in comps])
     ceo, topic = {}, {}
     for e in comps:
@@ -1025,7 +1029,7 @@ def brand_keys(c, brands=()):
     return [k for k in dict.fromkeys(flat(k) for k in keys if k) if len(k) >= 2]
 
 
-def brand_photos(c, brands, src, used, n, exclude=(), n_queries=BRAND_QUERIES):
+def brand_photos(c, brands, src, used, n, exclude=(), n_queries=BRAND_QUERIES, pages=1):
     """Up to n Unsplash and Pexels photos whose description names the company or one of its brands, best
     first, at most two by the same photographer (one shoot is many near-identical photos). Only for companies
     listed in brands.json: a stock search for 'Ametek' or 'Aon' finds nothing of theirs."""
@@ -1037,7 +1041,8 @@ def brand_photos(c, brands, src, used, n, exclude=(), n_queries=BRAND_QUERIES):
     found, seen = [], set()
     for qi, q in enumerate(queries):
         for st in stock_sources:
-            for rank, cand in enumerate(safe_search(st)(q)):
+            fn = safe_search(st)  # pages: deeper pages of each brand search (a company with a raised target)
+            for rank, cand in enumerate(x for pg in range(1, pages + 1) for x in (fn(q) if pg == 1 else fn(q, page=pg))):
                 if cand["file"] in seen:
                     continue
                 seen.add(cand["file"])
@@ -1186,7 +1191,8 @@ def subjects_of(cat, uni, brands=None):
         cur = curated_for(cat, c["tickers"])
         out.append({"id": c["id"], "kind": "company", "name": c["name"], "tickers": c["tickers"],
                     "aliases": (cur or {}).get("aliases", []), "sector": SECTORS.get(c.get("sector")),
-                    "company": c, "shots": (cur or {}).get("shots", []), "target": FAMOUS_TARGET if cur else TARGET,
+                    "company": c, "shots": (cur or {}).get("shots", []),
+                    "target": (cur or {}).get("target") or (FAMOUS_TARGET if cur else TARGET),  # the catalog may raise it
                     "brands": next((brands[t] for t in [c["id"], *c["tickers"]] if t in brands), [])})
     out += [{**s, "target": TOPIC_TARGET} for k in ("sector", "topic") for s in cat["subjects"] if s["kind"] == k]
     return out
@@ -1207,7 +1213,7 @@ def pick(s, src, used, no_sa=False, exclude=(), rv=None, keep=None):
         rv = rv or {"min_grade": 0, "grades": {}}
         approved = sum(1 for p in commons if published(p, rv))
         return commons + brand_photos(s["company"], s.get("brands", []), src, used, t - approved, exclude,
-                                      BRAND_QUERIES * max(1, t // TARGET)), []
+                                      BRAND_QUERIES * max(1, t // TARGET), s.get("pages", 1)), []
     good = {f for f, g in (rv or {}).get("grades", {}).items() if g >= (rv or {}).get("min_grade", 0)}
     return shot_photos(s, src, used, no_sa, exclude, t, keep or (), good)
 
@@ -1221,16 +1227,20 @@ def look_ahead(s, src, used, no_sa, exclude, rv=None, keep=None):
         pass
 
 
-def send_pending_tracks(m, src, log=print):
+START_TRACKS = 10  # download counts sent at the start of a build (the rest at its end)
+
+
+def send_pending_tracks(m, src, log=print, most=None):
     """Send the download counts a build could not send when it chose the photos (Unsplash's counter was at its
-    hourly limit), stopping at the first refusal. Returns how many are still pending."""
-    track, refused, left = getattr(src, "track", None), False, 0
+    hourly limit), stopping at the first refusal or after `most`. Returns how many are still pending."""
+    track, refused, left, sent = getattr(src, "track", None), False, 0, 0
     for e in m.values():
         for p in e.get("photos", []):
             if not p.get("track_pending"):
                 continue
-            if track and not refused and track(p) is not False:
+            if track and not refused and (most is None or sent < most) and track(p) is not False:
                 p.pop("track_pending")
+                sent += 1
             else:
                 refused, left = True, left + 1
     if left:
@@ -1243,7 +1253,8 @@ def build(catalog=None, bank=BANK, src=None, only=None, redo=False, no_sa=False,
     """Pick the photos of every subject due (all with redo or only). stock_only: companies keep their approved
     Commons photos and only their Unsplash/Pexels brand photos are picked again (no Commons search, nothing new
     to review). pages: a topic's or sector's shots that already gave a published stock photo also read that many
-    pages of the stock search (page 1 is the cached one), for more photos of what already worked."""
+    pages of the stock search (page 1 is the cached one), for more photos of what already worked; a company's
+    brand searches read that many pages too."""
     cat = catalog if isinstance(catalog, dict) else load_catalog(catalog)
     live = src is None
     src = src or Live()
@@ -1263,14 +1274,18 @@ def build(catalog=None, bank=BANK, src=None, only=None, redo=False, no_sa=False,
         raise ValueError(f"no subject matches {only}")
     m = load_manifest(bank)
     if any(p.get("track_pending") for e in m.values() for p in e.get("photos", [])):
-        send_pending_tracks(m, src, log)  # first too: a build cut by a time limit never reaches its end
+        # first too (a build cut by a time limit never reaches its end), but only a few: on 3 Dec 2026 the 61 sent
+        # at the start used up the hour's Unsplash searches as well
+        send_pending_tracks(m, src, log, most=START_TRACKS)
     used = {p["file"] for e in m.values() for p in e.get("photos", [])}
     rv = load_review(bank)
     graded_out = {f for f, g in rv["grades"].items() if g < rv.get("min_grade", 0)}
 
     def paged(s):
-        if pages <= 1 or s["kind"] == "company":
+        if pages <= 1:
             return s
+        if s["kind"] == "company":
+            return {**s, "pages": pages}
         good = {p.get("shot") for p in m.get(s["id"], {}).get("photos", [])
                 if provider_of(p) in STOCK and published(p, rv)}
         return {**s, "shots": [{**sh, "pages": pages} if sh["id"] in good else sh for sh in s["shots"]]}

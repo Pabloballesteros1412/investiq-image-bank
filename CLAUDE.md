@@ -515,6 +515,33 @@ Decisions (Pablo, 4 Nov 2026):
   and Greek columns for the Fed, a curlew for inflation, a 1929 car for recession). Euro notes for the Fed and
   homeless people as the subject are graded 1. Also graded 3 old company stock picks left ungraded (MSCI's was the
   old World Trade Center: 1). Bank (3 Dec): 7,093 photos; topics 1,901 (fed 68, inflation 70, recession 69), sectors 549.
+- **Nvidia, Anthropic, Fed, quantum, oil** (3 Dec, evening; Pablo: "nvidia antropic, fed, quantum y oil necesitan mas
+  fotos"):
+  - Nvidia: target 60 (`"target"` in its catalog entry; `check_catalog` allows 30-100 for a company), more product
+    terms in `brands.json` (RTX 3080/3090/4090/5090, GTX 1080, H100). Commons and Openverse candidates (collectors run
+    with `with_targets.py '{"NVDA": 100}'` in the scratchpad, since a company at target is skipped) graded by eye:
+    RTX 3090 Founders Edition, the GA102 and AD102 dies, a DGX GB200 rack, Tesla cards. 60 published, 25 of them plain;
+    a new best photo pushes a plain one out.
+  - Anthropic: a private company in `catalog.json` (`"tickers": []`; `build_universe` keeps its sector and article,
+    no ticker search), target 10, terms "Claude AI", "Claude app", "Claude Code"... Only 4 photos: Commons has logos,
+    screenshots, official visits and Slack's old offices at 500 Howard Street (its HQ since 2023, graded 2 with a
+    `shows` saying so); Unsplash 1 so far. The brand build with the new terms is still to run.
+  - Unsplash's lock: retrying every 15 min held its hourly counter at 0 for two hours, so `fetch` now waits 61 min
+    without asking when no reset time comes; and download counts seem to share the hour's budget (61 sent at a
+    build's start left no searches), so a build sends only `START_TRACKS` (10) at its start, the rest at its end.
+  - While Unsplash waits, topics are built with Commons, LoC and WordPress only: `no_unsplash.py` (scratchpad) runs
+    `image_bank.py` with Unsplash left out of `stock.sources`, with `--commons-only` so the "no stock source" check
+    passes. LoC and WordPress read deeper pages too (`paged`, `sp` / `page`) and remember the last page from page 1's
+    answer (`pages_of`), so no request goes past it (LoC answered 404, WordPress 400).
+  - Pixabay's photos are no use: 1280 px without full API access, and it does not allow hotlinking (0 in the bank).
+  - Graded by eye: Fed, oil and quantum page 3 on Unsplash 28 of 108 grade 3 (dollar bills, a magnifier over a note,
+    tankers, rigs, pump jacks, a fibre-coupled laser diode); quantum is thin (lasers, plasma balls and light trails are
+    at most 2). Commons page 2 for 25 topics and sectors ~5-15% grade 3 (a "Now Hiring" sign, a call centre, a lab
+    technician, port cranes, steel coils on rail, an 1890 $1,000 Treasury note, a coupon share certificate, Amsterdam
+    canal houses, Canary Wharf, a Fawley refinery sunset); the rest word matches as ever (bears and volcanoes for crash,
+    eagles and the Reichstag for politics, featured landscapes everywhere).
+  - Bank: 7,239 photos; companies 4,677 (Nvidia 60, Anthropic 4), topics 2,003, sectors 559 (fed 79, oil 71, inflation
+    70, recession 69, tariffs 63, crash 60, quantum 57; most others 50-54). 427 Unsplash download counts pending.
 
 ## Videos (18 Nov 2026, new)
 - Pablo: "vamos a empezar a meter videos tambien en el banco". He chose **both orientations** (vertical for Reels/

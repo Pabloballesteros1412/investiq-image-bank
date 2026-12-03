@@ -1,5 +1,5 @@
 """Offline tests of the image bank (no network): python -m unittest discover -p "test_*.py" """
-import json, re, tempfile, unittest
+import json, re, tempfile, unittest, urllib.parse
 from pathlib import Path
 
 import image_bank as B
@@ -458,6 +458,15 @@ class Stock(unittest.TestCase):
             B.index(bank, "https://example.org/bank")
             self.assertNotIn("track_pending", (bank / "subjects" / "gold.json").read_text())
 
+    def test_only_a_few_download_counts_go_at_a_builds_start(self):
+        m = {"gold": {"photos": [{"file": f"unsplash:{i}", "track": f"t{i}", "track_pending": True} for i in range(5)]}}
+        src, sent = Fake(), []
+        src.track = lambda p: sent.append(p["track"])
+        self.assertEqual(B.send_pending_tracks(m, src, lambda *_: None, most=2), 3)   # the start: they share the hour
+        self.assertEqual(sent, ["t0", "t1"])
+        self.assertEqual(B.send_pending_tracks(m, src, lambda *_: None), 0)           # the end: all that go through
+        self.assertEqual(sent, ["t0", "t1", "t2", "t3", "t4"])
+
 
 class Review(unittest.TestCase):
     def test_only_best_commons_photos_are_published_and_never_picked_again(self):
@@ -772,6 +781,28 @@ class StockKeys(unittest.TestCase):
         self.assertEqual((c["big"], c["h"]), ("https://pd.w.org/a.jpg", 2400))
         self.assertIsNone(stock.WordPress.candidate(rec(1600, 1000)))                 # too small
         self.assertEqual(B.photo(c, "s", "x", "catalog", (0.5, 0.5))["credit"], "Photo by Ana on WordPress.org Photos, CC0")
+
+    def test_paged_sources_read_deeper_pages_but_never_past_the_last(self):
+        asked, answer = [], {}
+        orig = stock.fetch, stock._throttle
+        stock.fetch, stock._throttle = (lambda url, headers, **k: asked.append(url) or answer["a"]), (lambda *a: None)
+        try:
+            for st, key, more, last in ((stock.LoC(), "sp", {"pagination": {"total": 5}}, {"pagination": {"total": 2}}),
+                                        (stock.WordPress(), "page", [{}] * stock.PER_PAGE, []),
+                                        (stock.Unsplash(log=lambda *_: None), "page", {"total_pages": 5}, {"total_pages": 1})):
+                self.assertTrue(st.paged)
+                asked.clear()
+                answer["a"] = more
+                st.search("oil well"), st.search("oil well", 3)
+                q1, q3 = (urllib.parse.parse_qs(urllib.parse.urlsplit(u).query) for u in asked)
+                self.assertNotIn(key, q1)                                      # page 1: the cached address
+                self.assertEqual((q3[key], q3.get("q", q3.get("search", q3.get("query")))), (["3"], ["oil well"]))
+                asked.clear()
+                answer["a"] = last
+                self.assertEqual((st.search("oil rig"), st.search("oil rig", 3)), ([], []))
+                self.assertEqual(len(asked), 1)                                # page 3 is past the last: not asked
+        finally:
+            stock.fetch, stock._throttle = orig
 
     def test_nasa_only_for_space_and_public_domain(self):
         n = stock.Nasa()

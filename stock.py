@@ -52,7 +52,9 @@ def fetch(url, headers, cache=True, log=print, tries=6, wait=True):
                 raise RateLimited(f"{urllib.parse.urlsplit(url).netloc}: hourly limit reached")
             if limited:
                 reset = e.headers.get("X-Ratelimit-Reset")
-                wait = max(60, int(reset) - int(time.time())) if reset and reset.isdigit() else 15 * 60
+                # no reset time (Unsplash): wait the whole hour without asking, since a refused request seems to
+                # keep its window from ending (3 Dec 2026: retries every 15 min held it at 0 for two hours)
+                wait = max(60, int(reset) - int(time.time())) if reset and reset.isdigit() else 61 * 60
                 log(f"  ({urllib.parse.urlsplit(url).netloc}: hourly limit reached, waiting {wait // 60} min)")
                 time.sleep(min(wait, 3700))
                 continue
@@ -88,14 +90,20 @@ class Unsplash:
         self.key, self.log = key, log
         # no key: the proxy adds it (network secret)
         self.headers = {"Accept-Version": "v1", **({"Authorization": "Client-ID " + key} if key else {})}
+        self.pages_of = {}  # query -> how many pages its page 1 said there are
 
     paged = True  # search() takes a page: deeper pages of a search that already gave good photos
 
     def search(self, q, page=1):
-        """One page of results (PER_PAGE each); page 1's address is unchanged, so its cached answer stays good."""
+        """One page of results (PER_PAGE each); page 1's address is unchanged, so its cached answer stays good. A
+        page past the last one page 1 announced is not asked for: it would cost one of the hour's 50 searches."""
+        if page > 1 and self.pages_of.get(q, page) < page:
+            return []
         url = "https://api.unsplash.com/search/photos?" + urllib.parse.urlencode(
             {"query": q, "per_page": PER_PAGE, "content_filter": "high", **({"page": page} if page > 1 else {})})
         d = fetch(url, self.headers, log=self.log)
+        if page == 1 and isinstance(d.get("total_pages"), int):
+            self.pages_of[q] = d["total_pages"]
         return [c for c in (self.candidate(r) for r in d.get("results", [])) if c]
 
     @staticmethod
@@ -343,13 +351,19 @@ class LoC:
     CONTRIBUTOR = "highsmith, carol m."
 
     def __init__(self, log=print, low_res=False):
-        self.log, self.headers, self.low_res = log, {}, low_res
+        self.log, self.headers, self.low_res, self.pages_of = log, {}, low_res, {}
 
-    def search(self, q):
+    paged = True  # deeper pages of a search that already gave good photos (page 1's address is unchanged)
+
+    def search(self, q, page=1):
+        if page > 1 and self.pages_of.get(q, page) < page:  # past the last page (the API answers 404)
+            return []
         url = self.API + "?" + urllib.parse.urlencode({"q": q, "fa": f"contributor:{self.CONTRIBUTOR}", "fo": "json",
-                                                       "c": PER_PAGE})
+                                                       "c": PER_PAGE, **({"sp": page} if page > 1 else {})})
         _throttle(url, 1.5)
         d = fetch(url, self.headers, log=self.log)
+        if page == 1 and isinstance((d.get("pagination") or {}).get("total"), int):
+            self.pages_of[q] = d["pagination"]["total"]
         out = (self.candidate(r) for r in d.get("results", []))
         return [c for c in out if c and (self.low_res or not c.get("low_res"))]
 
@@ -405,12 +419,19 @@ class WordPress:
     API = "https://wordpress.org/photos/wp-json/wp/v2/photos"
 
     def __init__(self, log=print):
-        self.log, self.headers = log, {}
+        self.log, self.headers, self.pages_of = log, {}, {}
 
-    def search(self, q):
-        url = self.API + "?" + urllib.parse.urlencode({"search": q, "per_page": PER_PAGE, "_embed": 1})
+    paged = True  # deeper pages of a search that already gave good photos (page 1's address is unchanged)
+
+    def search(self, q, page=1):
+        if page > 1 and self.pages_of.get(q, page) < page:  # past the last page (the API answers 400)
+            return []
+        url = self.API + "?" + urllib.parse.urlencode({"search": q, "per_page": PER_PAGE, "_embed": 1,
+                                                       **({"page": page} if page > 1 else {})})
         _throttle(url, 1.0)
         d = fetch(url, self.headers, log=self.log)
+        if page == 1 and isinstance(d, list) and len(d) < PER_PAGE:
+            self.pages_of[q] = 1
         return [c for c in (self.candidate(r) for r in (d if isinstance(d, list) else [])) if c]
 
     @staticmethod

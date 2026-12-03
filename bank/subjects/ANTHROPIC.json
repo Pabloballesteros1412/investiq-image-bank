@@ -1,0 +1,83 @@
+{
+ "id": "ANTHROPIC",
+ "kind": "company",
+ "name": "Anthropic",
+ "tickers": [],
+ "sector": "sector-tech",
+ "target": 10,
+ "fill_from": "sector-tech",
+ "photos": [
+  {
+   "shows": "Dario Amodei, Anthropic CEO (per Wikidata)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg",
+   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg/500px-Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg",
+   "size": [
+    1280,
+    1599
+   ],
+   "focus": [
+    0.5,
+    0.33
+   ],
+   "person": true,
+   "credit": "TechCrunch, CC BY 2.0, via Wikimedia Commons",
+   "licence": "CC BY 2.0",
+   "provider": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg"
+  },
+  {
+   "shows": "Dario Amodei, Anthropic CEO, in 2023",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dario_Amodei_in_2023.jpg/1280px-Dario_Amodei_in_2023.jpg",
+   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dario_Amodei_in_2023.jpg/500px-Dario_Amodei_in_2023.jpg",
+   "size": [
+    1280,
+    2048
+   ],
+   "focus": [
+    0.5,
+    0.33
+   ],
+   "person": true,
+   "credit": "UK Prime Minister, CC BY 2.0, via Wikimedia Commons",
+   "licence": "CC BY 2.0",
+   "provider": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023.jpg"
+  },
+  {
+   "shows": "A person reads restaurant recommendations on their phone",
+   "url": "https://images.unsplash.com/photo-1746286721753-fde48e5d1314?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NHx8Q2xhdWRlJTIwQUl8ZW58MXx8fHwxNzk2MzI0Mzc0fDA&ixlib=rb-4.1.0&w=2250&q=80&fm=jpg&fit=max",
+   "preview": "https://images.unsplash.com/photo-1746286721753-fde48e5d1314?ixid=M3wxMTI0MTg2fDB8MXxzZWFyY2h8NHx8Q2xhdWRlJTIwQUl8ZW58MXx8fHwxNzk2MzI0Mzc0fDA&ixlib=rb-4.1.0&w=500&q=80&fm=jpg&fit=max",
+   "size": [
+    2250,
+    1500
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Photo by Aerps.com on Unsplash",
+   "licence": "Unsplash License",
+   "author_url": "https://unsplash.com/@almoya?utm_source=investiq_image_bank&utm_medium=referral",
+   "provider": "unsplash",
+   "source": "https://unsplash.com/photos/a-person-reads-restaurant-recommendations-on-their-phone-_c9iPLn7emA?utm_source=investiq_image_bank&utm_medium=referral"
+  },
+  {
+   "shows": "500 Howard Street, San Francisco, leased by Anthropic since 2023 (here in January 2020, when it held Slack's offices)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/1920px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
+   "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/500px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
+   "size": [
+    1920,
+    1978
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "HaeB, CC BY-SA 4.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "provider": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+   "plain": true
+  }
+ ]
+}
