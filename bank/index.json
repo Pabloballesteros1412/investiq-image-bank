@@ -13,7 +13,7 @@
   "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do not reuse a photo that an earlier carousel in this conversation or project already used."
  ],
  "updated": "2026-12-03",
- "photos": 7258,
+ "photos": 7320,
  "subjects": [
   {
    "id": "MMM",
@@ -7923,7 +7923,7 @@
    "name": "Anthropic",
    "tickers": [],
    "aliases": [],
-   "photos": 4,
+   "photos": 8,
    "target": 10,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/ANTHROPIC.json",
    "sector": "sector-tech",
@@ -8186,7 +8186,7 @@
     "grid",
     "capex"
    ],
-   "photos": 50,
+   "photos": 53,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/datacenters.json"
   },
@@ -8278,7 +8278,7 @@
     "yuan",
     "beijing"
    ],
-   "photos": 50,
+   "photos": 56,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/china.json"
   },
@@ -8389,7 +8389,7 @@
     "smr",
     "nuclear power"
    ],
-   "photos": 50,
+   "photos": 52,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/nuclear.json"
   },
@@ -8406,7 +8406,7 @@
     "military",
     "nato"
    ],
-   "photos": 50,
+   "photos": 67,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/defense.json"
   },
@@ -8422,7 +8422,7 @@
     "retail sales",
     "holiday season"
    ],
-   "photos": 50,
+   "photos": 56,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/consumer.json"
   },
@@ -8471,7 +8471,7 @@
     "space economy",
     "rockets"
    ],
-   "photos": 67,
+   "photos": 68,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/space.json"
   },
@@ -8523,7 +8523,7 @@
     "dax",
     "stoxx"
    ],
-   "photos": 50,
+   "photos": 53,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/europe.json"
   },
@@ -8551,7 +8551,7 @@
     "automation",
     "humanoid"
    ],
-   "photos": 50,
+   "photos": 57,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/robotics.json"
   },
@@ -8566,7 +8566,7 @@
     "hacking",
     "security"
    ],
-   "photos": 50,
+   "photos": 51,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/cybersecurity.json"
   },
@@ -8582,7 +8582,7 @@
     "nifty",
     "rupee"
    ],
-   "photos": 50,
+   "photos": 54,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/india.json"
   },
@@ -8598,7 +8598,7 @@
     "yen",
     "bank of japan"
    ],
-   "photos": 50,
+   "photos": 58,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/japan.json"
   },
