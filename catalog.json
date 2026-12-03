@@ -20,7 +20,7 @@
    {"id": "xbox", "q": "Xbox Series X", "alt": ["Xbox console", "Xbox controller"], "scene": "An Xbox Series X console and controller"},
    {"id": "leader", "q": "Satya Nadella", "scene": "Satya Nadella, Microsoft CEO", "person": true}
   ]},
-  {"id": "NVDA", "kind": "company", "name": "Nvidia", "tickers": ["NVDA"], "shots": [
+  {"id": "NVDA", "kind": "company", "name": "Nvidia", "tickers": ["NVDA"], "target": 60, "shots": [
    {"id": "hq", "q": "Nvidia headquarters Santa Clara", "alt": ["Nvidia Endeavor", "Nvidia Voyager", "Nvidia headquarters"], "scene": "Nvidia's triangular-roofed headquarters in Santa Clara, California"},
    {"id": "leader", "q": "Jensen Huang", "alt": ["Jensen Huang Nvidia"], "scene": "Jensen Huang, Nvidia CEO, in his leather jacket", "person": true},
    {"id": "datacenter-gpu", "q": "Nvidia H100", "alt": ["Nvidia DGX", "Nvidia A100", "Nvidia HGX"], "scene": "Nvidia data-center GPU board, close-up"},
@@ -401,6 +401,13 @@
    {"id": "trading", "q": "cryptocurrency trading", "alt": ["crypto trading screen", "cryptocurrency chart"], "scene": "Crypto price charts on multiple trading screens"},
    {"id": "office", "q": "Coinbase office", "alt": ["Coinbase headquarters", "Coinbase San Francisco"], "scene": "Coinbase office"},
    {"id": "leader", "q": "Brian Armstrong", "alt": ["Brian Armstrong Coinbase"], "scene": "Brian Armstrong, Coinbase CEO", "person": true}
+  ]},
+  {"id": "ANTHROPIC", "kind": "company", "name": "Anthropic", "tickers": [], "aliases": ["anthropic", "claude"], "sector": "Information Technology", "wiki": "Anthropic", "shots": [
+   {"id": "hq", "q": "Slack offices Howard Street San Francisco", "alt": ["500 Howard Street San Francisco", "Anthropic headquarters San Francisco"], "scene": "The office building at 500 Howard Street, San Francisco, Anthropic's headquarters"},
+   {"id": "leader", "q": "Dario Amodei", "alt": ["Dario Amodei Anthropic"], "scene": "Dario Amodei, Anthropic co-founder and CEO", "person": true},
+   {"id": "president", "q": "Daniela Amodei", "alt": ["Daniela Amodei Anthropic"], "scene": "Daniela Amodei, Anthropic co-founder and president", "person": true},
+   {"id": "cofounder", "q": "Jared Kaplan", "alt": ["Jared Kaplan Anthropic"], "scene": "Jared Kaplan, Anthropic co-founder and chief science officer", "person": true},
+   {"id": "claude", "q": "Claude AI app", "alt": ["Claude chatbot Anthropic", "Anthropic Claude"], "scene": "Anthropic's Claude assistant on a phone or laptop screen"}
   ]},
   {"id": "fed", "kind": "topic", "name": "Federal Reserve & interest rates", "aliases": ["fed", "interest rates", "fomc", "rate cut", "rate hike"], "shots": [
    {"id": "eccles", "q": "Marriner S. Eccles Federal Reserve Board Building", "alt": ["Eccles Building", "Federal Reserve Board building"], "scene": "The Federal Reserve's Eccles Building in Washington, D.C."},

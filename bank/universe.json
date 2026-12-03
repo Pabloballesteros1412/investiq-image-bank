@@ -9424,6 +9424,20 @@
    "ceo": null,
    "ceo_image": null,
    "id": "ZS"
+  },
+  {
+   "name": "Anthropic",
+   "tickers": [],
+   "sector": "Information Technology",
+   "wiki": "Anthropic",
+   "source": "catalog",
+   "wikidata": "Q116758847",
+   "commons_category": "Anthropic",
+   "image": null,
+   "ambiguous": false,
+   "ceo": "Dario Amodei",
+   "ceo_image": "Dario Amodei at TechCrunch Disrupt 2023 02 (cropped).jpg",
+   "id": "ANTHROPIC"
   }
  ]
 }
