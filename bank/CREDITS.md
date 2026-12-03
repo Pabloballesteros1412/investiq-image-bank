@@ -7135,6 +7135,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Bull silhouette on a hill against a vibrant orange sunset: Photo by Daryan Shamkhali on Unsplash. [cye6So5v_Y0](https://unsplash.com/photos/bull-silhouette-on-a-hill-against-a-vibrant-orange-sunset-cye6So5v_Y0?utm_source=investiq_image_bank&utm_medium=referral)
 - A close-up of a grey and white bull with a yellow ear tag: Photo by Volodymyr Lymariev on Unsplash. [3t-SEZF0fVo](https://unsplash.com/photos/bull-with-yellow-ear-tag-3t-SEZF0fVo?utm_source=investiq_image_bank&utm_medium=referral)
 - A statue of two bulls in front of a building: Photo by Cheung Yin on Unsplash. [2Cg8bSQarDg](https://unsplash.com/photos/a-statue-of-two-bulls-in-front-of-a-building-2Cg8bSQarDg?utm_source=investiq_image_bank&utm_medium=referral)
+- Walking in the Financial District: Ferfive, CC BY 4.0, via Wikimedia Commons. [Walking in the Financial District (10).jpg](https://commons.wikimedia.org/wiki/File:Walking_in_the_Financial_District_(10).jpg)
+- Walking in Wall Street: Ferfive, CC BY 4.0, via Wikimedia Commons. [Walking in Wall Street (8).jpg](https://commons.wikimedia.org/wiki/File:Walking_in_Wall_Street_(8).jpg)
+- Manhattan from Weehawken, NJ: Dmitry Avdeev, CC BY-SA 3.0, via Wikimedia Commons. [Manhattan from Weehawken, NJ.jpg](https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg)
 
 ## Market crash & volatility (crash)
 
@@ -7188,6 +7191,16 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Clouds during golden hour: Photo by Tom Barrett on Unsplash. [hgGplX3PFBg](https://unsplash.com/photos/clouds-during-golden-hour-hgGplX3PFBg?utm_source=investiq_image_bank&utm_medium=referral)
 - A close up of a game of dominos on a table: Photo by Denise Jans on Unsplash. [F2v6_828cfg](https://unsplash.com/photos/a-close-up-of-a-game-of-dominos-on-a-table-F2v6_828cfg?utm_source=investiq_image_bank&utm_medium=referral)
 - A house of cards balanced precariously on a dark surface: Photo by Merrilee Schultz on Unsplash. [Ad9MY4DWCNg](https://unsplash.com/photos/a-house-of-cards-balanced-precariously-on-a-dark-surface-Ad9MY4DWCNg?utm_source=investiq_image_bank&utm_medium=referral)
+- Tavurvur volcano edit: Taro Taylor edit by Richard Bartz, CC BY 2.0, via Wikimedia Commons. [Tavurvur volcano edit.jpg](https://commons.wikimedia.org/wiki/File:Tavurvur_volcano_edit.jpg)
+- Domino (game) with game pieces: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons. [Domino -- 2021 -- 6766.jpg](https://commons.wikimedia.org/wiki/File:Domino_--_2021_--_6766.jpg)
+- Evolution of a Tornado: JasonWeingart, CC BY-SA 4.0, via Wikimedia Commons. [Evolution of a Tornado.jpg](https://commons.wikimedia.org/wiki/File:Evolution_of_a_Tornado.jpg)
+- Coup de foudre et bateaux amarrées aux cotes de la Galite: Atef Ouni, CC BY-SA 4.0, via Wikimedia Commons. [Coup de foudre et bateaux amarrées aux cotes de la Galite.jpg](https://commons.wikimedia.org/wiki/File:Coup_de_foudre_et_bateaux_amarr%C3%A9es_aux_cotes_de_la_Galite.jpg)
+- Shipwreck Point Reyes, Inverness: Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons. [Shipwreck Point Reyes, Inverness.jpg](https://commons.wikimedia.org/wiki/File:Shipwreck_Point_Reyes,_Inverness.jpg)
+- Cyclone Catarina from the ISS on March 26 2004: Astronaut photograph ISS008-E-19646 was taken March 7, 2004, with a Kodak DCS760 digital camera equipped with an 50-mm lens, and is provided by the Earth Observations Laboratory, Johnson Space Center., public domain, via Wikimedia Commons. [Cyclone Catarina from the ISS on March 26 2004.JPG](https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG)
+- Cloud to ground lightning bangalore: Ezhuttukari, CC BY-SA 3.0, via Wikimedia Commons. [Cloud to ground lightning bangalore.jpg](https://commons.wikimedia.org/wiki/File:Cloud_to_ground_lightning_bangalore.jpg)
+- Kamchatka Brown Bear near Dvuhyurtochnoe on: Robert F. Tobler, CC BY-SA 4.0, via Wikimedia Commons. [Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg](https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg)
+- F5 tornado Elie Manitoba 2007: Justin Hobson ( Justin1569 at English Wikipedia ), CC BY-SA 3.0, via Wikimedia Commons. [F5 tornado Elie Manitoba 2007.jpg](https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg)
+- Wreck of Cabo de Santa Maria, 2010 December - 4: Ximonic (Simo Räsänen), CC BY-SA 4.0, via Wikimedia Commons. [Wreck of Cabo de Santa Maria, 2010 December - 4.jpg](https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December_-_4.jpg)
 
 ## Artificial intelligence boom (ai)
 
@@ -7349,6 +7362,8 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Lithography machine at INESC MN: Misn02, CC BY-SA 4.0, via Wikimedia Commons. [Lithography machine at INESC MN.jpg](https://commons.wikimedia.org/wiki/File:Lithography_machine_at_INESC_MN.jpg)
 - 2N6282: NPN silicon Darlington power transistor; 60V; 20A; 160W; hFE min: 750; TO-3 packaging; Manufacturer: Motorola: Mister rf, CC BY-SA 4.0, via Wikimedia Commons. [2N6282 die.jpg](https://commons.wikimedia.org/wiki/File:2N6282_die.jpg)
 - IMac A1173 Motherboard Closeup: Oligopolism, CC0, via Wikimedia Commons. [IMac A1173 Motherboard Closeup.jpg](https://commons.wikimedia.org/wiki/File:IMac_A1173_Motherboard_Closeup.jpg)
+- SN7481AN 16 bit read/write memory Manufactured by Texas Instruments, 1979.: Mister rf, CC BY-SA 4.0, via Wikimedia Commons. [SN7481.jpg](https://commons.wikimedia.org/wiki/File:SN7481.jpg)
+- Canon 350D Logic Board 1: Perituss, CC0, via Wikimedia Commons. [Canon 350D Logic Board 1.jpg](https://commons.wikimedia.org/wiki/File:Canon_350D_Logic_Board_1.jpg)
 
 ## Bitcoin & crypto (crypto)
 
@@ -7402,6 +7417,10 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Ethereum Crypto Sustainability: Edwin.images, CC BY-SA 4.0, via Wikimedia Commons. [Ethereum Crypto Sustainability.jpg](https://commons.wikimedia.org/wiki/File:Ethereum_Crypto_Sustainability.jpg)
 - Bitcoin "challenge coin": Isokivi, CC BY-SA 3.0, via Wikimedia Commons. [Bitcoin "challenge coin".jpg](https://commons.wikimedia.org/wiki/File:Bitcoin_%22challenge_coin%22.jpg)
 - Woman holding a Bitcoin physical coin with blurry background: Shixart1985, CC BY 2.0, via Wikimedia Commons. [Woman holding a Bitcoin physical coin with blurry background.jpg](https://commons.wikimedia.org/wiki/File:Woman_holding_a_Bitcoin_physical_coin_with_blurry_background.jpg)
+- 25 BTC Gold Casascius coin 2011 by Gage Skidmore: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons. [25 BTC Gold Casascius coin 2011 by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:25_BTC_Gold_Casascius_coin_2011_by_Gage_Skidmore.jpg)
+- Silver once physical bitcoin 5000 francs CFA: Copyleft, CC BY 4.0, via Wikimedia Commons. [Silver once physical bitcoin 5000 francs CFA.png](https://commons.wikimedia.org/wiki/File:Silver_once_physical_bitcoin_5000_francs_CFA.png)
+- One bitcoin sitting atop bundles of US $100 notes: Flying Logos, CC BY-SA 4.0, via Wikimedia Commons. [One bitcoin sitting atop bundles of US $100 notes.png](https://commons.wikimedia.org/wiki/File:One_bitcoin_sitting_atop_bundles_of_US_$100_notes.png)
+- Close-up of a physical Ethereum coin: Ivan Radic, CC BY 2.0, via Wikimedia Commons. [Close-up of a physical Ethereum coin (51002904687).jpg](https://commons.wikimedia.org/wiki/File:Close-up_of_a_physical_Ethereum_coin_(51002904687).jpg)
 
 ## Gold (gold)
 
@@ -7455,6 +7474,8 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Stacks of gold coins with one coin on top: Photo by Jorge Campos on Unsplash. [VNhPJ85ccNo](https://unsplash.com/photos/stacks-of-gold-coins-with-one-coin-on-top-VNhPJ85ccNo?utm_source=investiq_image_bank&utm_medium=referral)
 - Gold floral pendant necklace on blue fabric: Photo by Zayed Ahmed Zadu on Unsplash. [AcfG37WxGnA](https://unsplash.com/photos/gold-floral-pendant-necklace-on-blue-fabric-AcfG37WxGnA?utm_source=investiq_image_bank&utm_medium=referral)
 - A pair of gold bracelets sitting on top of a wooden box: Photo by mansi shah on Unsplash. [8angSQtYgKc](https://unsplash.com/photos/a-pair-of-gold-bracelets-sitting-on-top-of-a-wooden-box-8angSQtYgKc?utm_source=investiq_image_bank&utm_medium=referral)
+- Branch Mint Sovereigns: Snd3054, CC0, via Wikimedia Commons. [Branch Mint Sovereigns.jpg](https://commons.wikimedia.org/wiki/File:Branch_Mint_Sovereigns.jpg)
+- Gold ingots in Ming: Shizhao, CC0, via Wikimedia Commons. [Gold ingots in Ming.JPG](https://commons.wikimedia.org/wiki/File:Gold_ingots_in_Ming.JPG)
 
 ## Oil & energy (oil)
 
@@ -8145,6 +8166,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Ornate wooden doors at the Bank of Montreal entrance with dark marble trim: Photo by Meri Vasilevski on Unsplash. [Npsh-YeWQco](https://unsplash.com/photos/bank-of-montreal-ornate-wooden-doors-Npsh-YeWQco?utm_source=investiq_image_bank&utm_medium=referral)
 - Modern skyscrapers rise against a blue sky: Photo by Andreas Maier on Unsplash. [lnHl2VwYGHs](https://unsplash.com/photos/modern-skyscrapers-rise-against-a-blue-sky-lnHl2VwYGHs?utm_source=investiq_image_bank&utm_medium=referral)
 - Deutsche Bank Taunusanlage: Thomas Wolf , www.foto-tw.de, CC BY-SA 3.0 de, via Wikimedia Commons. [Deutsche Bank Taunusanlage.jpg](https://commons.wikimedia.org/wiki/File:Deutsche_Bank_Taunusanlage.jpg)
+- Banking Hall, Guardian Building, Griswold Street, Detroit, MI: w_lemay, CC BY-SA 2.0, via Wikimedia Commons. [Banking Hall, Guardian Building, Griswold Street, Detroit, MI.jpg](https://commons.wikimedia.org/wiki/File:Banking_Hall,_Guardian_Building,_Griswold_Street,_Detroit,_MI.jpg)
+- Safe deposit key.agr: ArnoldReinhold, CC BY-SA 4.0, via Wikimedia Commons. [Safe deposit key.agr.jpg](https://commons.wikimedia.org/wiki/File:Safe_deposit_key.agr.jpg)
+- Frankfurt Deutsche Bank Skyscryper: T. Gozdziewicz, CC BY-SA 2.0, via Wikimedia Commons. [Frankfurt Deutsche Bank Skyscryper.jpg](https://commons.wikimedia.org/wiki/File:Frankfurt_Deutsche_Bank_Skyscryper.jpg)
 
 ## Investing basics, retirement & index funds (investing)
 

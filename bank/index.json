@@ -13,7 +13,7 @@
   "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do not reuse a photo that an earlier carousel in this conversation or project already used."
  ],
  "updated": "2026-12-03",
- "photos": 7141,
+ "photos": 7193,
  "subjects": [
   {
    "id": "MMM",
@@ -8119,7 +8119,7 @@
     "payrolls",
     "labor"
    ],
-   "photos": 50,
+   "photos": 57,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/jobs.json"
   },
@@ -8136,7 +8136,7 @@
     "s&p 500",
     "record high"
    ],
-   "photos": 50,
+   "photos": 53,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/bull-market.json"
   },
@@ -8153,7 +8153,7 @@
     "correction",
     "panic"
    ],
-   "photos": 50,
+   "photos": 60,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/crash.json"
   },
@@ -8201,7 +8201,7 @@
     "chip war",
     "export controls"
    ],
-   "photos": 50,
+   "photos": 52,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/chips.json"
   },
@@ -8217,7 +8217,7 @@
     "ethereum",
     "btc"
    ],
-   "photos": 50,
+   "photos": 54,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/crypto.json"
   },
@@ -8231,7 +8231,7 @@
     "precious metals",
     "bullion"
    ],
-   "photos": 50,
+   "photos": 52,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/gold.json"
   },
@@ -8263,7 +8263,7 @@
     "imports",
     "customs"
    ],
-   "photos": 50,
+   "photos": 63,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/tariffs.json"
   },
@@ -8295,7 +8295,7 @@
     "forex",
     "eurusd"
    ],
-   "photos": 50,
+   "photos": 53,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/dollar.json"
   },
@@ -8312,7 +8312,7 @@
     "deficit",
     "10-year"
    ],
-   "photos": 49,
+   "photos": 51,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/bonds.json"
   },
@@ -8328,7 +8328,7 @@
     "home prices",
     "homebuilders"
    ],
-   "photos": 50,
+   "photos": 53,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/housing.json"
   },
@@ -8438,7 +8438,7 @@
     "regional banks",
     "credit"
    ],
-   "photos": 50,
+   "photos": 53,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/banks.json"
   },
