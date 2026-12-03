@@ -499,6 +499,15 @@ Decisions (Pablo, 4 Nov 2026):
     concerts, fighters, soldiers with L3Harris kit, sponsored race cars, Zoom calls, a sex toy filed under DuPont.
 - Bank (22 Nov): 7,038 photos; companies 4,645 (263 at target, 67 with none; famous average 26.7, 39 of 50 at 30),
   topics 1,844, sectors 549. 345 Unsplash download counts pending.
+- **Topics and sectors to 100** (3 Dec 2026, Pablo: "hay muchas de temas que salen mucho que se estan empezando a
+  repetir demasiado"): `TOPIC_TARGET` 100 (the 48 manifest entries raised too), at most `max(3, target // 25)` stock
+  photos per photographer (4). Page 1 of every Unsplash search is spent, but page 2 of a search that already gave a
+  published photo holds many new matches (22 against 2 in five "investing" searches): `build --pages N` makes the
+  shots of a topic or sector with a published stock photo read N pages (`Unsplash.search(q, page)`, `paged = True`;
+  page 1's address and cache are unchanged; `safe_search` returns nothing past page 1 for a source without pages).
+  1,012 such shots: page 2 for all is ~1,000 searches, ~20 hours in demo mode, so the most used topics go first
+  (investing, fed, inflation, recession, earnings, ai...). New rule (index `rules` and `CAROUSEL_CHAT.md`): vary the
+  photos, choose at random among those that fit, never default to the first ones of a file.
 
 ## Videos (18 Nov 2026, new)
 - Pablo: "vamos a empezar a meter videos tambien en el banco". He chose **both orientations** (vertical for Reels/
