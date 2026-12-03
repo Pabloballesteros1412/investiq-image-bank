@@ -89,9 +89,12 @@ class Unsplash:
         # no key: the proxy adds it (network secret)
         self.headers = {"Accept-Version": "v1", **({"Authorization": "Client-ID " + key} if key else {})}
 
-    def search(self, q):
+    paged = True  # search() takes a page: deeper pages of a search that already gave good photos
+
+    def search(self, q, page=1):
+        """One page of results (PER_PAGE each); page 1's address is unchanged, so its cached answer stays good."""
         url = "https://api.unsplash.com/search/photos?" + urllib.parse.urlencode(
-            {"query": q, "per_page": PER_PAGE, "content_filter": "high"})
+            {"query": q, "per_page": PER_PAGE, "content_filter": "high", **({"page": page} if page > 1 else {})})
         d = fetch(url, self.headers, log=self.log)
         return [c for c in (self.candidate(r) for r in d.get("results", [])) if c]
 

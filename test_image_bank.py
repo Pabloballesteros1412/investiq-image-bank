@@ -294,7 +294,7 @@ class Build(unittest.TestCase):
         ix = json.loads((self.bank / "index.json").read_text())
         rec = {s["id"]: s for s in ix["subjects"]}
         self.assertEqual(rec["MMM"]["file"], "https://example.org/bank/subjects/MMM.json")
-        self.assertEqual((rec["MMM"]["target"], rec["ZZZ"]["target"], rec["gold"]["target"]), (30, 10, 50))
+        self.assertEqual((rec["MMM"]["target"], rec["ZZZ"]["target"], rec["gold"]["target"]), (30, 10, 100))
         self.assertEqual(rec["MMM"]["fill_from"], "sector-industrials")                # 13 of 30: its sector fills in
         self.assertEqual(rec["ZZZ"]["fill_from"], "sector-utilities")                  # fewer than 10: its sector fills in
         self.assertEqual(B.lookup("bullion", self.bank)[0]["credit"], "Jane Doe, CC BY-SA 4.0, via Wikimedia Commons")
@@ -625,6 +625,35 @@ class Targets(unittest.TestCase):
         self.assertEqual(len(ph), 4)
         ph, _ = B.shot_photos(s, src, set(), target=3, prefer={"File:gold mine dusk.jpg"})
         self.assertIn("File:gold mine dusk.jpg", [p["file"] for p in ph])               # an approved photo first
+
+    def test_build_pages_deeper_only_for_shots_that_gave_a_published_stock_photo(self):
+        class Paged:
+            name, paged = "unsplash", True
+
+            def __init__(self):
+                self.calls = []
+
+            def search(self, q, page=1):
+                self.calls.append((q, page))
+                return [stock.Unsplash.candidate({"id": f"{q.split()[1]}-{'xyz'[page - 1]}{'abc'[i]}", "width": 6000, "height": 4000,
+                        "alt_description": f"{q} number {i}", "urls": {"raw": f"https://images.unsplash.com/p-{page}{i}"},
+                        "links": {"html": "https://unsplash.com/photos/x"}, "user": {"name": f"U{page}{i}"}})
+                        for i in range(3)]
+        with tempfile.TemporaryDirectory() as d:
+            bank = Path(d)
+            cat = B.norm_catalog({"subjects": [{"id": "gold", "kind": "topic", "name": "Gold", "shots": ["gold bars", "gold coins"]}]})
+            old = B.photo(stock.Unsplash.candidate({"id": "old", "width": 6000, "height": 4000, "alt_description": "gold bars",
+                          "urls": {"raw": "https://images.unsplash.com/old"}, "links": {"html": "https://unsplash.com/photos/o"},
+                          "user": {"name": "Z"}}), "gold-bars", "x", "catalog", (0.5, 0.5))
+            B.save_manifest({"gold": {"name": "Gold", "kind": "topic", "photos": [old], "checked": "x"}}, ["gold"], bank)
+            B.save_review({"min_grade": 3, "grades": {}}, bank)
+            src, st = Fake(), Paged()
+            src.stock = [st]
+            B.build(cat, bank, src, only="gold", kinds=("topic",), log=lambda *a: None, pages=3)
+            self.assertEqual(sorted(st.calls), [("gold bars", 1), ("gold bars", 2), ("gold bars", 3), ("gold coins", 1)])
+            files = {p["file"] for p in B.load_manifest(bank)["gold"]["photos"]}
+            self.assertIn("unsplash:bars-za", files)                                     # a page-3 photo was picked
+            self.assertEqual(B.safe_search(FakeStock())("gold", page=2), [])            # a source without pages: none
 
 
 class PlainReserve(unittest.TestCase):

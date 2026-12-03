@@ -74,7 +74,7 @@ BASE_URL = "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-imag
 
 TARGET = 10                           # photos per company
 FAMOUS_TARGET = 30                    # photos per well-known company (the companies with a hand-written catalog entry)
-TOPIC_TARGET = 50                     # photos per market topic and GICS sector
+TOPIC_TARGET = 100                    # photos per market topic and GICS sector (50 until 3 Dec 2026: carousels repeated them)
 QUALITY = re.compile(r"\b(featured pictures|quality images|valued images)\b", re.I)
 RESERVE_GRADE = 2                     # a company's plain Commons photos fill the places its better ones leave free
 HAND = "hand-picked"                  # 'how' of photos found by a hand search and graded by eye: a rebuild keeps them
@@ -129,7 +129,7 @@ IMAGEINFO = {"prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiextm
 RULES = [
     "Use only the photos listed in this bank for InvestIQ carousels; never other images from the web.",
     "Each subject (company, topic or sector) has a file at its 'file' address with its photos: up to 10 for a "
-    "company, 30 for a well-known one, 50 for a topic or sector ('target'). For each photo: "
+    "company, 30 for a well-known one, 100 for a topic or sector ('target'). For each photo: "
     "'url' is the photo on Wikimedia Commons (about 1280-1920 px wide), 'preview' a 500 px version to look at before "
     "choosing, 'shows' what it shows, 'focus' [x, y] the point to keep when cropping (0-1 from the left and from the top).",
     "Crop the photo to the slide yourself: 4:5 (1200x1500) or 1:1 (1200x1200), centred on 'focus'. In HTML: "
@@ -147,6 +147,9 @@ RULES = [
     "Photos with 'low_res': true (Flickr through Openverse) are only 1024 px on their long side and look soft "
     "full-bleed: never use one as a cover; use it smaller (half a slide, an inset or a grid) rather than "
     "stretched over a whole slide.",
+    "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first "
+    "photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do "
+    "not reuse a photo that an earlier carousel in this conversation or project already used.",
 ]
 
 
@@ -755,9 +758,11 @@ def safe_search(st):
     """A stock source's search that answers [] when the source fails (a connection reset, a server error after
     the retries): one source's hiccup must not cost the subject its other sources. A used-up hourly limit still
     stops the build (RateLimited)."""
-    def search(q):
+    def search(q, page=1):
+        if page > 1 and not getattr(st, "paged", False):
+            return []
         try:
-            return st.search(q)
+            return st.search(q, page) if page > 1 else st.search(q)
         except stock.RateLimited:
             raise
         except Exception as e:
@@ -774,7 +779,9 @@ def choose(shot, search_fn, used=(), no_sa=False, exclude=(), stock_sources=(), 
     fns = [] if shot.get("person") else [(safe_search(st), True) for st in stock_sources]
     for i, q in enumerate([shot["q"], *shot.get("alt", [])]):
         for fn, is_stock in [*fns, (search_fn, False)]:
-            for rank, c in enumerate(fn(q)):
+            pages = shot.get("pages", 1) if is_stock and i == 0 else 1  # deeper pages: a search that gave good photos
+            results = [c for pg in range(1, pages + 1) for c in (fn(q) if pg == 1 else fn(q, page=pg))]
+            for rank, c in enumerate(results):
                 if c["file"] in seen:
                     continue
                 seen.add(c["file"])
@@ -1055,7 +1062,7 @@ def brand_photos(c, brands, src, used, n, exclude=(), n_queries=BRAND_QUERIES):
 def shot_photos(s, src, used, no_sa=False, exclude=(), target=None, keep=(), prefer=()):
     """The photos of a topic or sector: (photos, ids of shots without a photo). Its target (50) is shared out
     over its hand-written shots: the best photo of each shot first, then the second best of each, and so on, at
-    most three stock photos by the same photographer and none twice from one shoot (same file stem). After the
+    most three stock photos by the same photographer (four for a target of 100) and none twice from one shoot (same file stem). After the
     first round a Commons photo needs a quality mark (featured, quality or valued image): only about 7% of the
     others pass the review. keep: photos already published (kept first, as they are): new picks only fill the
     places they leave free, starting with the shots that have fewest, so new searches never push out photos
@@ -1068,6 +1075,7 @@ def shot_photos(s, src, used, no_sa=False, exclude=(), target=None, keep=(), pre
                                          enough=2 * per_shot)]
         ranked.append((sh, sorted(cands, key=lambda c: c["file"] not in prefer)))  # stable: else best first
     picks, per_author, stems, taken = list(keep), {}, {stem(p["file"]) for p in keep}, {}
+    most = max(3, target // 25)  # stock photos per photographer: one shoot gives many look-alikes
     for p in keep:
         if p.get("provider") in STOCK:
             per_author[p.get("author")] = per_author.get(p.get("author"), 0) + 1
@@ -1078,7 +1086,7 @@ def shot_photos(s, src, used, no_sa=False, exclude=(), target=None, keep=(), pre
                 continue
             for c in cands:
                 a = c.get("author") if c.get("provider") in STOCK else None  # one Unsplash shoot: many look-alikes
-                if c["file"] in used or stem(c["file"]) in stems or (a and per_author.get(a, 0) >= 3):
+                if c["file"] in used or stem(c["file"]) in stems or (a and per_author.get(a, 0) >= most):
                     continue
                 if rnd and c.get("provider") not in STOCK and not QUALITY.search(" ".join(c["categories"])):
                     continue
@@ -1231,10 +1239,11 @@ def send_pending_tracks(m, src, log=print):
 
 
 def build(catalog=None, bank=BANK, src=None, only=None, redo=False, no_sa=False, kinds=("company", "topic", "sector"), log=print,
-          save_every=5, stock_only=False, brands=None, commons_only=False):
+          save_every=5, stock_only=False, brands=None, commons_only=False, pages=1):
     """Pick the photos of every subject due (all with redo or only). stock_only: companies keep their approved
     Commons photos and only their Unsplash/Pexels brand photos are picked again (no Commons search, nothing new
-    to review)."""
+    to review). pages: a topic's or sector's shots that already gave a published stock photo also read that many
+    pages of the stock search (page 1 is the cached one), for more photos of what already worked."""
     cat = catalog if isinstance(catalog, dict) else load_catalog(catalog)
     live = src is None
     src = src or Live()
@@ -1258,6 +1267,15 @@ def build(catalog=None, bank=BANK, src=None, only=None, redo=False, no_sa=False,
     used = {p["file"] for e in m.values() for p in e.get("photos", [])}
     rv = load_review(bank)
     graded_out = {f for f, g in rv["grades"].items() if g < rv.get("min_grade", 0)}
+
+    def paged(s):
+        if pages <= 1 or s["kind"] == "company":
+            return s
+        good = {p.get("shot") for p in m.get(s["id"], {}).get("photos", [])
+                if provider_of(p) in STOCK and published(p, rv)}
+        return {**s, "shots": [{**sh, "pages": pages} if sh["id"] in good else sh for sh in s["shots"]]}
+
+    todo = [paged(s) for s in todo]
 
     def due(s):
         old = m.get(s["id"], {})
@@ -1455,7 +1473,7 @@ if __name__ == "__main__":
         BRAND_QUERIES = int(arg("--brand-queries") or BRAND_QUERIES)
         kinds = tuple((arg("--kind") or "company,topic,sector").split(","))
         build(only=arg("--only"), redo="--redo" in a or "--stock-only" in a, no_sa="--no-sa" in a, kinds=kinds,
-              stock_only="--stock-only" in a, commons_only="--commons-only" in a)
+              stock_only="--stock-only" in a, commons_only="--commons-only" in a, pages=int(arg("--pages") or 1))
     if a[0] in ("build", "index"):
         print(f"index.json: {index(base_url=arg('--base-url') or BASE_URL)} photos")
     if a[0] in ("build", "credits"):
