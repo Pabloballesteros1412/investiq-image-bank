@@ -458,6 +458,15 @@ class Stock(unittest.TestCase):
             B.index(bank, "https://example.org/bank")
             self.assertNotIn("track_pending", (bank / "subjects" / "gold.json").read_text())
 
+    def test_only_a_few_download_counts_go_at_a_builds_start(self):
+        m = {"gold": {"photos": [{"file": f"unsplash:{i}", "track": f"t{i}", "track_pending": True} for i in range(5)]}}
+        src, sent = Fake(), []
+        src.track = lambda p: sent.append(p["track"])
+        self.assertEqual(B.send_pending_tracks(m, src, lambda *_: None, most=2), 3)   # the start: they share the hour
+        self.assertEqual(sent, ["t0", "t1"])
+        self.assertEqual(B.send_pending_tracks(m, src, lambda *_: None), 0)           # the end: all that go through
+        self.assertEqual(sent, ["t0", "t1", "t2", "t3", "t4"])
+
 
 class Review(unittest.TestCase):
     def test_only_best_commons_photos_are_published_and_never_picked_again(self):

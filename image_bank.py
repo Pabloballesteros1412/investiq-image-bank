@@ -1227,16 +1227,20 @@ def look_ahead(s, src, used, no_sa, exclude, rv=None, keep=None):
         pass
 
 
-def send_pending_tracks(m, src, log=print):
+START_TRACKS = 10  # download counts sent at the start of a build (the rest at its end)
+
+
+def send_pending_tracks(m, src, log=print, most=None):
     """Send the download counts a build could not send when it chose the photos (Unsplash's counter was at its
-    hourly limit), stopping at the first refusal. Returns how many are still pending."""
-    track, refused, left = getattr(src, "track", None), False, 0
+    hourly limit), stopping at the first refusal or after `most`. Returns how many are still pending."""
+    track, refused, left, sent = getattr(src, "track", None), False, 0, 0
     for e in m.values():
         for p in e.get("photos", []):
             if not p.get("track_pending"):
                 continue
-            if track and not refused and track(p) is not False:
+            if track and not refused and (most is None or sent < most) and track(p) is not False:
                 p.pop("track_pending")
+                sent += 1
             else:
                 refused, left = True, left + 1
     if left:
@@ -1270,7 +1274,9 @@ def build(catalog=None, bank=BANK, src=None, only=None, redo=False, no_sa=False,
         raise ValueError(f"no subject matches {only}")
     m = load_manifest(bank)
     if any(p.get("track_pending") for e in m.values() for p in e.get("photos", [])):
-        send_pending_tracks(m, src, log)  # first too: a build cut by a time limit never reaches its end
+        # first too (a build cut by a time limit never reaches its end), but only a few: on 3 Dec 2026 the 61 sent
+        # at the start used up the hour's Unsplash searches as well
+        send_pending_tracks(m, src, log, most=START_TRACKS)
     used = {p["file"] for e in m.values() for p in e.get("photos", [])}
     rv = load_review(bank)
     graded_out = {f for f, g in rv["grades"].items() if g < rv.get("min_grade", 0)}
