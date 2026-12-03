@@ -13,7 +13,7 @@
   "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do not reuse a photo that an earlier carousel in this conversation or project already used."
  ],
  "updated": "2026-12-03",
- "photos": 7193,
+ "photos": 7302,
  "subjects": [
   {
    "id": "MMM",
@@ -8073,7 +8073,7 @@
     "rate cut",
     "rate hike"
    ],
-   "photos": 70,
+   "photos": 97,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/fed.json"
   },
@@ -8247,7 +8247,7 @@
     "brent",
     "wti"
    ],
-   "photos": 53,
+   "photos": 95,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/oil.json"
   },
@@ -8536,7 +8536,7 @@
     "quantum computing",
     "quantum computer"
    ],
-   "photos": 53,
+   "photos": 93,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/quantum.json"
   },
