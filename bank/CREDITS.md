@@ -8020,6 +8020,7 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - EV Charging station, Mothitang: Christopher J. Fynn, CC BY-SA 4.0, via Wikimedia Commons. [EV Charging station, Mothitang.jpg](https://commons.wikimedia.org/wiki/File:EV_Charging_station,_Mothitang.jpg)
 - Ev charger connector head: Photo by Miron Huang on Unsplash. [ECPML1vHQYQ](https://unsplash.com/photos/ev-charger-connector-head-ECPML1vHQYQ?utm_source=investiq_image_bank&utm_medium=referral)
 - Electrify America EV charger in Nevada 0320: Gregory Varnum, CC BY-SA 4.0, via Wikimedia Commons. [Electrify America EV charger in Nevada 0320.jpg](https://commons.wikimedia.org/wiki/File:Electrify_America_EV_charger_in_Nevada_0320.jpg)
+- The image shows an outdoor setting with a clear blue sky, palm trees, and a waterfront in the background. A parking lot is in the foreground, where a bright tur: Photo by SadikAli on WordPress.org Photos, CC0. [103854](https://wordpress.org/photos/photo/64067613a6/)
 
 ## Nuclear power & uranium (nuclear)
 
@@ -8343,6 +8344,23 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Technicians Lift, Prepare EUS Rocket Hardware for Next Phase of Production at NASA Michoud: Photo: NASA/Eric Bordelon, public domain. [MAF_20230308_EUS_FwdAd_Lring_01](https://images.nasa.gov/details/MAF_20230308_EUS_FwdAd_Lring_01)
 - Buzz Aldrin and Apollo 11 Lunar Lander, AS11-40-5927: Neil Armstrong, public domain, via Wikimedia Commons. [Buzz Aldrin and Apollo 11 Lunar Lander, AS11-40-5927.jpg](https://commons.wikimedia.org/wiki/File:Buzz_Aldrin_and_Apollo_11_Lunar_Lander,_AS11-40-5927.jpg)
 - PIA17218 – A Farewell to Saturn, Brightened Version: NASA / JPL-Caltech / Space Science Institute, public domain, via Wikimedia Commons. [PIA17218 – A Farewell to Saturn, Brightened Version.jpg](https://commons.wikimedia.org/wiki/File:PIA17218_%E2%80%93_A_Farewell_to_Saturn,_Brightened_Version.jpg)
+- Deployment of the Morelos-D communications satellite for Mexico: Photo: NASA, public domain. [61b-39-031](https://images.nasa.gov/details/61b-39-031)
+- Second Hot Fire Test of SLS Rocket Core Stage: Photo: NASA/Robert Markowitz, public domain. [NHQ202103170001](https://images.nasa.gov/details/NHQ202103170001)
+- NASA Moves First Artemis SLS Rocket Stage from NASA’s Factory: Photo: NASA/Eric Bordelon, public domain. [MAF_20200108_cs1-rollout-epb-cam2-004](https://images.nasa.gov/details/MAF_20200108_cs1-rollout-epb-cam2-004)
+- Space Launch System (SLS) rocket and Orion Spacecraft rollout at Kennedy Space Center: Photo: NASA/ Sam Lott, public domain. [SLS-4201_KSC SLS Roll Out Beauty Shot Photo_8 NOT CROPPED](https://images.nasa.gov/details/SLS-4201_KSC%20SLS%20Roll%20Out%20Beauty%20Shot%20Photo_8%20NOT%20CROPPED)
+- Roman Space Telescope Encapsulation: Photo: NASA/Sydney Rohde (Rocz), public domain. [KSC-20260824-PH-SER02_0001](https://images.nasa.gov/details/KSC-20260824-PH-SER02_0001)
+- NASA's CLPS Firefly Blue Ghost Mission 1 Launch: Photo: NASA/Frank Michaux, public domain. [KSC-20250115-PH-FMX01_0004](https://images.nasa.gov/details/KSC-20250115-PH-FMX01_0004)
+- James Webb Space Telescope (JWST) Town Hall - Panel question and: Photo: NASA/GSFC/Tabatha Luskey, public domain. [GSFC_20161102_2016-21507_163](https://images.nasa.gov/details/GSFC_20161102_2016-21507_163)
+- NASA Moves First Artemis SLS Rocket Stage from NASA’s Factory: Photo: NASA/Tyler Martin, public domain. [MAF_20200108_CS1-rollout_drone-TAM-0014](https://images.nasa.gov/details/MAF_20200108_CS1-rollout_drone-TAM-0014)
+- Artemis I Space Launch System: Photo: NASA/Brandon Hancock, public domain. [KSC_08252022_Artemis I view from Playalinda Beach-1](https://images.nasa.gov/details/KSC_08252022_Artemis%20I%20view%20from%20Playalinda%20Beach-1)
+- Mobile Launcher Move to Pad: Photo: NASA/Glenn Benson, public domain. [KSC-20190628-PH_GEB01_0052](https://images.nasa.gov/details/KSC-20190628-PH_GEB01_0052)
+- Space Launch System Liquid Hydrogen Tank Test Article Positioned in Test Stand at NASA’s Marshall Space Flight Center: Photo: NASA/Tyler Martin, public domain. [MSFC_011519_SLS_LH2_Lift-7](https://images.nasa.gov/details/MSFC_011519_SLS_LH2_Lift-7)
+- Selfie-with-astronaut-candidates_51745412035_o: Photo: NASA/ROBERT MARKOWITZ  NASA-JSC, public domain. [selfie-with-astronaut-candidates_51745412035_o](https://images.nasa.gov/details/selfie-with-astronaut-candidates_51745412035_o)
+- EGS Launch Countdown Demonstration at Pad 39B: Photo: NASA/Ben Smegelsky, public domain. [KSC-20201023-PH-JBS01_0240](https://images.nasa.gov/details/KSC-20201023-PH-JBS01_0240)
+- Nasas-2021-astronaut-candidates_51744776633_o: Photo: NASA/ROBERT MARKOWITZ  NASA-JSC, public domain. [nasas-2021-astronaut-candidates_51744776633_o](https://images.nasa.gov/details/nasas-2021-astronaut-candidates_51744776633_o)
+- Astronaut-candidates-with-t-38_51731080862_o: Photo: NASA/ROBERT MARKOWITZ  NASA-JSC, public domain. [astronaut-candidates-with-t-38_51731080862_o](https://images.nasa.gov/details/astronaut-candidates-with-t-38_51731080862_o)
+- NASA astronaut candidate Lauren Edgar: Photo: NASA/Josh Valcarcel - NASA - JSC, public domain. [jsc2025e074863](https://images.nasa.gov/details/jsc2025e074863)
+- Nasa-and-uae-astronaut-candidates_51731898421_o: Photo: NASA/ROBERT MARKOWITZ  NASA-JSC, public domain. [nasa-and-uae-astronaut-candidates_51731898421_o](https://images.nasa.gov/details/nasa-and-uae-astronaut-candidates_51731898421_o)
 
 ## Weight-loss drugs (GLP-1) (glp1)
 
@@ -8396,6 +8414,7 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Black and silver stethoscope on white surface: Photo by Markus Frieauff on Unsplash. [IJ0KiXl4uys](https://unsplash.com/photos/black-and-silver-stethoscope-on-white-surface-IJ0KiXl4uys?utm_source=investiq_image_bank&utm_medium=referral)
 - Vegetable salad on white ceramic plate: Photo by Tania Melnyczuk on Unsplash. [xeTv9N2FjXA](https://unsplash.com/photos/vegetable-salad-on-white-ceramic-plate-xeTv9N2FjXA?utm_source=investiq_image_bank&utm_medium=referral)
 - Vial caps: Epolk, CC BY-SA 4.0, via Wikimedia Commons. [Vial caps.jpg](https://commons.wikimedia.org/wiki/File:Vial_caps.jpg)
+- A wooden cutting board with three brown eggs in a glass bowl, a black measuring cup filled with flour, scattered chocolate chips, and a handwritten recipe card : Photo by ams67 on WordPress.org Photos, CC0. [98245](https://wordpress.org/photos/photo/964672a81e/)
 
 ## US politics & markets (politics)
 

@@ -13,7 +13,7 @@
   "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do not reuse a photo that an earlier carousel in this conversation or project already used."
  ],
  "updated": "2026-12-03",
- "photos": 7239,
+ "photos": 7258,
  "subjects": [
   {
    "id": "MMM",
@@ -8374,7 +8374,7 @@
     "electric cars",
     "batteries"
    ],
-   "photos": 50,
+   "photos": 51,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/ev.json"
   },
@@ -8471,7 +8471,7 @@
     "space economy",
     "rockets"
    ],
-   "photos": 50,
+   "photos": 67,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/space.json"
   },
@@ -8488,7 +8488,7 @@
     "wegovy",
     "zepbound"
    ],
-   "photos": 50,
+   "photos": 51,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/glp1.json"
   },
