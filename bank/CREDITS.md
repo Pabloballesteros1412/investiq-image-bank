@@ -7913,6 +7913,7 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Vintage cash register with nautical background: Photo by Pix Tresa on Unsplash. [aDxK3nTxtAc](https://unsplash.com/photos/vintage-cash-register-with-nautical-background-aDxK3nTxtAc?utm_source=investiq_image_bank&utm_medium=referral)
 - Los Angeles Stock Exchange Building: Los Angeles, CC BY-SA 3.0, via Wikimedia Commons. [Los Angeles Stock Exchange Building.jpg](https://commons.wikimedia.org/wiki/File:Los_Angeles_Stock_Exchange_Building.jpg)
 - Hands typing on a laptop with a spreadsheet on screen: Photo by Bluestonex on Unsplash. [iDqNlr1Y1_w](https://unsplash.com/photos/hands-typing-on-a-laptop-with-a-spreadsheet-on-screen-iDqNlr1Y1_w?utm_source=investiq_image_bank&utm_medium=referral)
+- Indices Financial Times: DonSpencer1, CC BY-SA 4.0, via Wikimedia Commons. [Indices Financial Times.jpg](https://commons.wikimedia.org/wiki/File:Indices_Financial_Times.jpg)
 
 ## IPOs (ipo)
 
@@ -8288,6 +8289,7 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Binoculars overlook the vast ocean: Photo by Stephen Harlan on Unsplash. [bKfuUy-g48Y](https://unsplash.com/photos/binoculars-overlook-the-vast-ocean-bKfuUy-g48Y?utm_source=investiq_image_bank&utm_medium=referral)
 - Eggs in basket 2020 G1: George Chernilevsky, CC BY-SA 4.0, via Wikimedia Commons. [Eggs in basket 2020 G1.jpg](https://commons.wikimedia.org/wiki/File:Eggs_in_basket_2020_G1.jpg)
 - Piggy-bank: stevepb, CC0, via Wikimedia Commons. [Piggy-bank-968302.jpg](https://commons.wikimedia.org/wiki/File:Piggy-bank-968302.jpg)
+- Stack of coins 0214( ): Dori, CC0, via Wikimedia Commons. [Stack of coins 0214(cropped).jpg](https://commons.wikimedia.org/wiki/File:Stack_of_coins_0214(cropped).jpg)
 
 ## Space economy (space)
 
@@ -8446,6 +8448,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Early voting sign at Madison Parish Courthouse: Ktkvtsh, CC BY 4.0, via Wikimedia Commons. [Early voting sign at Madison Parish Courthouse.jpg](https://commons.wikimedia.org/wiki/File:Early_voting_sign_at_Madison_Parish_Courthouse.jpg)
 - Silhouette of a flag on a pole during sunset: Photo by أخٌ‌في‌الله on Unsplash. [BH026KW6WYE](https://unsplash.com/photos/silhouette-of-a-flag-on-a-pole-during-sunset-BH026KW6WYE?utm_source=investiq_image_bank&utm_medium=referral)
 - Payment and Ballot Drop Box at Southbridge Massachusetts Town Hall: PeterCooperJr, CC0, via Wikimedia Commons. [Payment and Ballot Drop Box at Southbridge Massachusetts Town Hall.jpg](https://commons.wikimedia.org/wiki/File:Payment_and_Ballot_Drop_Box_at_Southbridge_Massachusetts_Town_Hall.jpg)
+- The presidential podium at the State Dining Room in the White House, Washington, D.C: Harrison Keely, CC BY 4.0, via Wikimedia Commons. [The presidential podium at the State Dining Room in the White House, Washington, D.C.jpg](https://commons.wikimedia.org/wiki/File:The_presidential_podium_at_the_State_Dining_Room_in_the_White_House,_Washington,_D.C.jpg)
+- Statue of Liberty, NY: William Warby, CC BY 2.0, via Wikimedia Commons. [Statue of Liberty, NY.jpg](https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY.jpg)
+- Liberty Island photo Don Ramey Logan: Don Ramey Logan, CC BY 4.0, via Wikimedia Commons. [Liberty Island photo Don Ramey Logan.jpg](https://commons.wikimedia.org/wiki/File:Liberty_Island_photo_Don_Ramey_Logan.jpg)
 
 ## Europe & the ECB (europe)
 
