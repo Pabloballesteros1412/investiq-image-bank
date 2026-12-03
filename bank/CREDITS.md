@@ -4246,6 +4246,36 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Nvidia Jetson Orin NX on a motherboard Computex 2025: 4300streetcar, CC BY 4.0, via Wikimedia Commons. [Nvidia Jetson Orin NX on a motherboard Computex 2025.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_Jetson_Orin_NX_on_a_motherboard_Computex_2025.jpg)
 - NVIDIA Headquarters: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons. [NVIDIA Headquarters.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg)
 - Nvidia Yokneam Office: Amir Shtanger (אמיר שטנגר), CC BY-SA 4.0, via Wikimedia Commons. [Nvidia Yokneam Office.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_Yokneam_Office.jpg)
+- Nvidia Jetson Nano 2 Development Kit 15 14 36: Ubahnverleih, CC0, via Wikimedia Commons. [Nvidia Jetson Nano 2 Development Kit 15 14 36 005000.jpeg](https://commons.wikimedia.org/wiki/File:Nvidia_Jetson_Nano_2_Development_Kit_15_14_36_005000.jpeg)
+- Josep Borrell with NVIDIA CEO and founder Jensen Huang: Photographer: Peter Dasilva, CC BY 4.0, via Wikimedia Commons. [Josep Borrell with NVIDIA CEO and founder Jensen Huang (2024).jpg](https://commons.wikimedia.org/wiki/File:Josep_Borrell_with_NVIDIA_CEO_and_founder_Jensen_Huang_(2024).jpg)
+- NVIDIA Jetson Xavier developer kit P2972 in Computex Taipei 2019.: Solomon203, CC BY-SA 4.0, via Wikimedia Commons. [NVIDIA P2972 20190601a.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_P2972_20190601a.jpg)
+- NVIDIA Jetson Xavier developer kit P2972 in Computex Taipei 2019.: Solomon203, CC BY-SA 4.0, via Wikimedia Commons. [NVIDIA P2972 20190601b.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_P2972_20190601b.jpg)
+- 2788-2888 San Tomas Expwy: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons. [2788-2888 San Tomas Expwy.jpg](https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg)
+- Nvidia Tel Hai's office: Amir Shtanger, CC BY-SA 3.0, via Wikimedia Commons. [Nvidia Tel Hai's office.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_Tel_Hai%27s_office.jpg)
+- Dell Latitude E6400, model no. PP27L - motherboard - nvidia G98-920-U2-7046: Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons. [Dell Latitude E6400, model no. PP27L - motherboard - nvidia G98-920-U2-7046.jpg](https://commons.wikimedia.org/wiki/File:Dell_Latitude_E6400,_model_no._PP27L_-_motherboard_-_nvidia_G98-920-U2-7046.jpg)
+- Palit GeForce GTX 750 StormX OC - nvidia GM107-300-A2-0217: Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons. [Palit GeForce GTX 750 StormX OC - nvidia GM107-300-A2-0217.jpg](https://commons.wikimedia.org/wiki/File:Palit_GeForce_GTX_750_StormX_OC_-_nvidia_GM107-300-A2-0217.jpg)
+- NVIDIA Toronto Office - 431 King St W, Toronto: Raysonho @ Open Grid Scheduler / Grid Engine, CC0, via Wikimedia Commons. [NVIDIATorontoOffice.jpg](https://commons.wikimedia.org/wiki/File:NVIDIATorontoOffice.jpg)
+- NVIDIA Drive PX, Computex Taipei: NVIDIA Taiwan, CC BY 2.0, via Wikimedia Commons. [NVIDIA Drive PX, Computex Taipei 20150601.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_Drive_PX,_Computex_Taipei_20150601.jpg)
+- TOU towers - Nvidia Tel Aviv Office: Gal Rosen (גל רוזן), CC BY-SA 4.0, via Wikimedia Commons. [TOU towers - Nvidia Tel Aviv Office.jpg](https://commons.wikimedia.org/wiki/File:TOU_towers_-_Nvidia_Tel_Aviv_Office.jpg)
+- Nvidia Pune office: Diptej Saner, CC BY-SA 3.0, via Wikimedia Commons. [Nvidia Pune office.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_Pune_office.jpg)
+- Nvidia office - Hillsboro, Oregon: M.O. Stevens, CC BY-SA 3.0, via Wikimedia Commons. [Nvidia office - Hillsboro, Oregon.JPG](https://commons.wikimedia.org/wiki/File:Nvidia_office_-_Hillsboro,_Oregon.JPG)
+- NVIDIA booth - SIGGRAPH Asia 2009: yoggy0 from Yokohama, Japan, CC BY 2.0, via Wikimedia Commons. [NVIDIA booth - SIGGRAPH Asia 2009.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_booth_-_SIGGRAPH_Asia_2009.jpg)
+- Nvidia@16nm@Pascal@GP100@Tesla_P100@T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1___DSC07695-DSC07695: Photo by FritzchensFritz on Flickr, CC0. [52192811029](https://www.flickr.com/photos/130561288@N04/52192811029)
+- Nvidia@16nm@Pascal@GP100@Tesla_P100@T_Taiwan_1912A1_PN9G70.S6W_GP100-897-A1___DSC06340-DSC06432: Photo by FritzchensFritz on Flickr, CC0. [51785515291](https://www.flickr.com/photos/130561288@N04/51785515291)
+- Computer Store in Akihabara: Photo by Dick Thomas Johnson on Flickr, CC BY 2.0. [51878908796](https://www.flickr.com/photos/31029865@N06/51878908796)
+- Nvidia: Nvidia: Luokj, CC BY-SA 3.0, via Wikimedia Commons. [BBP1.jpg](https://commons.wikimedia.org/wiki/File:BBP1.jpg)
+- CES 2012 - NVIDIA: The Conmunity - Pop Culture Geek from Los Angeles, CA, USA, CC BY 2.0, via Wikimedia Commons. [CES 2012 - NVIDIA (6791587078).jpg](https://commons.wikimedia.org/wiki/File:CES_2012_-_NVIDIA_(6791587078).jpg)
+- GeForce GTX 980 Ti ad truck 851-R5 and YouBike: NVIDIA Taiwan, CC BY 2.0, via Wikimedia Commons. [GeForce GTX 980 Ti ad truck 851-R5 and YouBike 20150604.jpg](https://commons.wikimedia.org/wiki/File:GeForce_GTX_980_Ti_ad_truck_851-R5_and_YouBike_20150604.jpg)
+- NVIDIA in Neihu Technology Park left-front: Solomon203, CC BY-SA 3.0, via Wikimedia Commons. [NVIDIA in Neihu Technology Park left-front.jpg](https://commons.wikimedia.org/wiki/File:NVIDIA_in_Neihu_Technology_Park_left-front.jpg)
+- Nvidia headquarters on San Tomas Expressway in Santa Clara . Photographed on April 19, 2008 by user Coolcaesar.: Coolcaesar at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons. [Nvidiaheadquarters.jpg](https://commons.wikimedia.org/wiki/File:Nvidiaheadquarters.jpg)
+- San Tomas Expressway at Nvidia: Dicklyon, CC BY-SA 4.0, via Wikimedia Commons. [San Tomas Expressway at Nvidia.jpg](https://commons.wikimedia.org/wiki/File:San_Tomas_Expressway_at_Nvidia.jpg)
+- KXRORS S300 SFF PC with GeForce RTX 5070 Founders Edition next to NVIDIA DGX Spark 2026 dllu: Daniel Lu ( User:dllu ), CC BY-SA 4.0, via Wikimedia Commons. [KXRORS S300 SFF PC with GeForce RTX 5070 Founders Edition next to NVIDIA DGX Spark 2026 dllu.jpg](https://commons.wikimedia.org/wiki/File:KXRORS_S300_SFF_PC_with_GeForce_RTX_5070_Founders_Edition_next_to_NVIDIA_DGX_Spark_2026_dllu.jpg)
+- Nvidia DGX front view dllu: Daniel Lu ( User:dllu ), CC BY-SA 4.0, via Wikimedia Commons. [Nvidia DGX front view dllu.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_DGX_front_view_dllu.jpg)
+- Nvidia DGX Spark rear ports dllu: Daniel Lu ( User:dllu ), CC BY-SA 4.0, via Wikimedia Commons. [Nvidia DGX Spark rear ports dllu.jpg](https://commons.wikimedia.org/wiki/File:Nvidia_DGX_Spark_rear_ports_dllu.jpg)
+- Nvidia: Nvidia video cards: BiomedNMR, CC BY-SA 4.0, via Wikimedia Commons. [GPUopen.JPG](https://commons.wikimedia.org/wiki/File:GPUopen.JPG)
+- SXSW 2019 - SXSW Gaming: Paul Hudson from United Kingdom, CC BY 2.0, via Wikimedia Commons. [SXSW 2019 - SXSW Gaming (40471644693).jpg](https://commons.wikimedia.org/wiki/File:SXSW_2019_-_SXSW_Gaming_(40471644693).jpg)
+- GPU die covered in liquid metal: Phiarc, CC BY-SA 4.0, via Wikimedia Commons. [GPU die covered in liquid metal.jpg](https://commons.wikimedia.org/wiki/File:GPU_die_covered_in_liquid_metal.jpg)
+- NVidia GeForce 6600GT AGP with GPU: Henry Mühlpfordt, CC BY-SA 3.0, via Wikimedia Commons. [NVidia GeForce 6600GT AGP with GPU 2009-01-27.jpg](https://commons.wikimedia.org/wiki/File:NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg)
 
 ## NXP Semiconductors (NXPI)
 
@@ -6193,6 +6223,12 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Zoom headquarters on Almaden Boulevard in San Jose, California. Photographed on June 21, 2020 by user Coolcaesar.: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons. [Zoomheadquarters.jpg](https://commons.wikimedia.org/wiki/File:Zoomheadquarters.jpg)
 - VFRÖ - Zoom Meeting 3/2020: Photo by radiofabrik on Flickr, CC BY 2.0. [49693224797](https://www.flickr.com/photos/31964246@N04/49693224797)
 
+## Anthropic (ANTHROPIC)
+
+- Dario Amodei, Anthropic CEO (per Wikidata): TechCrunch, CC BY 2.0, via Wikimedia Commons. [Dario Amodei at TechCrunch Disrupt 2023 02 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg)
+- Dario Amodei, Anthropic CEO, in 2023: UK Prime Minister, CC BY 2.0, via Wikimedia Commons. [Dario Amodei in 2023.jpg](https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023.jpg)
+- 500 Howard Street, San Francisco, leased by Anthropic since 2023 (here in January 2020, when it held Slack's offices): HaeB, CC BY-SA 4.0, via Wikimedia Commons. [Slack offices, Howard Street, San Francisco (viewed from the south-west, January 2020).jpg](https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg)
+
 ## Technology sector (sector-tech)
 
 - A rack of servers in a server room: Photo by Kevin Ache on Unsplash. [2JJ3wBHu4_0](https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=investiq_image_bank&utm_medium=referral)
@@ -6845,6 +6881,8 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Trees near body of water during daytime: Photo by Andy Feliciotti on Unsplash. [6dlG3Te05kQ](https://unsplash.com/photos/trees-near-body-of-water-during-daytime-6dlG3Te05kQ?utm_source=investiq_image_bank&utm_medium=referral)
 - 1 U.S. dollar banknote: Photo by Aidan Bartos on Unsplash. [v9rZ3Yz6fSg](https://unsplash.com/photos/1-us-dollar-banknote-v9rZ3Yz6fSg?utm_source=investiq_image_bank&utm_medium=referral)
 - A grand neoclassical building with tall columns: Photo by Sebastian Schuster on Unsplash. [t0bJlqg3jeU](https://unsplash.com/photos/a-grand-neoclassical-building-with-tall-columns-t0bJlqg3jeU?utm_source=investiq_image_bank&utm_medium=referral)
+- dollar bill macro: Anturaju Daniel from Romania, CC BY 2.0, via Wikimedia Commons. [Macro 016 (8549875367).jpg](https://commons.wikimedia.org/wiki/File:Macro_016_(8549875367).jpg)
+- One dollar bill by the wall (Unsplash): NeONBRAND neonbrand, CC0, via Wikimedia Commons. [One dollar bill by the wall (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:One_dollar_bill_by_the_wall_(Unsplash).jpg)
 
 ## Inflation & cost of living (inflation)
 
@@ -7465,6 +7503,10 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - A gas station lit up at night time: Photo by Michal Hajtas on Unsplash. [j2Ao7oKJIRI](https://unsplash.com/photos/a-gas-station-lit-up-at-night-time-j2Ao7oKJIRI?utm_source=investiq_image_bank&utm_medium=referral)
 - A car is parked in between two rusty barrels: Photo by Cristian Macovei on Unsplash. [7KM7n7ipdVE](https://unsplash.com/photos/a-car-is-parked-in-between-two-rusty-barrels-7KM7n7ipdVE?utm_source=investiq_image_bank&utm_medium=referral)
 - Oil rig at sea during a dramatic sunset: Photo by Gustavo Sánchez on Unsplash. [9BOkOMB3Rug](https://unsplash.com/photos/oil-rig-at-sea-during-a-dramatic-sunset-9BOkOMB3Rug?utm_source=investiq_image_bank&utm_medium=referral)
+- STEGAL pipeline construction 2: Thuringius, CC0, via Wikimedia Commons. [STEGAL pipeline construction 2.jpg](https://commons.wikimedia.org/wiki/File:STEGAL_pipeline_construction_2.jpg)
+- Fuel depot and trains near Matsumoto station: Syced, CC0, via Wikimedia Commons. [Fuel depot and trains near Matsumoto station (31808).jpg](https://commons.wikimedia.org/wiki/File:Fuel_depot_and_trains_near_Matsumoto_station_(31808).jpg)
+- Pumping gas by hand: MarkBuckawicki, CC0, via Wikimedia Commons. [Pumping gas by hand.JPG](https://commons.wikimedia.org/wiki/File:Pumping_gas_by_hand.JPG)
+- LNG tanker seen from Sellin Südstrand 18: Leonhard Lenz, CC0, via Wikimedia Commons. [LNG tanker seen from Sellin Südstrand 2023-05-28 18.jpg](https://commons.wikimedia.org/wiki/File:LNG_tanker_seen_from_Sellin_S%C3%BCdstrand_2023-05-28_18.jpg)
 
 ## Tariffs & trade war (tariffs)
 
@@ -8415,6 +8457,7 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Superconductor ring and magnet in levitation: Julien Bobroff ( user:Jubobroff ), Frederic Bouquet ( user:Fbouquet ), LPS , Orsay, France, CC BY-SA 3.0, via Wikimedia Commons. [Superconductor ring and magnet in levitation.JPG](https://commons.wikimedia.org/wiki/File:Superconductor_ring_and_magnet_in_levitation.JPG)
 - Optical fiber in protective coating that transports a Laser beam - Laser Physics Lab - NTNU-NT: NTNU, Faculty of Natural Sciences and Technology, CC BY 2.0, via Wikimedia Commons. [Optical fiber in protective coating that transports a Laser beam - Laser Physics Lab - NTNU-NT.jpg](https://commons.wikimedia.org/wiki/File:Optical_fiber_in_protective_coating_that_transports_a_Laser_beam_-_Laser_Physics_Lab_-_NTNU-NT.jpg)
 - PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption: DanielPenfield, CC BY-SA 4.0, via Wikimedia Commons. [PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption.jpg](https://commons.wikimedia.org/wiki/File:PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption.jpg)
+- Diwali, fireworks, long exposure, light trails, light painting: Photo by Suchit Patel on WordPress.org Photos, CC0. [8635](https://wordpress.org/photos/photo/18662458d3/)
 
 ## Robotics & automation (robotics)
 

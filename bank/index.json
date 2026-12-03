@@ -13,7 +13,7 @@
   "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do not reuse a photo that an earlier carousel in this conversation or project already used."
  ],
  "updated": "2026-12-03",
- "photos": 7093,
+ "photos": 7133,
  "subjects": [
   {
    "id": "MMM",
@@ -5249,8 +5249,8 @@
     "NVDA"
    ],
    "aliases": [],
-   "photos": 30,
-   "target": 30,
+   "photos": 60,
+   "target": 60,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/NVDA.json",
    "sector": "sector-tech"
   },
@@ -7923,7 +7923,7 @@
    "name": "Anthropic",
    "tickers": [],
    "aliases": [],
-   "photos": 0,
+   "photos": 3,
    "target": 10,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/ANTHROPIC.json",
    "sector": "sector-tech",
@@ -8073,7 +8073,7 @@
     "rate cut",
     "rate hike"
    ],
-   "photos": 68,
+   "photos": 70,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/fed.json"
   },
@@ -8247,7 +8247,7 @@
     "brent",
     "wti"
    ],
-   "photos": 49,
+   "photos": 53,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/oil.json"
   },
@@ -8536,7 +8536,7 @@
     "quantum computing",
     "quantum computer"
    ],
-   "photos": 50,
+   "photos": 51,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/quantum.json"
   },

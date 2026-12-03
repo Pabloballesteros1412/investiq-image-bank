@@ -52,7 +52,9 @@ def fetch(url, headers, cache=True, log=print, tries=6, wait=True):
                 raise RateLimited(f"{urllib.parse.urlsplit(url).netloc}: hourly limit reached")
             if limited:
                 reset = e.headers.get("X-Ratelimit-Reset")
-                wait = max(60, int(reset) - int(time.time())) if reset and reset.isdigit() else 15 * 60
+                # no reset time (Unsplash): wait the whole hour without asking, since a refused request seems to
+                # keep its window from ending (3 Dec 2026: retries every 15 min held it at 0 for two hours)
+                wait = max(60, int(reset) - int(time.time())) if reset and reset.isdigit() else 61 * 60
                 log(f"  ({urllib.parse.urlsplit(url).netloc}: hourly limit reached, waiting {wait // 60} min)")
                 time.sleep(min(wait, 3700))
                 continue
