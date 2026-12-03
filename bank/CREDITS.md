@@ -7239,6 +7239,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Autonomous vehicle driving on a city street: Photo by Victor Svistunov on Unsplash. [WHVn6Qid6Hs](https://unsplash.com/photos/autonomous-vehicle-driving-on-a-city-street-WHVn6Qid6Hs?utm_source=investiq_image_bank&utm_medium=referral)
 - Programming code: Martin Vorel, CC BY-SA 4.0, via Wikimedia Commons. [Programming code.jpg](https://commons.wikimedia.org/wiki/File:Programming_code.jpg)
 - Tesla-NVIDIA GPU cluster: ChrisDag, CC BY 2.0, via Wikimedia Commons. [Tesla-NVIDIA GPU cluster (3706444821).jpg](https://commons.wikimedia.org/wiki/File:Tesla-NVIDIA_GPU_cluster_(3706444821).jpg)
+- TRD NV Las Vegas Robo Bartender: Grueslayer, CC BY-SA 4.0, via Wikimedia Commons. [TRD NV Las Vegas Robo Bartender.jpg](https://commons.wikimedia.org/wiki/File:TRD_NV_Las_Vegas_Robo_Bartender.jpg)
+- Service robot in Japanese restaurant: Saggittarius A, CC BY-SA 4.0, via Wikimedia Commons. [Service robot in Japanese restaurant.jpg](https://commons.wikimedia.org/wiki/File:Service_robot_in_Japanese_restaurant.jpg)
+- Autonomous compact tractors in a Texas vineyard, Nov 2012: ASIrobots, CC BY-SA 3.0, via Wikimedia Commons. [Autonomous compact tractors in a Texas vineyard, Nov 2012.jpg](https://commons.wikimedia.org/wiki/File:Autonomous_compact_tractors_in_a_Texas_vineyard,_Nov_2012.jpg)
 
 ## AI data centers & power demand (datacenters)
 
@@ -8457,7 +8460,9 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Superconductor ring and magnet in levitation: Julien Bobroff ( user:Jubobroff ), Frederic Bouquet ( user:Fbouquet ), LPS , Orsay, France, CC BY-SA 3.0, via Wikimedia Commons. [Superconductor ring and magnet in levitation.JPG](https://commons.wikimedia.org/wiki/File:Superconductor_ring_and_magnet_in_levitation.JPG)
 - Optical fiber in protective coating that transports a Laser beam - Laser Physics Lab - NTNU-NT: NTNU, Faculty of Natural Sciences and Technology, CC BY 2.0, via Wikimedia Commons. [Optical fiber in protective coating that transports a Laser beam - Laser Physics Lab - NTNU-NT.jpg](https://commons.wikimedia.org/wiki/File:Optical_fiber_in_protective_coating_that_transports_a_Laser_beam_-_Laser_Physics_Lab_-_NTNU-NT.jpg)
 - PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption: DanielPenfield, CC BY-SA 4.0, via Wikimedia Commons. [PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption.jpg](https://commons.wikimedia.org/wiki/File:PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption.jpg)
-- Diwali, fireworks, long exposure, light trails, light painting: Photo by Suchit Patel on WordPress.org Photos, CC0. [8635](https://wordpress.org/photos/photo/18662458d3/)
+- Inside the Cleanroom II: Niftyfiftycat, CC BY-SA 4.0, via Wikimedia Commons. [Inside the Cleanroom II.jpg](https://commons.wikimedia.org/wiki/File:Inside_the_Cleanroom_II.jpg)
+- OCI Main Optics Bench with Collimator Slit Assembly Installed (GSFC PACE ): NASA Goddard Space Flight Center / DESIREE STOVER/NASA, public domain, via Wikimedia Commons. [OCI Main Optics Bench with Collimator Slit Assembly Installed (GSFC 20210818 PACE 82790).jpg](https://commons.wikimedia.org/wiki/File:OCI_Main_Optics_Bench_with_Collimator_Slit_Assembly_Installed_(GSFC_20210818_PACE_82790).jpg)
+- Plasma globe 60th: Colin, CC BY-SA 3.0, via Wikimedia Commons. [Plasma globe 60th.jpg](https://commons.wikimedia.org/wiki/File:Plasma_globe_60th.jpg)
 
 ## Robotics & automation (robotics)
 
