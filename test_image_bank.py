@@ -816,6 +816,12 @@ class StockKeys(unittest.TestCase):
         self.assertIsNone(stock.Nasa.candidate({"nasa_id": "K2", "title": "Launch", "secondary_creator": "Rocket Lab"}, big))
         self.assertIsNone(stock.Nasa.candidate({"nasa_id": "K3", "title": "Launch", "description": "Photo credit: SpaceX"}, big))
         self.assertIsNotNone(stock.Nasa.candidate({"nasa_id": "K4", "title": "Launch", "description": "Photo credit: NASA/Joel Kowsky"}, big))
+        # an older asset with no '~large' or '~medium': the original and '~small' (both exist), at full size
+        d, mid = {"nasa_id": "PIA1", "title": "Satellite"}, {"File:ImageWidth": 1890, "File:ImageHeight": 1063}
+        c = stock.Nasa.candidate(d, mid, {"~orig", "~small", "~thumb"})
+        self.assertEqual((c["big"][-9:], c["small"][-10:], c["w"]), ("~orig.jpg", "~small.jpg", 1890))
+        self.assertIsNone(stock.Nasa.candidate(d, big, {"~orig", "~small"}))          # a huge original: not linked
+        self.assertIsNone(stock.Nasa.candidate(d, mid, {"~orig", "~thumb"}))          # no preview size
 
     def test_a_source_at_its_hourly_limit_still_counts_as_there(self):
         import email.message, urllib.error

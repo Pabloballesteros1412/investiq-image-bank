@@ -252,17 +252,28 @@ class Nasa:
                 continue
             try:
                 meta = fetch(f"https://images-assets.nasa.gov/image/{urllib.parse.quote(nid)}/metadata.json", self.headers, log=self.log)
+                # the sizes this asset really has: older ones (PIA...) often lack '~large' and '~medium'
+                files = fetch(f"https://images-api.nasa.gov/asset/{urllib.parse.quote(nid)}", self.headers, log=self.log)
+                sizes = {m.group(1) for f in files.get("collection", {}).get("items", [])
+                         if (m := re.search(r"(~\w+)\.jpg$", f.get("href") or ""))}
             except Exception:
                 continue
-            out.append(self.candidate(d, meta))
+            out.append(self.candidate(d, meta, sizes))
         return [c for c in out if c]
 
     @staticmethod
-    def candidate(d, meta):
+    def candidate(d, meta, sizes=None):
+        """sizes: the asset's JPEG sizes ('~large', '~medium', '~orig'...); None takes '~large' and '~medium'."""
         w, h = int(meta.get("File:ImageWidth") or 0), int(meta.get("File:ImageHeight") or 0)
         if not w or not h:
             return None
-        k = min(1.0, 1920 / max(w, h))  # '~large' is the original scaled to 1920 px on its long side
+        sizes = {"~large", "~medium"} if sizes is None else sizes
+        big = "~large" if "~large" in sizes else "~orig" if "~orig" in sizes and max(w, h) <= 4000 else None
+        small = next((s for s in ("~medium", "~small") if s in sizes), None)
+        if not big or not small:
+            return None
+        # '~large' is the original scaled to 1920 px on its long side
+        k = min(1.0, 1920 / max(w, h)) if big == "~large" else 1.0
         nid = d["nasa_id"]
         base = f"https://images-assets.nasa.gov/image/{urllib.parse.quote(nid)}/{urllib.parse.quote(nid)}"
         who = d.get("photographer") or d.get("secondary_creator") or ""
@@ -273,7 +284,7 @@ class Nasa:
         y = re.match(r"(\d{4})", d.get("date_created") or "")
         title = d.get("title") or ""
         return {"file": f"nasa:{nid}", "provider": "nasa", "w": round(w * k), "h": round(h * k), "mime": "image/jpeg",
-                "orig": base + "~large.jpg", "big": base + "~large.jpg", "small": base + "~medium.jpg",
+                "orig": base + big + ".jpg", "big": base + big + ".jpg", "small": base + small + ".jpg",
                 "page": f"https://images.nasa.gov/details/{urllib.parse.quote(nid)}",
                 "licence": "Public domain (NASA)", "licence_code": "pd-nasa",
                 "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",

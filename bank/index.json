@@ -13,7 +13,7 @@
   "Vary the photos: topics such as the Fed, inflation or AI come up in many carousels, so never default to the first photos of a file. Among the photos that fit the slide, choose at random (with code, if you can run it), and do not reuse a photo that an earlier carousel in this conversation or project already used."
  ],
  "updated": "2026-12-03",
- "photos": 7316,
+ "photos": 7385,
  "subjects": [
   {
    "id": "MMM",
@@ -7973,7 +7973,7 @@
    "aliases": [
     "consumer discretionary"
    ],
-   "photos": 50,
+   "photos": 55,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-consumer-discretionary.json"
   },
@@ -7985,7 +7985,7 @@
    "aliases": [
     "communication services"
    ],
-   "photos": 50,
+   "photos": 57,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-communication.json"
   },
@@ -7997,7 +7997,7 @@
    "aliases": [
     "industrials"
    ],
-   "photos": 50,
+   "photos": 54,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-industrials.json"
   },
@@ -8009,7 +8009,7 @@
    "aliases": [
     "consumer staples"
    ],
-   "photos": 50,
+   "photos": 57,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-staples.json"
   },
@@ -8033,7 +8033,7 @@
    "aliases": [
     "utilities"
    ],
-   "photos": 50,
+   "photos": 57,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-utilities.json"
   },
@@ -8045,7 +8045,7 @@
    "aliases": [
     "real estate"
    ],
-   "photos": 50,
+   "photos": 61,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-real-estate.json"
   },
@@ -8057,7 +8057,7 @@
    "aliases": [
     "materials"
    ],
-   "photos": 50,
+   "photos": 55,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/sector-materials.json"
   },
@@ -8615,7 +8615,7 @@
     "mining",
     "commodities"
    ],
-   "photos": 50,
+   "photos": 57,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/metals.json"
   },
@@ -8631,7 +8631,7 @@
     "hotels",
     "cruises"
    ],
-   "photos": 50,
+   "photos": 63,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/travel.json"
   },
@@ -8647,7 +8647,7 @@
     "hermes",
     "watches"
    ],
-   "photos": 50,
+   "photos": 53,
    "target": 100,
    "file": "https://raw.githubusercontent.com/Pabloballesteros1412/investiq-image-bank/main/bank/subjects/luxury.json"
   }

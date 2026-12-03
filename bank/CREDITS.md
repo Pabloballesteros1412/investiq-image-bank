@@ -6449,6 +6449,11 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - People sitting on chair in restaurant: Photo by Simon Karemann on Unsplash. [p85-MG66GRY](https://unsplash.com/photos/people-sitting-on-chair-in-restaurant-p85-MG66GRY?utm_source=investiq_image_bank&utm_medium=referral)
 - White cruise ship on sea under white clouds and blue sky during daytime: Photo by Daniele D'Andreti on Unsplash. [CVvjUrsDIXE](https://unsplash.com/photos/white-cruise-ship-on-sea-under-white-clouds-and-blue-sky-during-daytime-CVvjUrsDIXE?utm_source=investiq_image_bank&utm_medium=referral)
 - A clothing store with clothes and hats on display: Photo by Laura Peruchi on Unsplash. [2gLL2ZgBlcU](https://unsplash.com/photos/a-clothing-store-with-clothes-and-hats-on-display-2gLL2ZgBlcU?utm_source=investiq_image_bank&utm_medium=referral)
+- Food Mall Wild Wings: Devona Jovliyev, CC0, via Wikimedia Commons. [Food Mall Wild Wings.jpg](https://commons.wikimedia.org/wiki/File:Food_Mall_Wild_Wings.jpg)
+- Traditional Moroccan shoes called "babouches": Pitchoon76, CC BY-SA 4.0, via Wikimedia Commons. [Traditional Moroccan shoes called "babouches".JPG](https://commons.wikimedia.org/wiki/File:Traditional_Moroccan_shoes_called_%22babouches%22.JPG)
+- Car showroom, Lee Way, Newport - geograph.org.uk: M J Roscoe, CC BY-SA 2.0, via Wikimedia Commons. [Car showroom, Lee Way, Newport - geograph.org.uk - 6206559.jpg](https://commons.wikimedia.org/wiki/File:Car_showroom,_Lee_Way,_Newport_-_geograph.org.uk_-_6206559.jpg)
+- Cultivated hamburger, 2013: Mosa Meat, CC BY 4.0, via Wikimedia Commons. [Cultivated hamburger, 2013.jpg](https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg)
+- Birka June 2013: Arild Vågen, CC BY-SA 3.0, via Wikimedia Commons. [Birka June 2013.jpg](https://commons.wikimedia.org/wiki/File:Birka_June_2013.jpg)
 
 ## Communication services sector (sector-communication)
 
@@ -6502,6 +6507,13 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Black and red corded headphones on white table: Photo by Fausto Sandoval on Unsplash. [w5m3PIGvkqI](https://unsplash.com/photos/black-and-red-corded-headphones-on-white-table-w5m3PIGvkqI?utm_source=investiq_image_bank&utm_medium=referral)
 - A large satellite dish sitting on top of a metal structure: Photo by Ambitious Studio* | Rick Barrett on Unsplash. [-SbYbZdp5q8](https://unsplash.com/photos/a-large-satellite-dish-sitting-on-top-of-a-metal-structure--SbYbZdp5q8?utm_source=investiq_image_bank&utm_medium=referral)
 - Television studio HTV: Krish Dulal, CC BY-SA 3.0, via Wikimedia Commons. [Television studio HTV.jpg](https://commons.wikimedia.org/wiki/File:Television_studio_HTV.jpg)
+- Radio tower, Japan; May 2016: acopbc, CC0, via Wikimedia Commons. [Radio tower, Japan; May 2016 (01).jpg](https://commons.wikimedia.org/wiki/File:Radio_tower,_Japan;_May_2016_(01).jpg)
+- Cinéma Le Mélies à Saint-Étienne: Touam (Hervé Agnoux), CC BY-SA 4.0, via Wikimedia Commons. [Cinéma Le Mélies à Saint-Étienne.jpg](https://commons.wikimedia.org/wiki/File:Cin%C3%A9ma_Le_M%C3%A9lies_%C3%A0_Saint-%C3%89tienne.jpg)
+- Cellular 5G Equipment - Cell Tower Antennas: Tony Webster, CC BY 2.0, via Wikimedia Commons. [Cellular 5G Equipment - Cell Tower Antennas.jpg](https://commons.wikimedia.org/wiki/File:Cellular_5G_Equipment_-_Cell_Tower_Antennas.jpg)
+- Cell phone tower, Tilbury, Ontario: Chris Woodrich, CC BY-SA 4.0, via Wikimedia Commons. [Cell phone tower, Tilbury, Ontario, 2026-09-07.jpg](https://commons.wikimedia.org/wiki/File:Cell_phone_tower,_Tilbury,_Ontario,_2026-09-07.jpg)
+- Northern Electric N415H 02: Cephas, CC BY-SA 4.0, via Wikimedia Commons. [Northern Electric N415H 02.jpg](https://commons.wikimedia.org/wiki/File:Northern_Electric_N415H_02.jpg)
+- Grace-Fo satellites: Photo: NASA/Mathias Pikelj, public domain. [PIA22443](https://images.nasa.gov/details/PIA22443)
+- Telephone modele U43-MGR Lyon- 9923: Rama, CC BY-SA 2.0 fr, via Wikimedia Commons. [Telephone modele U43-MGR Lyon-IMG 9923.jpg](https://commons.wikimedia.org/wiki/File:Telephone_modele_U43-MGR_Lyon-IMG_9923.jpg)
 
 ## Industrial sector (sector-industrials)
 
@@ -6555,6 +6567,10 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Black train on railway during golden hour: Photo by Aleksandr Popov on Unsplash. [I0_UBfHbnkI](https://unsplash.com/photos/black-train-on-railway-during-golden-hour-I0_UBfHbnkI?utm_source=investiq_image_bank&utm_medium=referral)
 - Outside view of airplane flying on air: Photo by Sacha Verheij on Unsplash. [5bwgW8_9OPs](https://unsplash.com/photos/outside-view-of-airplane-flying-on-air-5bwgW8_9OPs?utm_source=investiq_image_bank&utm_medium=referral)
 - Modern warehouse with pallet rack storage system: Axisadman, CC BY-SA 3.0, via Wikimedia Commons. [Modern warehouse with pallet rack storage system.jpg](https://commons.wikimedia.org/wiki/File:Modern_warehouse_with_pallet_rack_storage_system.jpg)
+- VKG Ojamaa kaevandus: Kaupo Kikkas, CC BY-SA 4.0, via Wikimedia Commons. [VKG Ojamaa kaevandus.jpg](https://commons.wikimedia.org/wiki/File:VKG_Ojamaa_kaevandus.jpg)
+- Loc7798 R01 alt: Loc7798_R01.jpg : Marc Ryckaert ( MJJR ) derivative work: Kabelleger ( talk ), CC BY 3.0, via Wikimedia Commons. [Loc7798 R01 alt.jpg](https://commons.wikimedia.org/wiki/File:Loc7798_R01_alt.jpg)
+- PeruRail EMD GT42AC 812 at Km 99: Kabelleger / David Gubler, CC BY-SA 4.0, via Wikimedia Commons. [PeruRail EMD GT42AC 812 at Km 99.jpg](https://commons.wikimedia.org/wiki/File:PeruRail_EMD_GT42AC_812_at_Km_99.jpg)
+- Re 482 mit Containerzug bei Oberrüti: Kabelleger / David Gubler ( http://www.bahnbilder.ch ), CC BY-SA 3.0, via Wikimedia Commons. [Re 482 mit Containerzug bei Oberrüti.jpg](https://commons.wikimedia.org/wiki/File:Re_482_mit_Containerzug_bei_Oberr%C3%BCti.jpg)
 
 ## Consumer staples sector (sector-staples)
 
@@ -6608,6 +6624,13 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - White toilet paper roll on white table: Photo by Claire Mueller on Unsplash. [3HoHDoFL5gM](https://unsplash.com/photos/white-toilet-paper-roll-on-white-table-3HoHDoFL5gM?utm_source=investiq_image_bank&utm_medium=referral)
 - Sliced cheese on clear glass plate: Photo by Sorin Gheorghita on Unsplash. [094mP_CBdpM](https://unsplash.com/photos/sliced-cheese-on-clear-glass-plate-094mP_CBdpM?utm_source=investiq_image_bank&utm_medium=referral)
 - A couple of pieces of cheese sitting on top of a wooden cutting board: Photo by David Foodphototasty on Unsplash. [JJcT6VJWDlg](https://unsplash.com/photos/a-couple-of-pieces-of-cheese-sitting-on-top-of-a-wooden-cutting-board-JJcT6VJWDlg?utm_source=investiq_image_bank&utm_medium=referral)
+- Open refrigerator with food at night: W.carter, CC BY-SA 4.0, via Wikimedia Commons. [Open refrigerator with food at night.jpg](https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg)
+- Toothbrush, Toothpaste, Dental Care: Steve Buissinne, South Africa, CC0, via Wikimedia Commons. [Toothbrush, Toothpaste, Dental Care (571741).jpg](https://commons.wikimedia.org/wiki/File:Toothbrush,_Toothpaste,_Dental_Care_(571741).jpg)
+- Empty supermarket shelves in Australian supermarket 03: Maksym Kozlenko, CC BY-SA 4.0, via Wikimedia Commons. [2020-03-15 Empty supermarket shelves in Australian supermarket 03.jpg](https://commons.wikimedia.org/wiki/File:2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_03.jpg)
+- Roasted coffee beans: MarkSweep, public domain, via Wikimedia Commons. [Roasted coffee beans.jpg](https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg)
+- Grocery Aisle, Harris Teeter, Fernandina Beach, Florida: Pokemonprime, CC BY 4.0, via Wikimedia Commons. [Grocery Aisle, Harris Teeter, Fernandina Beach, Florida.jpg](https://commons.wikimedia.org/wiki/File:Grocery_Aisle,_Harris_Teeter,_Fernandina_Beach,_Florida.jpg)
+- Personal care products for sale, Rose Hill Rite Aid: Ser Amantio di Nicolao, CC BY-SA 4.0, via Wikimedia Commons. [Personal care products for sale, Rose Hill Rite Aid.jpg](https://commons.wikimedia.org/wiki/File:Personal_care_products_for_sale,_Rose_Hill_Rite_Aid.jpg)
+- Egg cartons with chicken eggs 03: Krzysztof Golik, CC BY-SA 4.0, via Wikimedia Commons. [Egg cartons with chicken eggs 03.jpg](https://commons.wikimedia.org/wiki/File:Egg_cartons_with_chicken_eggs_03.jpg)
 
 ## Energy sector (sector-energy)
 
@@ -6715,6 +6738,13 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Person opening faucet: Photo by Jacek Dylag on Unsplash. [Vve7XkiUq_Y](https://unsplash.com/photos/person-opening-faucet-Vve7XkiUq_Y?utm_source=investiq_image_bank&utm_medium=referral)
 - Water ripple: Photo by Terry Vlisidis on Unsplash. [SFEvfN01-ao](https://unsplash.com/photos/water-ripple-SFEvfN01-ao?utm_source=investiq_image_bank&utm_medium=referral)
 - Water treatment plant in Ramadi: Jeremy M. Giacomino, U.S. Marine Corps, public domain, via Wikimedia Commons. [Water treatment plant in Ramadi.jpg](https://commons.wikimedia.org/wiki/File:Water_treatment_plant_in_Ramadi.jpg)
+- Wellington Dam Hydro Power Station 01: Calistemon, CC BY-SA 4.0, via Wikimedia Commons. [Wellington Dam Hydro Power Station 01.jpg](https://commons.wikimedia.org/wiki/File:Wellington_Dam_Hydro_Power_Station_01.jpg)
+- Two blue water meters on a matte red painted brick facade with pipes in Seoul: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons. [Two blue water meters on a matte red painted brick facade with pipes in Seoul.jpg](https://commons.wikimedia.org/wiki/File:Two_blue_water_meters_on_a_matte_red_painted_brick_facade_with_pipes_in_Seoul.jpg)
+- Logarex smart household electricity meter build year 2023: RobbieIanMorrison, CC BY 4.0, via Wikimedia Commons. [Logarex smart household electricity meter build year 2023.jpg](https://commons.wikimedia.org/wiki/File:Logarex_smart_household_electricity_meter_build_year_2023.jpg)
+- Electricity transmission tower - geograph.org.uk: Stephen Burton, CC BY-SA 2.0, via Wikimedia Commons. [Electricity transmission tower - geograph.org.uk - 4334892.jpg](https://commons.wikimedia.org/wiki/File:Electricity_transmission_tower_-_geograph.org.uk_-_4334892.jpg)
+- Pylon of high-voltage line crossing Elbe River at Hetlinger Schanze near Hamburg: Mozzihh, CC BY-SA 4.0, via Wikimedia Commons. [Pylon 1402-0112.jpg](https://commons.wikimedia.org/wiki/File:Pylon_1402-0112.jpg)
+- Natural Gas Pipeline Station: Mbrickn, CC BY 4.0, via Wikimedia Commons. [Natural Gas Pipeline Station.jpg](https://commons.wikimedia.org/wiki/File:Natural_Gas_Pipeline_Station.jpg)
+- Reftinsky reservoir of Sverdlovsk region: Vasily Iakovlev, CC BY 4.0, via Wikimedia Commons. [Reftinsky reservoir of Sverdlovsk region.jpg](https://commons.wikimedia.org/wiki/File:Reftinsky_reservoir_of_Sverdlovsk_region.jpg)
 
 ## Real estate sector (sector-real-estate)
 
@@ -6768,6 +6798,17 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - A large warehouse filled with lots of pallets: Photo by AFINIS Group ® - AFINIS GASKET® Production on Unsplash. [OnbSOhz0oig](https://unsplash.com/photos/a-large-warehouse-filled-with-lots-of-pallets-OnbSOhz0oig?utm_source=investiq_image_bank&utm_medium=referral)
 - Darkened Storage Units: Psychozoia, CC BY-SA 4.0, via Wikimedia Commons. [Darkened Storage Units.jpg](https://commons.wikimedia.org/wiki/File:Darkened_Storage_Units.jpg)
 - A very tall building with lots of windows: Photo by CrowN on Unsplash. [1ZEGE8fvPCI](https://unsplash.com/photos/a-very-tall-building-with-lots-of-windows-1ZEGE8fvPCI?utm_source=investiq_image_bank&utm_medium=referral)
+- Ponte City apartments inner courtyard: NGunasena (WMF), CC BY-SA 4.0, via Wikimedia Commons. [Ponte City apartments inner courtyard.jpg](https://commons.wikimedia.org/wiki/File:Ponte_City_apartments_inner_courtyard.jpg)
+- DC modern apartment at dusk: Kurt Kaiser, CC0, via Wikimedia Commons. [DC modern apartment at dusk.jpg](https://commons.wikimedia.org/wiki/File:DC_modern_apartment_at_dusk.jpg)
+- Perth (AU), Elizabeth Quay Bridge -- 2019 -- 0346-8 (crop 2): Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons. [Perth (AU), Elizabeth Quay Bridge -- 2019 -- 0346-8 (crop 2).jpg](https://commons.wikimedia.org/wiki/File:Perth_(AU),_Elizabeth_Quay_Bridge_--_2019_--_0346-8_(crop_2).jpg)
+- Commercial-real-estate-pflugerville: KevinMoralesRealtor, CC0, via Wikimedia Commons. [Commercial-real-estate-pflugerville.jpg](https://commons.wikimedia.org/wiki/File:Commercial-real-estate-pflugerville.jpg)
+- Facade of the Conjunto Nacional version: Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons. [Facade of the Conjunto Nacional cropped version.jpg](https://commons.wikimedia.org/wiki/File:Facade_of_the_Conjunto_Nacional_cropped_version.jpg)
+- Strip Mall in Millburn NJ 06: SeichanGant, CC BY-SA 4.0, via Wikimedia Commons. [Strip Mall in Millburn NJ 06.jpg](https://commons.wikimedia.org/wiki/File:Strip_Mall_in_Millburn_NJ_06.jpg)
+- Fukuoka Daimyō Garden City Tower the office lobby on the 3rd floor Chūō-ku Fukuoka: Hirho, CC BY-SA 4.0, via Wikimedia Commons. [Fukuoka Daimyō Garden City Tower the office lobby on the 3rd floor Chūō-ku Fukuoka 20250619 150047.jpg](https://commons.wikimedia.org/wiki/File:Fukuoka_Daimy%C5%8D_Garden_City_Tower_the_office_lobby_on_the_3rd_floor_Ch%C5%AB%C5%8D-ku_Fukuoka_20250619_150047.jpg)
+- Sukhii Ubuntu, Hyderabad - High-rise residential towers with rooftop sky bridges: iMahesh, CC BY-SA 4.0, via Wikimedia Commons. [Sukhii Ubuntu, Hyderabad - High-rise residential towers with rooftop sky bridges.jpg](https://commons.wikimedia.org/wiki/File:Sukhii_Ubuntu,_Hyderabad_-_High-rise_residential_towers_with_rooftop_sky_bridges.jpg)
+- Lauderdale Tower, Barbican Estate, London: Daniel Case, CC BY-SA 3.0, via Wikimedia Commons. [Lauderdale Tower, Barbican Estate, London.jpg](https://commons.wikimedia.org/wiki/File:Lauderdale_Tower,_Barbican_Estate,_London.jpg)
+- Friends Towers, Munich, June 2019: Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons. [Friends Towers, Munich, June 2019.jpg](https://commons.wikimedia.org/wiki/File:Friends_Towers,_Munich,_June_2019.jpg)
+- Dülmen, Häuser (Hohe Straße) -- 2014 -- 3324: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons. [Dülmen, Häuser (Hohe Straße) -- 2014 -- 3324.jpg](https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_H%C3%A4user_(Hohe_Stra%C3%9Fe)_--_2014_--_3324.jpg)
 
 ## Materials sector (sector-materials)
 
@@ -6821,6 +6862,11 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Torpedo molten steel carriers - British Steel Appleby-Frodingham Steel Works August 2026: kitmasterbloke, CC BY 4.0, via Wikimedia Commons. [Torpedo molten steel carriers - British Steel Appleby-Frodingham Steel Works August 2026.jpg](https://commons.wikimedia.org/wiki/File:Torpedo_molten_steel_carriers_-_British_Steel_Appleby-Frodingham_Steel_Works_August_2026.jpg)
 - Scrap metal yard: Digitura, CC0, via Wikimedia Commons. [Scrap metal yard.jpg](https://commons.wikimedia.org/wiki/File:Scrap_metal_yard.jpg)
 - Natural Copper Ore Macro 1: “Jon Zander ( Digon3 )", CC BY-SA 3.0, via Wikimedia Commons. [Natural Copper Ore Macro 1.JPG](https://commons.wikimedia.org/wiki/File:Natural_Copper_Ore_Macro_1.JPG)
+- Stacked Timber Displaying Growth Rings Closeup: Kelsey Todd, CC BY-SA 4.0, via Wikimedia Commons. [Stacked Timber Displaying Growth Rings Closeup.jpg](https://commons.wikimedia.org/wiki/File:Stacked_Timber_Displaying_Growth_Rings_Closeup.jpg)
+- Midland Brick brickworks brick stacks: Sam Wilson (taken with Panasonic Lumix DMC-FT1 ), CC BY-SA 4.0, via Wikimedia Commons. [Midland Brick brickworks brick stacks.jpg](https://commons.wikimedia.org/wiki/File:Midland_Brick_brickworks_brick_stacks.jpg)
+- Cardboard waste collection at Piattaforma Ecologica - Legnano (MI), Lombardy, Italy: Mænsard vokser, CC BY-SA 4.0, via Wikimedia Commons. [Cardboard waste collection at Piattaforma Ecologica - Legnano (MI), Lombardy, Italy - 2021-02-26.jpg](https://commons.wikimedia.org/wiki/File:Cardboard_waste_collection_at_Piattaforma_Ecologica_-_Legnano_(MI),_Lombardy,_Italy_-_2021-02-26.jpg)
+- Taganrog, Taganrog Metallurgical Plant 2200: Alexxx1979, CC BY-SA 4.0, via Wikimedia Commons. [Taganrog, Taganrog Metallurgical Plant P7200697 2200.jpg](https://commons.wikimedia.org/wiki/File:Taganrog,_Taganrog_Metallurgical_Plant_P7200697_2200.jpg)
+- Kongensbro gravel pit Diliff Reprocess: Slaunger - Derivative by Diliff, CC BY-SA 3.0, via Wikimedia Commons. [Kongensbro gravel pit 2014-09-17 Diliff Reprocess.jpg](https://commons.wikimedia.org/wiki/File:Kongensbro_gravel_pit_2014-09-17_Diliff_Reprocess.jpg)
 
 ## Federal Reserve & interest rates (fed)
 
@@ -8906,6 +8952,13 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - A metal rod held in a lathe chuck being machined by a cutting tool: Photo by Sven Daniel on Unsplash. [eaanLTG7TCU](https://unsplash.com/photos/metal-rod-machining-on-lathe-eaanLTG7TCU?utm_source=investiq_image_bank&utm_medium=referral)
 - Sparks of Joy: Shaiketshamiur, CC BY-SA 4.0, via Wikimedia Commons. [Sparks of Joy.jpg](https://commons.wikimedia.org/wiki/File:Sparks_of_Joy.jpg)
 - A yellow dump truck is hauling dirt: Photo by John Kakuk on Unsplash. [FrDucYiLaB8](https://unsplash.com/photos/a-yellow-dump-truck-is-hauling-dirt-FrDucYiLaB8?utm_source=investiq_image_bank&utm_medium=referral)
+- Air duct pipes at Viborg Katedralskole: W.carter, public domain, via Wikimedia Commons. [Air duct pipes at Viborg Katedralskole.jpg](https://commons.wikimedia.org/wiki/File:Air_duct_pipes_at_Viborg_Katedralskole.jpg)
+- Open pit mine: Irene2005, CC BY 2.0, via Wikimedia Commons. [Open pit mine.jpg](https://commons.wikimedia.org/wiki/File:Open_pit_mine.jpg)
+- Copper ore: S. Rae from Scotland, UK, CC BY 2.0, via Wikimedia Commons. [Copper ore (48338217521).jpg](https://commons.wikimedia.org/wiki/File:Copper_ore_(48338217521).jpg)
+- Cast-iron ingots: Fumikas Sagisavas, CC0, via Wikimedia Commons. [Cast-iron ingots.jpg](https://commons.wikimedia.org/wiki/File:Cast-iron_ingots.jpg)
+- Alto Horno, Puerto de Sagunto, España, , DD 91: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons. [Alto Horno, Puerto de Sagunto, España, 2015-01-04, DD 91.JPG](https://commons.wikimedia.org/wiki/File:Alto_Horno,_Puerto_de_Sagunto,_Espa%C3%B1a,_2015-01-04,_DD_91.JPG)
+- Bronze casting at Kunstgießerei München 01: Kritzolina, CC BY-SA 4.0, via Wikimedia Commons. [Bronze casting at Kunstgießerei München 01 - cropped.jpg](https://commons.wikimedia.org/wiki/File:Bronze_casting_at_Kunstgie%C3%9Ferei_M%C3%BCnchen_01_-_cropped.jpg)
+- Rhodium powder pressed melted: Alchemist-hp ( talk ) www.pse-mendelejew.de derivative work: Purpy Pupple ( talk ), CC BY-SA 3.0 de, via Wikimedia Commons. [Rhodium powder pressed melted.jpg](https://commons.wikimedia.org/wiki/File:Rhodium_powder_pressed_melted.jpg)
 
 ## Travel & airlines (travel)
 
@@ -8959,6 +9012,19 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - White cruise ship on sea during daytime: Photo by Adam Gonzales on Unsplash. [A2MkCqYrSUw](https://unsplash.com/photos/white-cruise-ship-on-sea-during-daytime-A2MkCqYrSUw?utm_source=investiq_image_bank&utm_medium=referral)
 - Gray and white airplane on flight near clear blue sky: Photo by John McArthur on Unsplash. [PrdNTrIrG8w](https://unsplash.com/photos/gray-and-white-airplane-on-flight-near-clear-blue-sky-PrdNTrIrG8w?utm_source=investiq_image_bank&utm_medium=referral)
 - Two miniature figures with luggage carts on a passport page with travel stamps: Photo by mana5280 on Unsplash. [ivG8LkDrtjs](https://unsplash.com/photos/miniature-figures-on-passport-page-ivG8LkDrtjs?utm_source=investiq_image_bank&utm_medium=referral)
+- Staircase in Vatican Museum.: Andreas Tille, CC BY-SA 4.0, via Wikimedia Commons. [VaticanMuseumStaircase.jpg](https://commons.wikimedia.org/wiki/File:VaticanMuseumStaircase.jpg)
+- Boarding Gate at Samos International Airport: Avenues2009, CC BY-SA 4.0, via Wikimedia Commons. [Boarding Gate at Samos International Airport.jpg](https://commons.wikimedia.org/wiki/File:Boarding_Gate_at_Samos_International_Airport.jpg)
+- Airplane window capture: Marcelomenezes96, CC BY 4.0, via Wikimedia Commons. [Airplane window capture.jpg](https://commons.wikimedia.org/wiki/File:Airplane_window_capture.jpg)
+- Departure board in gates A at Zurich International Airport: Stimpy, CC BY-SA 4.0, via Wikimedia Commons. [Departure board in gates A at Zurich International Airport.jpg](https://commons.wikimedia.org/wiki/File:Departure_board_in_gates_A_at_Zurich_International_Airport.jpg)
+- Ideal Beach Resort Pool Mahabalipuram Sep22 R16: This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page , for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved. Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract ., CC BY-SA 4.0, via Wikimedia Commons. [Ideal Beach Resort Pool Mahabalipuram Sep22 R16 06310.jpg](https://commons.wikimedia.org/wiki/File:Ideal_Beach_Resort_Pool_Mahabalipuram_Sep22_R16_06310.jpg)
+- Belber Striped Suitcase: Sandrine Z, CC BY-SA 4.0, via Wikimedia Commons. [Belber Striped Suitcase.jpg](https://commons.wikimedia.org/wiki/File:Belber_Striped_Suitcase.jpg)
+- Panasonic, AIX 2023, Hamburg (PEW37884-RR): Matti Blume, CC BY-SA 4.0, via Wikimedia Commons. [Panasonic, AIX 2023, Hamburg (PEW37884-RR).jpg](https://commons.wikimedia.org/wiki/File:Panasonic,_AIX_2023,_Hamburg_(PEW37884-RR).jpg)
+- Luggage carousel at Ben Gurion International Airort: David Shankbone, CC BY 3.0, via Wikimedia Commons. [Luggage carousel at Ben Gurion International Airort.jpg](https://commons.wikimedia.org/wiki/File:Luggage_carousel_at_Ben_Gurion_International_Airort.jpg)
+- Aspire Executive Lounge Perth Airport, 2026: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons. [Aspire Executive Lounge Perth Airport, 2026 (04).jpg](https://commons.wikimedia.org/wiki/File:Aspire_Executive_Lounge_Perth_Airport,_2026_(04).jpg)
+- Rügen, Beach at Sellin -- 2009 -- 1173: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons. [Rügen, Beach at Sellin -- 2009 -- 1173.jpg](https://commons.wikimedia.org/wiki/File:R%C3%BCgen,_Beach_at_Sellin_--_2009_--_1173.jpg)
+- Parasols, Evening, Beach, Rincon de la Victoria, Andalusia, Spain: Jebulon, CC0, via Wikimedia Commons. [Parasols, Evening, Beach, Rincon de la Victoria, Andalusia, Spain.jpg](https://commons.wikimedia.org/wiki/File:Parasols,_Evening,_Beach,_Rincon_de_la_Victoria,_Andalusia,_Spain.jpg)
+- La Toussuire Ski Resort Wide: Benh LIEU SONG ( Flickr ), CC BY-SA 4.0, via Wikimedia Commons. [La Toussuire Ski Resort Wide.jpg](https://commons.wikimedia.org/wiki/File:La_Toussuire_Ski_Resort_Wide.jpg)
+- Havelock Island, Mangrove tree on the beach, Andaman Islands: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons. [Havelock Island, Mangrove tree on the beach, Andaman Islands.jpg](https://commons.wikimedia.org/wiki/File:Havelock_Island,_Mangrove_tree_on_the_beach,_Andaman_Islands.jpg)
 
 ## Luxury goods (luxury)
 
@@ -9012,3 +9078,6 @@ Photos from Wikimedia Commons, Unsplash and Pexels, linked from there. Credit th
 - Woman with black jacket and bag standing outdoors: Shixart1985, CC BY 2.0, via Wikimedia Commons. [Woman with black jacket and bag standing outdoors.jpg](https://commons.wikimedia.org/wiki/File:Woman_with_black_jacket_and_bag_standing_outdoors.jpg)
 - Swimming pool and terrasse of Amantaka luxury Resort & Hotel in Luang Prabang Laos: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons. [Swimming pool and terrasse of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg](https://commons.wikimedia.org/wiki/File:Swimming_pool_and_terrasse_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg)
 - A rose gold ring with a rectangular pink gemstone surrounded by small diamonds: Photo by Sabrianna on Unsplash. [yEJwDxAoHc0](https://unsplash.com/photos/rose-gold-ring-with-pink-gemstone-yEJwDxAoHc0?utm_source=investiq_image_bank&utm_medium=referral)
+- Innards of a G. Seifert mechanical gold watch -a: Michel Villeneuve, CC BY 2.0, via Wikimedia Commons. [Innards of a G. Seifert mechanical gold watch -a.jpg](https://commons.wikimedia.org/wiki/File:Innards_of_a_G._Seifert_mechanical_gold_watch_-a.jpg)
+- Caviar spoons: THOR, CC BY 2.0, via Wikimedia Commons. [Caviar spoons.jpg](https://commons.wikimedia.org/wiki/File:Caviar_spoons.jpg)
+- Luxury yacht: Getsijas, CC BY-SA 4.0, via Wikimedia Commons. [Luxury yacht.jpg](https://commons.wikimedia.org/wiki/File:Luxury_yacht.jpg)
